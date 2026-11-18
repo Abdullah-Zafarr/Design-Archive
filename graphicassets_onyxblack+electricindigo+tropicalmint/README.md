@@ -5,13 +5,13 @@ Standalone landing page for Rawables., a curated library of graphics, studio pho
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Rawables desktop hero](./screenshots/hero-desktop.png)
+![Rawables desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Rawables mobile hero](./screenshots/hero-mobile.png)
+![Rawables mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Rawables full page](./screenshots/full-desktop.png)
+![Rawables full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

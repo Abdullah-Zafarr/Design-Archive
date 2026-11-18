@@ -5,13 +5,13 @@ Standalone landing page for Visionary Intelligence, an applied AI engineering co
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Visionary Intelligence desktop hero](./screenshots/hero-desktop.png)
+![Visionary Intelligence desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Visionary Intelligence mobile hero](./screenshots/hero-mobile.png)
+![Visionary Intelligence mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Visionary Intelligence full page](./screenshots/full-desktop.png)
+![Visionary Intelligence full page](./screenshots/full-desktop.webp)
 
 ## Design System
 
