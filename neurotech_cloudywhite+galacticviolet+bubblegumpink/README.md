@@ -5,13 +5,13 @@ Standalone web recreation built from the MindVision ("Visualize Your Mind in Mot
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![MindVision desktop hero](./screenshots/hero-desktop.png)
+![MindVision desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![MindVision mobile hero](./screenshots/hero-mobile.png)
+![MindVision mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![MindVision full page](./screenshots/full-desktop.png)
+![MindVision full page](./screenshots/full-desktop.webp)
 
 ## Design System
 
