@@ -5,13 +5,13 @@ Standalone web recreation built from the ALTAVAL (`POWDER`) ski resort reference
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![ALTAVAL desktop hero](./screenshots/hero-desktop.png)
+![ALTAVAL desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![ALTAVAL mobile hero](./screenshots/hero-mobile.png)
+![ALTAVAL mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![ALTAVAL full page](./screenshots/full-desktop.png)
+![ALTAVAL full page](./screenshots/full-desktop.webp)
 
 ## Design System
 
