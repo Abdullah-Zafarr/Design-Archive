@@ -5,13 +5,13 @@ Standalone web recreation built from the Transform9+ ("Skip the Hold Music. Fore
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Transform9+ desktop hero](./screenshots/hero-desktop.png)
+![Transform9+ desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Transform9+ mobile hero](./screenshots/hero-mobile.png)
+![Transform9+ mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Transform9+ full page](./screenshots/full-desktop.png)
+![Transform9+ full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

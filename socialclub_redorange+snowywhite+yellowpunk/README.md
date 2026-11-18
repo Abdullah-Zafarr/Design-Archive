@@ -5,13 +5,13 @@ Standalone web recreation built from the BASE CLUB ("Club SocialFi People") refe
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![BASE CLUB desktop hero](./screenshots/hero-desktop.png)
+![BASE CLUB desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![BASE CLUB mobile hero](./screenshots/hero-mobile.png)
+![BASE CLUB mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![BASE CLUB full page](./screenshots/full-desktop.png)
+![BASE CLUB full page](./screenshots/full-desktop.webp)
 
 ## Design System
 
