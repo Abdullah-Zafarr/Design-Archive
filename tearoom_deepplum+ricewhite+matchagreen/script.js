@@ -504,4 +504,22 @@
       if (el) spy.observe(el);
     });
   }
+
+// Announce cultivar filters, preparation tabs, and order confirmation
+  document.querySelectorAll('.filter-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const count = document.querySelectorAll('.cultivar-card:not([hidden])').length;
+      announce(`Showing ${count} cultivars in ${tab.textContent.trim()}`);
+    });
+  });
+  document.querySelectorAll('.prep-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      announce(`Preparation mode switched to ${tab.textContent.trim()}`);
+    });
+  });
+  orderForm?.addEventListener('submit', () => {
+    if (receiptConfirmed && !receiptConfirmed.hidden && confirmedCode) {
+      announce(`Mill order confirmed with code ${confirmedCode.textContent}`);
+    }
+  });
 })();
