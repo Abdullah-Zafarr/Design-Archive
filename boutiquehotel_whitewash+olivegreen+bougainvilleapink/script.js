@@ -495,4 +495,27 @@
   reserveForm?.addEventListener('change', saveStayDraft);
   nightsDec?.addEventListener('click', saveStayDraft);
   nightsInc?.addEventListener('click', saveStayDraft);
+
+// IntersectionObserver scroll-spy for pill navigation
+  const navPills = [...document.querySelectorAll('.nav-pill')];
+  if ('IntersectionObserver' in window && navPills.length) {
+    const sectionIds = ['rooms', 'rhythm', 'island', 'reserve'];
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const href = '#' + entry.target.id;
+            navPills.forEach((link) => {
+              link.classList.toggle('is-current', link.getAttribute('href') === href);
+            });
+          }
+        });
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: 0.01 }
+    );
+    sectionIds.forEach((id) => {
+      const sec = document.getElementById(id);
+      if (sec) spy.observe(sec);
+    });
+  }
 })();
