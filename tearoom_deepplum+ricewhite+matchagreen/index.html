@@ -121,10 +121,10 @@
 
         <div class="filter-row">
           <div class="filter-bar" role="tablist" aria-label="Filter Uji cultivars by preparation style">
-            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="koicha">Koicha Thick</button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="usucha">Usucha Thin</button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="seasonal">Seasonal Harvest</button>
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" tabindex="0" data-filter="all">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="koicha">Koicha Thick</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="usucha">Usucha Thin</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="seasonal">Seasonal Harvest</button>
           </div>
           <div class="filter-meta">
             <p class="filter-status" id="cultivar-status" aria-live="polite">Showing 6 of 6 cultivars</p>
@@ -355,6 +355,7 @@
             class="prep-tab is-active"
             role="tab"
             id="tab-koicha"
+            tabindex="0"
             aria-selected="true"
             aria-controls="prep-panel"
             data-mode="koicha"
@@ -366,6 +367,7 @@
             class="prep-tab"
             role="tab"
             id="tab-usucha"
+            tabindex="-1"
             aria-selected="false"
             aria-controls="prep-panel"
             data-mode="usucha"
@@ -377,6 +379,7 @@
             class="prep-tab"
             role="tab"
             id="tab-iced"
+            tabindex="-1"
             aria-selected="false"
             aria-controls="prep-panel"
             data-mode="iced"
