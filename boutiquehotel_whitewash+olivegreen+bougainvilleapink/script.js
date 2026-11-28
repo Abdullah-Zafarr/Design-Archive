@@ -518,4 +518,22 @@
       if (sec) spy.observe(sec);
     });
   }
+
+// Announce filter, rhythm tab, and inquiry updates
+  document.querySelectorAll('.filter-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const visibleCount = document.querySelectorAll('.room-card:not([hidden])').length;
+      announce(`Showing ${visibleCount} rooms for ${tab.textContent.trim()}`);
+    });
+  });
+  document.querySelectorAll('.rhythm-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      announce(`Courtyard schedule switched to ${tab.textContent.trim()}`);
+    });
+  });
+  reserveForm?.addEventListener('submit', () => {
+    if (receiptView && !receiptView.hidden && receiptCode) {
+      announce(`Inquiry logged with code ${receiptCode.textContent}`);
+    }
+  });
 })();
