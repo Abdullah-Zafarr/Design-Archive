@@ -430,4 +430,38 @@
       toggleDrawer(navDrawer, drawerBackdrop, menuToggle, false);
     }
   });
+
+// Persist Positano shopping bag items in localStorage
+  const CAPELINA_STORAGE_KEY = 'capelina_positano_bag_v1';
+  function saveBag() {
+    try {
+      localStorage.setItem(CAPELINA_STORAGE_KEY, JSON.stringify(bag));
+    } catch {}
+  }
+  try {
+    const raw = localStorage.getItem(CAPELINA_STORAGE_KEY);
+    if (raw) {
+      const saved = JSON.parse(raw);
+      if (Array.isArray(saved)) {
+        saved.forEach((item) => {
+          if (item && item.key && item.name && typeof item.price === 'number') {
+            bag.push({
+              key: String(item.key),
+              name: String(item.name),
+              meta: String(item.meta || ''),
+              price: item.price,
+              qty: Math.max(1, Number(item.qty || 1)),
+            });
+          }
+        });
+        renderBag();
+      }
+    }
+  } catch {}
+  document.addEventListener('click', (event) => {
+    if (event.target.closest('.add-bag-btn') || event.target.closest('.bag-remove-btn') || event.target.closest('.bag-qty-btn')) {
+      saveBag();
+    }
+  });
+  customForm?.addEventListener('submit', saveBag);
 })();
