@@ -417,4 +417,17 @@
       else searchInput?.focus();
     }
   });
+
+// Close active drawers or search panel and restore trigger focus on Escape
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    if (searchPanel && !searchPanel.hidden) {
+      searchClose?.click();
+      searchToggle?.focus();
+    } else if (bagDrawer?.classList.contains('is-open')) {
+      toggleDrawer(bagDrawer, bagBackdrop, bagToggle, false);
+    } else if (navDrawer?.classList.contains('is-open')) {
+      toggleDrawer(navDrawer, drawerBackdrop, menuToggle, false);
+    }
+  });
 })();
