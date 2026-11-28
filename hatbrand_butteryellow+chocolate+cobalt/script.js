@@ -407,4 +407,14 @@
   }
   wireRovingTablist('.filter-bar', '.filter-pill');
   wireRovingTablist('.dossier-tabs', '.dossier-tab');
+
+// Slash keyboard shortcut opens search panel
+  document.addEventListener('keydown', (event) => {
+    const tag = document.activeElement?.tagName;
+    if (event.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+      event.preventDefault();
+      if (searchPanel?.hidden) searchToggle?.click();
+      else searchInput?.focus();
+    }
+  });
 })();
