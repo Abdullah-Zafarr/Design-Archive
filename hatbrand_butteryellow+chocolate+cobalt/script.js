@@ -491,4 +491,24 @@
       if (sec) spy.observe(sec);
     });
   }
+
+// Announce silhouette filter, dossier stage, and custom sizing updates
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      btn.setAttribute('aria-selected', 'true');
+      filterButtons.forEach((other) => {
+        if (other !== btn) other.setAttribute('aria-selected', 'false');
+      });
+      const visible = productCards.filter((card) => !card.hidden).length;
+      announce(`Showing ${visible} pieces in ${btn.textContent.trim()}`);
+    });
+  });
+  tabButtons.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      announce(`Workshop stage switched to ${tab.textContent.trim()}`);
+    });
+  });
+  customForm?.addEventListener('submit', () => {
+    if (receiptCopy?.textContent) announce(receiptCopy.textContent);
+  });
 })();
