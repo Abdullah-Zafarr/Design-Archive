@@ -1552,3 +1552,17 @@ body {
   background-color: rgba(61, 18, 25, 0.08);
   border-color: var(--plum);
 }
+
+/* Tabular alignment and compact mobile spacing */
+.cultivar-code,
+.receipt-code,
+.receipt-details dd,
+.receipt-live-breakdown dd {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .cultivar-grid {
+    gap: 1rem;
+  }
+}
