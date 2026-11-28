@@ -201,10 +201,10 @@
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter rooms by type">
-          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="sea-terrace">Sea Terrace</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="courtyard">Courtyard</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="suite">Suite</button>
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" tabindex="0" data-filter="all">All</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="sea-terrace">Sea Terrace</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="courtyard">Courtyard</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="suite">Suite</button>
         </div>
 
         <div class="rooms-grid" id="rooms-grid" role="tabpanel">
@@ -455,19 +455,19 @@
         <div class="rhythm-layout">
           <div class="rhythm-tabs-col">
             <div class="rhythm-tablist" role="tablist" aria-label="Daily hours at Aspro Hotel">
-              <button type="button" class="rhythm-tab is-active" role="tab" aria-selected="true" data-rhythm="breakfast">
+              <button type="button" class="rhythm-tab is-active" role="tab" aria-selected="true" tabindex="0" data-rhythm="breakfast">
                 <span class="rhythm-time">08:30</span>
                 <span class="rhythm-label">Breakfast</span>
               </button>
-              <button type="button" class="rhythm-tab" role="tab" aria-selected="false" data-rhythm="swim">
+              <button type="button" class="rhythm-tab" role="tab" aria-selected="false" tabindex="-1" data-rhythm="swim">
                 <span class="rhythm-time">13:30</span>
                 <span class="rhythm-label">Harbour Swim</span>
               </button>
-              <button type="button" class="rhythm-tab" role="tab" aria-selected="false" data-rhythm="aperitivo">
+              <button type="button" class="rhythm-tab" role="tab" aria-selected="false" tabindex="-1" data-rhythm="aperitivo">
                 <span class="rhythm-time">19:30</span>
                 <span class="rhythm-label">Aperitivo</span>
               </button>
-              <button type="button" class="rhythm-tab" role="tab" aria-selected="false" data-rhythm="dinner">
+              <button type="button" class="rhythm-tab" role="tab" aria-selected="false" tabindex="-1" data-rhythm="dinner">
                 <span class="rhythm-time">21:00</span>
                 <span class="rhythm-label">Courtyard Dinner</span>
               </button>
