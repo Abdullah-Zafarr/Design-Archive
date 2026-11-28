@@ -481,4 +481,27 @@
   } catch {}
   document.getElementById('order')?.addEventListener('click', saveTinState);
   document.getElementById('mill')?.addEventListener('click', saveTinState);
+
+// IntersectionObserver scroll-spy for top navigation links
+  const topNavLinks = [...document.querySelectorAll('.topbar-links a')];
+  if ('IntersectionObserver' in window && topNavLinks.length) {
+    const targets = ['mill', 'preparation', 'order', 'contact'];
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const href = '#' + entry.target.id;
+            topNavLinks.forEach((link) => {
+              link.classList.toggle('is-current', link.getAttribute('href') === href);
+            });
+          }
+        });
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: 0.01 }
+    );
+    targets.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) spy.observe(el);
+    });
+  }
 })();
