@@ -1454,3 +1454,30 @@ select {
     page-break-after: avoid;
   }
 }
+
+/* Printable receipt action row */
+.receipt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.print-receipt-btn {
+  appearance: none;
+  padding: 0.7rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(49, 54, 7, 0.28);
+  background-color: transparent;
+  color: var(--olive);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms var(--ease), border-color 160ms var(--ease);
+}
+
+.print-receipt-btn:hover {
+  background-color: var(--whitewash);
+  border-color: var(--olive);
+}
