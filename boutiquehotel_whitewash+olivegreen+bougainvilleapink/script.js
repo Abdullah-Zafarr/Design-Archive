@@ -394,4 +394,14 @@
 
   // Initial sync
   selectRoom('Psathi Suite', false);
+
+// Live status announcer
+  const liveAnnouncer = document.getElementById('live-announcer');
+  function announce(message) {
+    if (!liveAnnouncer || !message) return;
+    liveAnnouncer.textContent = '';
+    requestAnimationFrame(() => {
+      liveAnnouncer.textContent = message;
+    });
+  }
 })();
