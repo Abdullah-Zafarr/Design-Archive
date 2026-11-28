@@ -206,11 +206,11 @@
             <h2 class="section-title" id="silhouettes-heading">Sun hats &amp; coastal baskets</h2>
           </div>
 
-          <div class="filter-bar" role="group" aria-label="Filter collection by silhouette">
-            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All</button>
-            <button type="button" class="filter-pill" data-filter="wide-brim" aria-pressed="false">Wide Brim</button>
-            <button type="button" class="filter-pill" data-filter="cloche" aria-pressed="false">Bucket &amp; Cloche</button>
-            <button type="button" class="filter-pill" data-filter="bags" aria-pressed="false">Market Bags</button>
+          <div class="filter-bar" role="tablist" aria-label="Filter collection by silhouette">
+            <button type="button" class="filter-pill is-active" role="tab" tabindex="0" data-filter="all" aria-selected="true">All</button>
+            <button type="button" class="filter-pill" role="tab" tabindex="-1" data-filter="wide-brim" aria-selected="false">Wide Brim</button>
+            <button type="button" class="filter-pill" role="tab" tabindex="-1" data-filter="cloche" aria-selected="false">Bucket &amp; Cloche</button>
+            <button type="button" class="filter-pill" role="tab" tabindex="-1" data-filter="bags" aria-selected="false">Market Bags</button>
           </div>
         </div>
 
@@ -419,9 +419,9 @@
           </div>
 
           <div class="dossier-tabs" role="tablist" aria-label="Workshop craft stages">
-            <button type="button" class="dossier-tab is-active" role="tab" id="tab-raffia" aria-selected="true" aria-controls="panel-raffia">01 / Madagascar Raffia</button>
-            <button type="button" class="dossier-tab" role="tab" id="tab-blocking" aria-selected="false" aria-controls="panel-blocking">02 / Hand-Blocked 60 cm Brim</button>
-            <button type="button" class="dossier-tab" role="tab" id="tab-cobalt" aria-selected="false" aria-controls="panel-cobalt">03 / Vat-Dyed Cobalt</button>
+            <button type="button" class="dossier-tab is-active" role="tab" tabindex="0" id="tab-raffia" aria-selected="true" aria-controls="panel-raffia">01 / Madagascar Raffia</button>
+            <button type="button" class="dossier-tab" role="tab" tabindex="-1" id="tab-blocking" aria-selected="false" aria-controls="panel-blocking">02 / Hand-Blocked 60 cm Brim</button>
+            <button type="button" class="dossier-tab" role="tab" tabindex="-1" id="tab-cobalt" aria-selected="false" aria-controls="panel-cobalt">03 / Vat-Dyed Cobalt</button>
           </div>
         </div>
 
