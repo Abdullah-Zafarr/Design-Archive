@@ -1479,3 +1479,25 @@ body {
     border-width: 2px;
   }
 }
+
+/* Windows High Contrast mode fallbacks */
+@media (forced-colors: active) {
+  .filter-tab,
+  .prep-tab,
+  .hero-cta,
+  .add-box-btn,
+  .reset-order-btn,
+  .print-receipt-btn {
+    border: 1px solid ButtonText;
+  }
+
+  .filter-tab.is-active,
+  .prep-tab.is-active {
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+  }
+}
