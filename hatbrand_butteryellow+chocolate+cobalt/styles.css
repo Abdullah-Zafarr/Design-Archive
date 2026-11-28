@@ -1417,3 +1417,8 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Scroll-spy active underline on topbar navigation */
+.topbar-links a.is-current {
+  border-bottom-color: var(--chocolate);
+}
