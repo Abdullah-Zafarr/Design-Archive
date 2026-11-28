@@ -1355,3 +1355,10 @@ select {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Scroll-spy active navigation pill */
+.nav-pill.is-current {
+  background-color: var(--olive);
+  color: var(--whitewash);
+  border-color: var(--olive);
+}
