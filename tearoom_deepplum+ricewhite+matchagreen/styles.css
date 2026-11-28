@@ -1501,3 +1501,23 @@ body {
     outline: 2px solid Highlight;
   }
 }
+
+/* Print stylesheet for mill receipts and whisking specs */
+@media print {
+  .topbar,
+  .hamburger-btn,
+  .nav-drawer,
+  .drawer-backdrop,
+  .filter-bar,
+  .print-receipt-btn,
+  .site-footer {
+    display: none !important;
+  }
+
+  body,
+  .chapter,
+  .receipt-card {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
