@@ -1439,3 +1439,13 @@ body {
 .product-card:focus-within {
   border-color: var(--cobalt);
 }
+
+/* High-contrast preference enhancement */
+@media (prefers-contrast: more) {
+  .product-card,
+  .filter-pill,
+  .dossier-tab,
+  .sizing-form {
+    border-width: 2px;
+  }
+}
