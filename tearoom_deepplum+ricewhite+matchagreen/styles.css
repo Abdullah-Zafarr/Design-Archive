@@ -1460,3 +1460,11 @@ body {
 .cultivar-card:focus-within {
   border-color: var(--plum);
 }
+
+/* Mobile 100dvh safe-area bottom padding */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100dvh;
+    padding-bottom: max(1.75rem, env(safe-area-inset-bottom));
+  }
+}
