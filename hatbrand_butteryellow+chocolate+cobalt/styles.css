@@ -1434,3 +1434,8 @@ body {
   font-size: 0.7rem;
   color: var(--chocolate);
 }
+
+/* Product card focus-within border polish */
+.product-card:focus-within {
+  border-color: var(--cobalt);
+}
