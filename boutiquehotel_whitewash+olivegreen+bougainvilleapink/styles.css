@@ -1481,3 +1481,17 @@ select {
   background-color: var(--whitewash);
   border-color: var(--olive);
 }
+
+/* Sub-640px spacing and tabular-nums alignment */
+.receipt-code,
+.total-amount,
+.room-number {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .rooms-grid,
+  .rhythm-facts {
+    gap: 1rem;
+  }
+}
