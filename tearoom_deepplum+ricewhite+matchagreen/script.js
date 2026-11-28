@@ -401,4 +401,39 @@
       liveAnnouncer.textContent = message;
     });
   }
+
+// Roving tabindex keyboard navigation for cultivar filter and prep tablists
+  function wireRovingTablist(containerSelector, buttonSelector) {
+    const container = document.querySelector(containerSelector);
+    if (!container) return;
+    const buttons = [...container.querySelectorAll(buttonSelector)];
+    const syncRoving = () => {
+      buttons.forEach((btn) => {
+        btn.setAttribute('tabindex', btn.getAttribute('aria-selected') === 'true' ? '0' : '-1');
+      });
+    };
+    buttons.forEach((btn, idx) => {
+      btn.addEventListener('click', syncRoving);
+      btn.addEventListener('keydown', (event) => {
+        let nextIdx = null;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+          nextIdx = (idx + 1) % buttons.length;
+        } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+          nextIdx = (idx - 1 + buttons.length) % buttons.length;
+        } else if (event.key === 'Home') {
+          nextIdx = 0;
+        } else if (event.key === 'End') {
+          nextIdx = buttons.length - 1;
+        }
+        if (nextIdx !== null) {
+          event.preventDefault();
+          buttons[nextIdx].click();
+          buttons[nextIdx].focus();
+        }
+      });
+    });
+    syncRoving();
+  }
+  wireRovingTablist('.filter-bar', '.filter-tab');
+  wireRovingTablist('.prep-tabs', '.prep-tab');
 })();
