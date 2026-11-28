@@ -464,4 +464,31 @@
     }
   });
   customForm?.addEventListener('submit', saveBag);
+
+// IntersectionObserver scroll-spy for topbar navigation links
+  const topLinks = [...document.querySelectorAll('.topbar-links a')];
+  if ('IntersectionObserver' in window && topLinks.length) {
+    const sectionMap = [
+      { id: 'silhouettes', href: '#silhouettes' },
+      { id: 'workshop', href: '#workshop' },
+      { id: 'atelier', href: '#atelier' },
+    ];
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const href = '#' + entry.target.id;
+            topLinks.forEach((link) => {
+              link.classList.toggle('is-current', link.getAttribute('href') === href);
+            });
+          }
+        });
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: 0.01 }
+    );
+    sectionMap.forEach(({ id }) => {
+      const sec = document.getElementById(id);
+      if (sec) spy.observe(sec);
+    });
+  }
 })();
