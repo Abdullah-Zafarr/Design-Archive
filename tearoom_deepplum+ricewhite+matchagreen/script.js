@@ -522,4 +522,9 @@
       announce(`Mill order confirmed with code ${confirmedCode.textContent}`);
     }
   });
+
+// Print mill slip trigger
+  document.getElementById('print-receipt-btn')?.addEventListener('click', () => {
+    window.print();
+  });
 })();
