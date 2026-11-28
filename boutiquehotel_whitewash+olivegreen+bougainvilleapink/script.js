@@ -464,4 +464,35 @@
       requestAnimationFrame(() => target.focus());
     }
   });
+
+// Persist stay calculator selections in localStorage
+  const ASPRO_STORAGE_KEY = 'aspro_kimolos_stay_v1';
+  function saveStayDraft() {
+    try {
+      const payload = {
+        room: roomSelect?.value || 'Psathi Suite',
+        month: monthSelect?.value || 'May',
+        nights,
+        breakfast: Boolean(addonBreakfast?.checked),
+        shuttle: Boolean(addonShuttle?.checked),
+      };
+      localStorage.setItem(ASPRO_STORAGE_KEY, JSON.stringify(payload));
+    } catch {}
+  }
+  try {
+    const savedRaw = localStorage.getItem(ASPRO_STORAGE_KEY);
+    if (savedRaw) {
+      const saved = JSON.parse(savedRaw);
+      if (saved.month && monthSelect) monthSelect.value = saved.month;
+      if (typeof saved.nights === 'number' && saved.nights >= 2 && saved.nights <= 14) {
+        nights = saved.nights;
+      }
+      if (typeof saved.breakfast === 'boolean' && addonBreakfast) addonBreakfast.checked = saved.breakfast;
+      if (typeof saved.shuttle === 'boolean' && addonShuttle) addonShuttle.checked = saved.shuttle;
+      if (saved.room && ROOM_RATES[saved.room]) selectRoom(saved.room, false);
+    }
+  } catch {}
+  reserveForm?.addEventListener('change', saveStayDraft);
+  nightsDec?.addEventListener('click', saveStayDraft);
+  nightsInc?.addEventListener('click', saveStayDraft);
 })();
