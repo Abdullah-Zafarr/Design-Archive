@@ -1449,3 +1449,25 @@ body {
     border-width: 2px;
   }
 }
+
+/* Windows High Contrast mode fallbacks */
+@media (forced-colors: active) {
+  .filter-pill,
+  .dossier-tab,
+  .hero-cta,
+  .btn-cobalt,
+  .add-bag-btn,
+  .print-receipt-btn {
+    border: 1px solid ButtonText;
+  }
+
+  .filter-pill.is-active,
+  .dossier-tab.is-active {
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+  }
+}
