@@ -436,4 +436,15 @@
   }
   wireRovingTablist('.filter-bar', '.filter-tab');
   wireRovingTablist('.prep-tabs', '.prep-tab');
+
+// Slash key shortcut focuses cultivar filter tabs
+  document.addEventListener('keydown', (event) => {
+    const tag = document.activeElement?.tagName;
+    if (event.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+      event.preventDefault();
+      const firstTab = document.querySelector('.filter-tab[aria-selected="true"]') || document.querySelector('.filter-tab');
+      firstTab?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      firstTab?.focus({ preventScroll: true });
+    }
+  });
 })();
