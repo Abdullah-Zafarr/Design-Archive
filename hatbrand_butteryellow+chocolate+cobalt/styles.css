@@ -1492,3 +1492,24 @@ body {
     color: #000000 !important;
   }
 }
+
+/* Printable custom spec button */
+.print-receipt-btn {
+  margin-top: 0.75rem;
+  appearance: none;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(66, 30, 14, 0.35);
+  background-color: transparent;
+  color: var(--chocolate);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.print-receipt-btn:hover {
+  background-color: rgba(66, 30, 14, 0.08);
+  border-color: var(--chocolate);
+}
