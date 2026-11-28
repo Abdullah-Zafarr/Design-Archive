@@ -448,4 +448,20 @@
       searchTrigger?.click();
     }
   });
+
+// Restore focus to opener when Escape closes modal or drawer
+  let lastTriggerEl = null;
+  searchTrigger?.addEventListener('click', () => {
+    lastTriggerEl = searchTrigger;
+  });
+  menuToggle?.addEventListener('click', () => {
+    lastTriggerEl = menuToggle;
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && lastTriggerEl) {
+      const target = lastTriggerEl;
+      lastTriggerEl = null;
+      requestAnimationFrame(() => target.focus());
+    }
+  });
 })();
