@@ -1393,3 +1393,13 @@ select {
     padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
   }
 }
+
+/* High-contrast preference enhancement */
+@media (prefers-contrast: more) {
+  .room-card,
+  .filter-tab,
+  .rhythm-tab,
+  .summary-card {
+    border-width: 2px;
+  }
+}
