@@ -1403,3 +1403,26 @@ select {
     border-width: 2px;
   }
 }
+
+/* Windows High Contrast mode fallbacks */
+@media (forced-colors: active) {
+  .nav-pill,
+  .filter-tab,
+  .rhythm-tab,
+  .btn-primary,
+  .btn-secondary,
+  .print-receipt-btn {
+    border: 1px solid ButtonText;
+  }
+
+  .filter-tab.is-active,
+  .rhythm-tab.is-active,
+  .nav-pill.is-current {
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+  }
+}
