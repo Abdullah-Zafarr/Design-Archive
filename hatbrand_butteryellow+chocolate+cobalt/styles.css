@@ -1422,3 +1422,15 @@ body {
 .topbar-links a.is-current {
   border-bottom-color: var(--chocolate);
 }
+
+/* Search keycap badge styling */
+.search-count kbd {
+  display: inline-block;
+  padding: 0.08rem 0.35rem;
+  border-radius: 4px;
+  border: 1px solid rgba(66, 30, 14, 0.28);
+  background-color: var(--butter);
+  font-family: inherit;
+  font-size: 0.7rem;
+  color: var(--chocolate);
+}
