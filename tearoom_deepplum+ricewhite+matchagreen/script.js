@@ -447,4 +447,11 @@
       firstTab?.focus({ preventScroll: true });
     }
   });
+
+// Restore focus to menu button on Escape when mobile drawer is open
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && navDrawer?.classList.contains('is-open')) {
+      setDrawerOpen(false);
+    }
+  });
 })();
