@@ -511,4 +511,9 @@
   customForm?.addEventListener('submit', () => {
     if (receiptCopy?.textContent) announce(receiptCopy.textContent);
   });
+
+// Print atelier specification receipt
+  document.getElementById('print-receipt-btn')?.addEventListener('click', () => {
+    window.print();
+  });
 })();
