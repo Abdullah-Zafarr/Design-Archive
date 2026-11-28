@@ -1468,3 +1468,14 @@ body {
     padding-bottom: max(1.75rem, env(safe-area-inset-bottom));
   }
 }
+
+/* High-contrast preference enhancement */
+@media (prefers-contrast: more) {
+  .cultivar-card,
+  .filter-tab,
+  .prep-tab,
+  .prep-panel,
+  .receipt-card {
+    border-width: 2px;
+  }
+}
