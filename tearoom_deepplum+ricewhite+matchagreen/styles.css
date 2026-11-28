@@ -1521,3 +1521,34 @@ body {
     color: #000000 !important;
   }
 }
+
+/* Printable mill slip button styling */
+.receipt-actions {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.receipt-actions .reset-order-btn {
+  margin-top: 0;
+}
+
+.print-receipt-btn {
+  width: 100%;
+  appearance: none;
+  background-color: transparent;
+  color: var(--plum);
+  border: 1px solid var(--line-dark);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.72rem 1.25rem;
+  cursor: pointer;
+  transition: background-color 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+
+.print-receipt-btn:hover {
+  background-color: rgba(61, 18, 25, 0.08);
+  border-color: var(--plum);
+}
