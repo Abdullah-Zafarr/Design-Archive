@@ -1426,3 +1426,31 @@ select {
     outline: 2px solid Highlight;
   }
 }
+
+/* Print stylesheet for seasonal stay inquiries */
+@media print {
+  .topbar,
+  .mobile-menu-btn,
+  .search-dialog,
+  .search-backdrop,
+  .nav-drawer,
+  .drawer-backdrop,
+  .filter-bar,
+  .print-receipt-btn,
+  .site-footer {
+    display: none !important;
+  }
+
+  body,
+  .chapter,
+  .summary-card {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 0;
+    page-break-after: avoid;
+  }
+}
