@@ -439,4 +439,13 @@
   }
   wireRovingTablist('.filter-bar', '.filter-tab');
   wireRovingTablist('.rhythm-tablist', '.rhythm-tab');
+
+// Global slash shortcut to open room & island search
+  document.addEventListener('keydown', (event) => {
+    const tag = document.activeElement?.tagName;
+    if (event.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+      event.preventDefault();
+      searchTrigger?.click();
+    }
+  });
 })();
