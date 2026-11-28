@@ -1431,3 +1431,10 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Scroll-spy active indicator on topbar links */
+.topbar-links a.is-current {
+  color: var(--matcha);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
