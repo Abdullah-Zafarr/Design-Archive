@@ -1455,3 +1455,8 @@ body {
   font-size: 0.72rem;
   color: var(--rice);
 }
+
+/* Cultivar card focus-within elevation border */
+.cultivar-card:focus-within {
+  border-color: var(--plum);
+}
