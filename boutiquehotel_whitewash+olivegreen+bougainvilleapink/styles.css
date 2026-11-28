@@ -1380,3 +1380,8 @@ select {
   font-size: 0.72rem;
   color: var(--olive);
 }
+
+/* Suite card border contrast refinement */
+.room-card:focus-within {
+  border-color: var(--bougainvillea-deep);
+}
