@@ -454,4 +454,31 @@
       setDrawerOpen(false);
     }
   });
+
+// Persist tin box quantities and counter seat state in localStorage
+  const KOICHA_STORAGE_KEY = 'koicha_uji_box_v1';
+  function saveTinState() {
+    try {
+      localStorage.setItem(KOICHA_STORAGE_KEY, JSON.stringify(state));
+    } catch {}
+  }
+  try {
+    const raw = localStorage.getItem(KOICHA_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed?.tins) {
+        Object.keys(state.tins).forEach((id) => {
+          const val = Number(parsed.tins[id]);
+          if (Number.isInteger(val) && val >= 0 && val <= 12) {
+            state.tins[id] = val;
+          }
+        });
+      }
+      if (typeof parsed?.counterEnabled === 'boolean') state.counterEnabled = parsed.counterEnabled;
+      if (Number.isInteger(parsed?.seats) && parsed.seats >= 1 && parsed.seats <= 6) state.seats = parsed.seats;
+      syncOrderUI();
+    }
+  } catch {}
+  document.getElementById('order')?.addEventListener('click', saveTinState);
+  document.getElementById('mill')?.addEventListener('click', saveTinState);
 })();
