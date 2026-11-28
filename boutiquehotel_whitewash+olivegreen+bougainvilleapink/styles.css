@@ -1385,3 +1385,11 @@ select {
 .room-card:focus-within {
   border-color: var(--bougainvillea-deep);
 }
+
+/* Mobile 100dvh safe-area bottom clearance */
+@media (max-width: 720px) {
+  .hero {
+    min-height: 100dvh;
+    padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+  }
+}
