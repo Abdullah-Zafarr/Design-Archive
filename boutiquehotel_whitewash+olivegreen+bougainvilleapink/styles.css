@@ -1362,3 +1362,21 @@ select {
   color: var(--whitewash);
   border-color: var(--olive);
 }
+
+/* Keyboard shortcut hint & keycap styling */
+.kbd-hint {
+  margin: 0.9rem 0 0;
+  font-size: 0.78rem;
+  color: var(--olive-muted);
+}
+
+.kbd-hint kbd {
+  display: inline-block;
+  padding: 0.1rem 0.4rem;
+  border-radius: 5px;
+  border: 1px solid rgba(49, 54, 7, 0.25);
+  background-color: var(--whitewash);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--olive);
+}
