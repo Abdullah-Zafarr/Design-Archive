@@ -536,4 +536,9 @@
       announce(`Inquiry logged with code ${receiptCode.textContent}`);
     }
   });
+
+// Print seasonal stay inquiry
+  document.getElementById('print-receipt-btn')?.addEventListener('click', () => {
+    window.print();
+  });
 })();
