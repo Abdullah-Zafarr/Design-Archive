@@ -1356,8 +1356,8 @@ body {
 
   .hero {
     height: auto;
-    min-height: 760px;
-    padding-bottom: 2.5rem;
+    min-height: 100dvh;
+    padding-bottom: max(2.5rem, env(safe-area-inset-bottom));
   }
 
   .hero-media {
