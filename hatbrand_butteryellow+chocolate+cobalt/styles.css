@@ -1513,3 +1513,17 @@ body {
   background-color: rgba(66, 30, 14, 0.08);
   border-color: var(--chocolate);
 }
+
+/* Tabular numbers on prices and sizing dimensions */
+.product-price,
+.summary-total,
+.dossier-metrics dd,
+.bag-count-badge {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 620px) {
+  .product-grid {
+    gap: 1rem;
+  }
+}
