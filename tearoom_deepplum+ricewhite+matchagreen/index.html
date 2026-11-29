@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3D1219">
+  <meta name="description" content="KOICHA Uji matcha tea room and stone mill. Single-cultivar ceremonial tins ground in Uji and whisked to order at our Kyoto lacquer counter.">
+  <meta property="og:title" content="KOICHA — Ground in Uji, Whisked to Order">
+  <meta property="og:description" content="Single-cultivar Uji matcha tins, calibrated koicha and usucha whisking specs, and timed lacquer counter tastings.">
+  <meta property="og:type" content="website">
+  <title>KOICHA — Ground in Uji, Whisked to Order</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#mill">Skip to Uji cultivars</a>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Site navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">KOICHA</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile links">
+      <a href="#mill">Tea room</a>
+      <a href="#preparation">Matcha</a>
+      <a href="#order">Visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="drawer-meta">
+      <p class="drawer-meta-label">Kyoto Counter &amp; Uji Mill</p>
+      <p class="drawer-meta-value">Tue–Sun 11:00–19:00</p>
+      <p class="drawer-meta-value">counter@koicha-uji.example</p>
+    </div>
+  </aside>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <img
+      src="assets/koicha-hero.jpg"
+      alt="Overhead view of a deep plum lacquer tray holding a black ceramic chawan filled with bright green whisked matcha beside a bamboo chasen whisk and chashaku scoop"
+      class="hero-media"
+      width="1600"
+      height="900"
+      decoding="async"
+      fetchpriority="high"
+    >
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <nav class="topbar" aria-label="Primary">
+        <ul class="topbar-links">
+          <li><a href="#mill">Tea room</a></li>
+          <li><a href="#preparation">Matcha</a></li>
+          <li><a href="#order">Visit</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="hero-headline-block">
+        <h1 class="hero-title">KOICHA</h1>
+        <p class="hero-subtitle">GROUND IN UJI · WHISKED TO ORDER</p>
+      </div>
+
+      <div class="hero-bottom">
+        <a href="#order" class="hero-cta">Order matcha</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 / Single-Cultivar Uji Mill (Rice White Register) -->
+    <section class="chapter chapter-rice" id="mill" aria-labelledby="mill-heading">
+      <div class="container">
+        <div class="chapter-header">
+          <p class="chapter-eyebrow">01 / Single-cultivar Uji mill</p>
+          <div class="chapter-intro-row">
+            <h2 class="chapter-title" id="mill-heading">Stone-milled in small batches from shaded Uji gardens.</h2>
+            <p class="chapter-copy">
+              First-flush tencha leaves rest in cold storage and pass through slow granite mills each Tuesday. Filter by preparation style and add 30 g nitrogen-sealed tins directly to your box.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-bar" role="tablist" aria-label="Filter Uji cultivars by preparation style">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="koicha">Koicha Thick</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="usucha">Usucha Thin</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="seasonal">Seasonal Harvest</button>
+          </div>
+          <div class="filter-meta">
+            <p class="filter-status" id="cultivar-status" aria-live="polite">Showing 6 of 6 cultivars</p>
+            <a href="#order" class="box-jump-link" id="box-jump-link">
+              Tin Box (<span id="box-count-pill">1</span>)
+            </a>
+          </div>
+        </div>
+
+        <div class="cultivar-grid" id="cultivar-grid">
+          <article class="cultivar-card" data-category="koicha" data-tin-id="samidori">
+            <div class="cultivar-card-top">
+              <span class="cultivar-badge cultivar-badge-loud">Koicha Thick</span>
+              <span class="cultivar-code">UJI-01</span>
+            </div>
+            <h3 class="cultivar-name">Samidori First Flush</h3>
+            <p class="cultivar-origin">Shirakawa River Valley · 28-day reed shade</p>
+            <p class="cultivar-desc">Dense broth texture with steamed edamame aroma, sweet kelp finish, and minimal bitterness when kneaded thick.</p>
+            <dl class="cultivar-specs">
+              <div>
+                <dt>Harvest</dt>
+                <dd>May 2026</dd>
+              </div>
+              <div>
+                <dt>Grind</dt>
+                <dd>40 g / hr</dd>
+              </div>
+              <div>
+                <dt>Water Temp</dt>
+                <dd>76 °C</dd>
+              </div>
+              <div>
+                <dt>30 g Tin</dt>
+                <dd>$42</dd>
+              </div>
+            </dl>
+            <div class="cultivar-card-footer">
+              <span class="tin-in-box" data-tin-status="samidori">1 in box</span>
+              <button type="button" class="add-tin-btn" data-add-tin="samidori">Add to Tin Box</button>
+            </div>
+          </article>
+
+          <article class="cultivar-card" data-category="usucha" data-tin-id="okumidori">
+            <div class="cultivar-card-top">
+              <span class="cultivar-badge">Usucha Thin</span>
+              <span class="cultivar-code">UJI-02</span>
+            </div>
+            <h3 class="cultivar-name">Okumidori Stone-Milled</h3>
+            <p class="cultivar-origin">Wazuka Slope · 21-day canopy shade</p>
+            <p class="cultivar-desc">Bright emerald crema with crisp roasted pistachio sweetness and clean mineral lift suited for daily whisking.</p>
+            <dl class="cultivar-specs">
+              <div>
+                <dt>Harvest</dt>
+                <dd>May 2026</dd>
+              </div>
+              <div>
+                <dt>Grind</dt>
+                <dd>45 g / hr</dd>
+              </div>
+              <div>
+                <dt>Water Temp</dt>
+                <dd>78 °C</dd>
+              </div>
+              <div>
+                <dt>30 g Tin</dt>
+                <dd>$38</dd>
+              </div>
+            </dl>
+            <div class="cultivar-card-footer">
+              <span class="tin-in-box" data-tin-status="okumidori">0 in box</span>
+              <button type="button" class="add-tin-btn" data-add-tin="okumidori">Add to Tin Box</button>
+            </div>
+          </article>
+
+          <article class="cultivar-card" data-category="koicha" data-tin-id="gokou">
+            <div class="cultivar-card-top">
+              <span class="cultivar-badge cultivar-badge-loud">Koicha Thick</span>
+              <span class="cultivar-code">UJI-03</span>
+            </div>
+            <h3 class="cultivar-name">Gokou Koicha Reserve</h3>
+            <p class="cultivar-origin">Uji-Tawara Heritage Plot · 30-day straw shade</p>
+            <p class="cultivar-desc">Heirloom cultivar prized for velvety custard viscosity, warm cream notes, and lingering savory umami.</p>
+            <dl class="cultivar-specs">
+              <div>
+                <dt>Harvest</dt>
+                <dd>May 2026</dd>
+              </div>
+              <div>
+                <dt>Grind</dt>
+                <dd>35 g / hr</dd>
+              </div>
+              <div>
+                <dt>Water Temp</dt>
+                <dd>75 °C</dd>
+              </div>
+              <div>
+                <dt>30 g Tin</dt>
+                <dd>$52</dd>
+              </div>
+            </dl>
+            <div class="cultivar-card-footer">
+              <span class="tin-in-box" data-tin-status="gokou">0 in box</span>
+              <button type="button" class="add-tin-btn" data-add-tin="gokou">Add to Tin Box</button>
+            </div>
+          </article>
+
+          <article class="cultivar-card" data-category="seasonal" data-tin-id="asahi">
+            <div class="cultivar-card-top">
+              <span class="cultivar-badge">Seasonal Harvest</span>
+              <span class="cultivar-code">UJI-04</span>
+            </div>
+            <h3 class="cultivar-name">Asahi Single Estate</h3>
+            <p class="cultivar-origin">Uji River Alluvial Bank · 32-day hand-picked</p>
+            <p class="cultivar-desc">Low-yield riverside tencha with vivid jade liqueur, sweet white cocoa body, and zero dry astringency.</p>
+            <dl class="cultivar-specs">
+              <div>
+                <dt>Harvest</dt>
+                <dd>Early May</dd>
+              </div>
+              <div>
+                <dt>Grind</dt>
+                <dd>32 g / hr</dd>
+              </div>
+              <div>
+                <dt>Water Temp</dt>
+                <dd>74 °C</dd>
+              </div>
+              <div>
+                <dt>30 g Tin</dt>
+                <dd>$58</dd>
+              </div>
+            </dl>
+            <div class="cultivar-card-footer">
+              <span class="tin-in-box" data-tin-status="asahi">0 in box</span>
+              <button type="button" class="add-tin-btn" data-add-tin="asahi">Add to Tin Box</button>
+            </div>
+          </article>
+
+          <article class="cultivar-card" data-category="usucha" data-tin-id="hikari">
+            <div class="cultivar-card-top">
+              <span class="cultivar-badge">Usucha Thin</span>
+              <span class="cultivar-code">UJI-05</span>
+            </div>
+            <h3 class="cultivar-name">Uji Hikari Shade-Grown</h3>
+            <p class="cultivar-origin">Ogura Estate · 24-day covered tencha</p>
+            <p class="cultivar-desc">Balanced everyday bowl with tight micro-foam stability, sweet green walnut aroma, and brisk finish.</p>
+            <dl class="cultivar-specs">
+              <div>
+                <dt>Harvest</dt>
+                <dd>May 2026</dd>
+              </div>
+              <div>
+                <dt>Grind</dt>
+                <dd>42 g / hr</dd>
+              </div>
+              <div>
+                <dt>Water Temp</dt>
+                <dd>80 °C</dd>
+              </div>
+              <div>
+                <dt>30 g Tin</dt>
+                <dd>$36</dd>
+              </div>
+            </dl>
+            <div class="cultivar-card-footer">
+              <span class="tin-in-box" data-tin-status="hikari">0 in box</span>
+              <button type="button" class="add-tin-btn" data-add-tin="hikari">Add to Tin Box</button>
+            </div>
+          </article>
+
+          <article class="cultivar-card" data-category="seasonal" data-tin-id="kuradashi">
+            <div class="cultivar-card-top">
+              <span class="cultivar-badge">Seasonal Harvest</span>
+              <span class="cultivar-code">UJI-06</span>
+            </div>
+            <h3 class="cultivar-name">Kuradashi Autumn Cellared</h3>
+            <p class="cultivar-origin">Uji Stone Vault · 6-month cold maturation</p>
+            <p class="cultivar-desc">Spring tencha aged in ceramic jars until November, rounding grassy top notes into mellow toasted sesame depth.</p>
+            <dl class="cultivar-specs">
+              <div>
+                <dt>Harvest</dt>
+                <dd>Nov Release</dd>
+              </div>
+              <div>
+                <dt>Grind</dt>
+                <dd>38 g / hr</dd>
+              </div>
+              <div>
+                <dt>Water Temp</dt>
+                <dd>76 °C</dd>
+              </div>
+              <div>
+                <dt>30 g Tin</dt>
+                <dd>$46</dd>
+              </div>
+            </dl>
+            <div class="cultivar-card-footer">
+              <span class="tin-in-box" data-tin-status="kuradashi">0 in box</span>
+              <button type="button" class="add-tin-btn" data-add-tin="kuradashi">Add to Tin Box</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="cultivar-empty" hidden>
+          <p class="empty-code">00</p>
+          <p class="empty-text">No cultivars match this filter.</p>
+          <button type="button" class="empty-reset-btn" id="reset-filter-btn">Show all cultivars</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Whisking & Preparation (Deeper Lacquer Register) -->
+    <section class="chapter chapter-lacquer" id="preparation" aria-labelledby="prep-heading">
+      <div class="container">
+        <div class="chapter-header">
+          <p class="chapter-eyebrow chapter-eyebrow-light">02 / Whisking &amp; preparation</p>
+          <div class="chapter-intro-row">
+            <h2 class="chapter-title chapter-title-light" id="prep-heading">Water ratio, temperature, and chasen cadence by bowl style.</h2>
+            <p class="chapter-copy chapter-copy-light">
+              Every gram is sifted through a 60-mesh brass screen before water meets the bowl. Switch preparation modes to inspect exact ratios, whisk speed, and flavor balance.
+            </p>
+          </div>
+        </div>
+
+        <div class="prep-tabs" role="tablist" aria-label="Matcha preparation styles">
+          <button
+            type="button"
+            class="prep-tab is-active"
+            role="tab"
+            id="tab-koicha"
+            aria-selected="true"
+            aria-controls="prep-panel"
+            data-mode="koicha"
+          >
+            Koicha · Thick Kneaded
+          </button>
+          <button
+            type="button"
+            class="prep-tab"
+            role="tab"
+            id="tab-usucha"
+            aria-selected="false"
+            aria-controls="prep-panel"
+            data-mode="usucha"
+          >
+            Usucha · Micro-Foam
+          </button>
+          <button
+            type="button"
+            class="prep-tab"
+            role="tab"
+            id="tab-iced"
+            aria-selected="false"
+            aria-controls="prep-panel"
+            data-mode="iced"
+          >
+            Cold Whisk · Iced
+          </button>
+        </div>
+
+        <div class="prep-panel" id="prep-panel" role="tabpanel" aria-labelledby="tab-koicha">
+          <div class="prep-grid">
+            <div class="prep-summary">
+              <div class="prep-ratio-pill">
+                <span class="prep-ratio-label">Matcha to Water</span>
+                <strong class="prep-ratio-value" id="prep-ratio">3 g : 35 ml</strong>
+              </div>
+              <h3 class="prep-title" id="prep-title">Koicha Thick Kneaded</h3>
+              <p class="prep-desc" id="prep-desc">
+                Folded slowly along the chawan base with a 64-tine bamboo whisk rather than whipped. Produces a glossy, coat-the-spoon emulsion with concentrated sweetness and zero foam.
+              </p>
+              <dl class="prep-specs">
+                <div>
+                  <dt>Water Temp</dt>
+                  <dd id="prep-temp">76 °C</dd>
+                </div>
+                <div>
+                  <dt>Whisking Cadence</dt>
+                  <dd id="prep-cadence">45 sec slow figure-eight</dd>
+                </div>
+                <div>
+                  <dt>Recommended Chasen</dt>
+                  <dd id="prep-chasen">64-tine heavy bamboo</dd>
+                </div>
+                <div>
+                  <dt>Best Cultivars</dt>
+                  <dd id="prep-cultivars">Samidori · Gokou · Asahi</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="prep-profile-card">
+              <div class="profile-header">
+                <span class="profile-eyebrow">Tasting balance</span>
+                <span class="profile-bowl-note" id="prep-bowl-note">Served in warmed Raku chawan</span>
+              </div>
+
+              <div class="meter-list">
+                <div class="meter-row">
+                  <div class="meter-label-row">
+                    <span class="meter-name">Umami</span>
+                    <span class="meter-score" id="score-umami">9.4 / 10</span>
+                  </div>
+                  <div class="meter-track" role="progressbar" aria-label="Umami intensity" aria-valuemin="0" aria-valuemax="10" aria-valuenow="9.4" id="track-umami">
+                    <div class="meter-fill" id="bar-umami" style="width: 94%;"></div>
+                  </div>
+                </div>
+
+                <div class="meter-row">
+                  <div class="meter-label-row">
+                    <span class="meter-name">Sweetness</span>
+                    <span class="meter-score" id="score-sweetness">8.8 / 10</span>
+                  </div>
+                  <div class="meter-track" role="progressbar" aria-label="Sweetness intensity" aria-valuemin="0" aria-valuemax="10" aria-valuenow="8.8" id="track-sweetness">
+                    <div class="meter-fill" id="bar-sweetness" style="width: 88%;"></div>
+                  </div>
+                </div>
+
+                <div class="meter-row">
+                  <div class="meter-label-row">
+                    <span class="meter-name">Astringency</span>
+                    <span class="meter-score" id="score-astringency">1.4 / 10</span>
+                  </div>
+                  <div class="meter-track" role="progressbar" aria-label="Astringency intensity" aria-valuemin="0" aria-valuemax="10" aria-valuenow="1.4" id="track-astringency">
+                    <div class="meter-fill" id="bar-astringency" style="width: 14%;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profile-footer">
+                <p class="profile-tip" id="prep-tip">Pre-warm the bowl with 80 °C water and wipe dry with linen before sifting.</p>
+                <a href="#order" class="profile-order-link" id="prep-order-link">Order tins for this style</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Order Matcha & Tea Room Counter (Deep Plum Register) -->
+    <section class="chapter chapter-plum" id="order" aria-labelledby="order-heading">
+      <div class="container">
+        <div class="chapter-header">
+          <p class="chapter-eyebrow chapter-eyebrow-light">03 / Order matcha &amp; tea room counter</p>
+          <div class="chapter-intro-row">
+            <h2 class="chapter-title chapter-title-light" id="order-heading">Build a tin box or reserve a lacquer counter flight.</h2>
+            <p class="chapter-copy chapter-copy-light">
+              Select stone-milled 30 g tins for dispatch or Kyoto counter pickup. Add an optional 45-minute guided tasting seat at our six-person plum lacquer bar.
+            </p>
+          </div>
+        </div>
+
+        <div class="order-layout">
+          <form class="order-form" id="order-form" novalidate>
+            <fieldset class="tin-fieldset">
+              <legend class="fieldset-legend">30 g Nitrogen-Sealed Tins</legend>
+              <div class="tin-list" id="tin-list">
+                <div class="tin-row">
+                  <div class="tin-info">
+                    <span class="tin-name">Samidori First Flush</span>
+                    <span class="tin-price">$42 each · Koicha</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" data-tin="samidori" data-delta="-1" aria-label="Decrease Samidori First Flush">−</button>
+                    <span class="stepper-val" id="qty-samidori" aria-live="polite">1</span>
+                    <button type="button" class="stepper-btn" data-tin="samidori" data-delta="1" aria-label="Increase Samidori First Flush">+</button>
+                  </div>
+                </div>
+
+                <div class="tin-row">
+                  <div class="tin-info">
+                    <span class="tin-name">Okumidori Stone-Milled</span>
+                    <span class="tin-price">$38 each · Usucha</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" data-tin="okumidori" data-delta="-1" aria-label="Decrease Okumidori Stone-Milled">−</button>
+                    <span class="stepper-val" id="qty-okumidori" aria-live="polite">0</span>
+                    <button type="button" class="stepper-btn" data-tin="okumidori" data-delta="1" aria-label="Increase Okumidori Stone-Milled">+</button>
+                  </div>
+                </div>
+
+                <div class="tin-row">
+                  <div class="tin-info">
+                    <span class="tin-name">Gokou Koicha Reserve</span>
+                    <span class="tin-price">$52 each · Koicha</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" data-tin="gokou" data-delta="-1" aria-label="Decrease Gokou Koicha Reserve">−</button>
+                    <span class="stepper-val" id="qty-gokou" aria-live="polite">0</span>
+                    <button type="button" class="stepper-btn" data-tin="gokou" data-delta="1" aria-label="Increase Gokou Koicha Reserve">+</button>
+                  </div>
+                </div>
+
+                <div class="tin-row">
+                  <div class="tin-info">
+                    <span class="tin-name">Asahi Single Estate</span>
+                    <span class="tin-price">$58 each · Seasonal</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" data-tin="asahi" data-delta="-1" aria-label="Decrease Asahi Single Estate">−</button>
+                    <span class="stepper-val" id="qty-asahi" aria-live="polite">0</span>
+                    <button type="button" class="stepper-btn" data-tin="asahi" data-delta="1" aria-label="Increase Asahi Single Estate">+</button>
+                  </div>
+                </div>
+
+                <div class="tin-row">
+                  <div class="tin-info">
+                    <span class="tin-name">Uji Hikari Shade-Grown</span>
+                    <span class="tin-price">$36 each · Usucha</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" data-tin="hikari" data-delta="-1" aria-label="Decrease Uji Hikari Shade-Grown">−</button>
+                    <span class="stepper-val" id="qty-hikari" aria-live="polite">0</span>
+                    <button type="button" class="stepper-btn" data-tin="hikari" data-delta="1" aria-label="Increase Uji Hikari Shade-Grown">+</button>
+                  </div>
+                </div>
+
+                <div class="tin-row">
+                  <div class="tin-info">
+                    <span class="tin-name">Kuradashi Autumn Cellared</span>
+                    <span class="tin-price">$46 each · Seasonal</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" data-tin="kuradashi" data-delta="-1" aria-label="Decrease Kuradashi Autumn Cellared">−</button>
+                    <span class="stepper-val" id="qty-kuradashi" aria-live="polite">0</span>
+                    <button type="button" class="stepper-btn" data-tin="kuradashi" data-delta="1" aria-label="Increase Kuradashi Autumn Cellared">+</button>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="counter-toggle-box">
+              <div class="counter-toggle-header">
+                <div>
+                  <label class="toggle-title" for="counter-toggle">Reserve Tea Room Counter Seat</label>
+                  <p class="toggle-sub">45-min guided Koicha &amp; Usucha flight in Kyoto · $24 per seat</p>
+                </div>
+                <button
+                  type="button"
+                  class="switch-btn"
+                  id="counter-toggle"
+                  role="switch"
+                  aria-checked="false"
+                >
+                  <span class="switch-knob" aria-hidden="true"></span>
+                  <span class="sr-only">Toggle tea room counter seating reservation</span>
+                </button>
+              </div>
+
+              <div class="counter-fields" id="counter-fields" hidden>
+                <div class="form-row-two">
+                  <div class="field-group">
+                    <label for="seating-date">Counter Date</label>
+                    <input type="date" id="seating-date" name="seatingDate">
+                  </div>
+                  <div class="field-group">
+                    <label for="seating-window">Seating Time</label>
+                    <select id="seating-window" name="seatingWindow">
+                      <option value="11:30 Morning Mill">11:30 Morning Mill</option>
+                      <option value="13:30 Koicha Flight">13:30 Koicha Flight</option>
+                      <option value="15:30 Afternoon Whisk">15:30 Afternoon Whisk</option>
+                      <option value="17:30 Dusk Counter">17:30 Dusk Counter</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="seats-row">
+                  <span class="seats-label">Counter Seats ($24 each)</span>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" id="seats-minus" aria-label="Decrease counter seats">−</button>
+                    <span class="stepper-val" id="qty-seats" aria-live="polite">1</span>
+                    <button type="button" class="stepper-btn" id="seats-plus" aria-label="Increase counter seats">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="field-group">
+                <label for="guest-name">Order Name</label>
+                <input type="text" id="guest-name" name="guestName" placeholder="Full name for mill label" autocomplete="name" required>
+              </div>
+              <div class="field-group">
+                <label for="guest-email">Email for Mill Dispatch</label>
+                <input type="email" id="guest-email" name="guestEmail" placeholder="name@domain.example" autocomplete="email" required>
+              </div>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <div class="order-submit-row">
+              <div class="total-block">
+                <span class="total-label">Order Total</span>
+                <span class="total-amount" id="live-total">$42.00</span>
+              </div>
+              <button type="submit" class="submit-btn">Confirm Tin &amp; Counter Order</button>
+            </div>
+          </form>
+
+          <aside class="receipt-card" id="receipt-card" aria-live="polite">
+            <div class="receipt-placeholder" id="receipt-placeholder">
+              <p class="receipt-eyebrow">UJI MILL DISPATCH SUMMARY</p>
+              <h3 class="receipt-heading">Ready for milling</h3>
+              <ul class="receipt-notes">
+                <li>Tins are stone-ground Tuesday and sealed under nitrogen within 20 minutes.</li>
+                <li>Counter tastings include two freshly whisked bowls and seasonal wagashi.</li>
+                <li>Unopened tins hold peak aroma for 6 months refrigerated at 4 °C.</li>
+              </ul>
+              <dl class="receipt-live-breakdown">
+                <div>
+                  <dt>Selected Tins</dt>
+                  <dd id="summary-tins">1 × Samidori First Flush</dd>
+                </div>
+                <div>
+                  <dt>Counter Tasting</dt>
+                  <dd id="summary-counter">Not included</dd>
+                </div>
+                <div>
+                  <dt>Estimated Total</dt>
+                  <dd id="summary-total">$42.00</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="receipt-confirmed" id="receipt-confirmed" hidden>
+              <p class="receipt-eyebrow">CONFIRMED ORDER CODE</p>
+              <p class="receipt-code" id="confirmed-code">KCH-2026-4108</p>
+              <dl class="receipt-details">
+                <div>
+                  <dt>Name</dt>
+                  <dd id="confirmed-name">—</dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd id="confirmed-email">—</dd>
+                </div>
+                <div>
+                  <dt>Tins</dt>
+                  <dd id="confirmed-tins">—</dd>
+                </div>
+                <div>
+                  <dt>Counter Seat</dt>
+                  <dd id="confirmed-counter">—</dd>
+                </div>
+                <div>
+                  <dt>Total</dt>
+                  <dd id="confirmed-total">—</dd>
+                </div>
+              </dl>
+              <button type="button" class="reset-order-btn" id="reset-order-btn">Start Another Order</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Deep Lacquer #1D060A) -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-label">Uji Mill &amp; Tea Room</p>
+          <p class="footer-text">42 Shirakawa-Naka, Uji<br>Kyoto 611-0022, Japan</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Tea Room Hours</p>
+          <p class="footer-text">Tue–Sun 11:00–19:00<br>Closed Mondays for stone milling</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Counter Contact</p>
+          <p class="footer-text">counter@koicha-uji.example<br>+81 75 555 0148</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Navigate</p>
+          <ul class="footer-nav">
+            <li><a href="#mill">Tea room</a></li>
+            <li><a href="#preparation">Matcha</a></li>
+            <li><a href="#order">Visit</a></li>
+            <li><a href="#top">Top</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <span class="footer-wordmark">KOICHA</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
