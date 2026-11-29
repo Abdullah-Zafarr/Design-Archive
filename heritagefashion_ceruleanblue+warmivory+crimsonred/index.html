@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#175A7B">
+  <meta name="description" content="Modern Heritage — Autumn Collection. Tailored camel wool, Como mulberry silk, and crimson outerwear proportioned for open-road touring.">
+  <meta property="og:title" content="Modern Heritage — Autumn Collection">
+  <meta property="og:description" content="Classic silhouettes for a new season. Explore camel tailoring, mulberry silk scarves, and crimson wool outerwear.">
+  <meta property="og:type" content="website">
+  <title>Modern Heritage — Autumn Collection</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Modern Heritage",
+    "description": "Autumn Collection womenswear and accessories crafted in Italian virgin wool, Como mulberry silk, and 18k gold vermeil hardware.",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Brera",
+      "addressLocality": "Milan",
+      "addressCountry": "IT"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Hero Poster -->
+  <section id="hero" class="hero" aria-label="Modern Heritage Autumn Collection">
+    <div class="hero-backdrop" aria-hidden="true">
+      <img
+        src="./assets/hero-convertible.jpg"
+        alt=""
+        class="hero-photo"
+        width="1376"
+        height="768"
+      >
+      <div class="hero-scrim-top"></div>
+      <div class="hero-scrim-bottom"></div>
+    </div>
+
+    <header class="topbar" id="topbar">
+      <div class="topbar-left">
+        <button
+          type="button"
+          class="icon-btn menu-trigger"
+          id="open-menu-btn"
+          aria-label="Open navigation menu"
+          aria-controls="nav-drawer"
+          aria-expanded="false"
+        >
+          <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="1" y1="2" x2="19" y2="2"></line>
+            <line x1="1" y1="7" x2="19" y2="7"></line>
+            <line x1="1" y1="12" x2="19" y2="12"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#new-in">New In</a>
+        <a href="#collections">Collections</a>
+        <a href="#lookbook">Lookbook</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="open-search-btn"
+          aria-label="Search collection"
+          aria-controls="search-overlay"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn bag-trigger"
+          id="open-bag-btn"
+          aria-label="Open shopping bag"
+          aria-controls="bag-drawer"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12H5L6 8z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="bag-count" id="header-bag-count" hidden>0</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Autumn Collection</p>
+      <h1 class="hero-title">
+        <span>Modern</span>
+        <br>
+        <span>Heritage</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span>Classic Silhouettes</span>
+        <br>
+        <span>For a New Season</span>
+      </p>
+    </div>
+
+    <div class="hero-cta-wrap">
+      <a href="#new-in" class="hero-cta-pill">
+        <span>Explore Collection</span>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="1" y1="6" x2="14" y2="6"></line>
+          <polyline points="9.5 1.5 14 6 9.5 10.5"></polyline>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <!-- Section 1: New In Capsule (Warm Ivory) -->
+    <section id="new-in" class="section section-ivory" aria-labelledby="heading-new-in">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">01 / Autumn Capsule</p>
+            <h2 id="heading-new-in" class="section-title">New In Arrivals</h2>
+          </div>
+
+          <div class="filter-controls">
+            <div class="filter-tabs" role="tablist" aria-label="Filter collection by category">
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="tailoring">Tailoring</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="outerwear">Outerwear</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="silk-hardware">Silk &amp; Gold</button>
+            </div>
+            <p class="filter-status" id="filter-status" aria-live="polite">Showing 4 of 4 seasonal garments</p>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="tailoring" data-id="camel-blazer">
+            <div class="product-media">
+              <img
+                src="./assets/look-blazer.jpg"
+                alt="Double-breasted camel virgin wool blazer worn with pleated ivory trousers"
+                width="768"
+                height="1024"
+                loading="lazy"
+              >
+              <span class="product-tag">420 GSM Wool</span>
+            </div>
+            <div class="product-body">
+              <div class="product-row">
+                <h3 class="product-name">Brera Double-Breasted Blazer</h3>
+                <span class="product-price">&euro;890</span>
+              </div>
+              <p class="product-meta">Biella virgin wool &middot; Horn buttons &middot; Camel</p>
+              <div class="product-actions">
+                <div class="size-group" role="group" aria-label="Select size for Brera Blazer">
+                  <button type="button" class="size-btn" data-size="XS">XS</button>
+                  <button type="button" class="size-btn is-selected" data-size="S">S</button>
+                  <button type="button" class="size-btn" data-size="M">M</button>
+                  <button type="button" class="size-btn" data-size="L">L</button>
+                </div>
+                <button type="button" class="btn-add" data-add-id="camel-blazer">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="silk-hardware" data-id="silk-scarf-trio">
+            <div class="product-media">
+              <img
+                src="./assets/look-scarf-rings.jpg"
+                alt="Patterned cream and espresso Como mulberry silk square scarf beside three 18k gold signet rings"
+                width="768"
+                height="1024"
+                loading="lazy"
+              >
+              <span class="product-tag">Como Silk</span>
+            </div>
+            <div class="product-body">
+              <div class="product-row">
+                <h3 class="product-name">Como Carre Scarf &amp; Signet Set</h3>
+                <span class="product-price">&euro;420</span>
+              </div>
+              <p class="product-meta">16-momme twill &middot; 18k gold vermeil &middot; 90 cm</p>
+              <div class="product-actions">
+                <div class="size-group" role="group" aria-label="Select size for Como Scarf Set">
+                  <button type="button" class="size-btn is-selected" data-size="OS">OS</button>
+                </div>
+                <button type="button" class="btn-add" data-add-id="silk-scarf-trio">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="outerwear" data-id="riviera-trench">
+            <div class="product-media">
+              <img
+                src="./assets/look-trench.jpg"
+                alt="Sand cotton gabardine trench coat worn with ivory knitwear and crimson leather driving gloves"
+                width="768"
+                height="1024"
+                loading="lazy"
+              >
+              <span class="product-tag">Water-Repellent</span>
+            </div>
+            <div class="product-body">
+              <div class="product-row">
+                <h3 class="product-name">Touring Gabardine Trench</h3>
+                <span class="product-price">&euro;1,140</span>
+              </div>
+              <p class="product-meta">Tight-weave cotton &middot; Raglan sleeve &middot; Warm Sand</p>
+              <div class="product-actions">
+                <div class="size-group" role="group" aria-label="Select size for Touring Trench">
+                  <button type="button" class="size-btn" data-size="XS">XS</button>
+                  <button type="button" class="size-btn is-selected" data-size="S">S</button>
+                  <button type="button" class="size-btn" data-size="M">M</button>
+                  <button type="button" class="size-btn" data-size="L">L</button>
+                </div>
+                <button type="button" class="btn-add" data-add-id="riviera-trench">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="outerwear" data-id="crimson-coat">
+            <div class="product-media">
+              <img
+                src="./assets/look-crimson-coat.jpg"
+                alt="Deep crimson double-faced wool-cashmere coat styled over cream knitwear and camel suede loafers"
+                width="768"
+                height="1024"
+                loading="lazy"
+              >
+              <span class="product-tag is-loud">Signature Red</span>
+            </div>
+            <div class="product-body">
+              <div class="product-row">
+                <h3 class="product-name">Carmine Double-Faced Coat</h3>
+                <span class="product-price">&euro;1,380</span>
+              </div>
+              <p class="product-meta">85% wool 15% cashmere &middot; Hand-finished seams &middot; Crimson</p>
+              <div class="product-actions">
+                <div class="size-group" role="group" aria-label="Select size for Carmine Coat">
+                  <button type="button" class="size-btn" data-size="XS">XS</button>
+                  <button type="button" class="size-btn is-selected" data-size="S">S</button>
+                  <button type="button" class="size-btn" data-size="M">M</button>
+                  <button type="button" class="size-btn" data-size="L">L</button>
+                </div>
+                <button type="button" class="btn-add" data-add-id="crimson-coat">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-code">00</p>
+          <p class="empty-message">No garments match this filter.</p>
+          <button type="button" class="btn-reset-filter" id="reset-filter-btn">Show all 4 garments</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Collections & Material Ledger (Deep Cerulean) -->
+    <section id="collections" class="section section-cerulean" aria-labelledby="heading-collections">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">02 / Houses &amp; Mills</p>
+            <h2 id="heading-collections" class="section-title">Three Autumn Chapters</h2>
+          </div>
+          <p class="section-lead">
+            Cut from archival grand-touring patterns. Unfused shoulders, hand-rolled silk edges, and solid brass hardware built to age across decades.
+          </p>
+        </div>
+
+        <div class="capsule-matrix">
+          <article class="capsule-cell">
+            <span class="capsule-index">01</span>
+            <h3 class="capsule-name">Grand Touring</h3>
+            <p class="capsule-desc">
+              Structured camel jackets and storm-flapped gabardine trenches balanced for open-top coastal roads.
+            </p>
+            <a href="#lookbook" class="capsule-link" data-look-jump="0">Inspect Plate 01 &rarr;</a>
+          </article>
+
+          <article class="capsule-cell">
+            <span class="capsule-index">02</span>
+            <h3 class="capsule-name">Como Silk &amp; Gold</h3>
+            <p class="capsule-desc">
+              Screen-printed 90 cm twill scarves knotted at the hairline alongside Vicenza-cast 18k vermeil rings.
+            </p>
+            <a href="#lookbook" class="capsule-link" data-look-jump="2">Inspect Plate 03 &rarr;</a>
+          </article>
+
+          <article class="capsule-cell">
+            <span class="capsule-index">03</span>
+            <h3 class="capsule-name">Signature Crimson</h3>
+            <p class="capsule-desc">
+              Double-faced wool-cashmere tailoring dyed to match lacquered 1960s coachwork, finished without lining.
+            </p>
+            <a href="#lookbook" class="capsule-link" data-look-jump="3">Inspect Plate 04 &rarr;</a>
+          </article>
+        </div>
+
+        <dl class="spec-ledger" aria-label="Material specifications">
+          <div class="spec-item">
+            <dt>Primary Cloth Weight</dt>
+            <dd class="spec-pop">420 GSM</dd>
+          </div>
+          <div class="spec-item">
+            <dt>Silk Twill Grade</dt>
+            <dd>16 Momme</dd>
+          </div>
+          <div class="spec-item">
+            <dt>Gold Hardware</dt>
+            <dd>18K Vermeil</dd>
+          </div>
+          <div class="spec-item">
+            <dt>Numbered Run</dt>
+            <dd>48 Pieces</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Lookbook Plates (Warm Sand) -->
+    <section id="lookbook" class="section section-sand" aria-labelledby="heading-lookbook">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">03 / Campaign Plates</p>
+            <h2 id="heading-lookbook" class="section-title">Autumn Lookbook</h2>
+          </div>
+          <p class="section-lead">Select a plate to inspect the full silhouette and add featured pieces directly to your bag.</p>
+        </div>
+
+        <div class="lookbook-stage">
+          <div class="lookbook-index" role="tablist" aria-label="Lookbook plates">
+            <button type="button" class="plate-btn is-active" role="tab" aria-selected="true" data-plate="0">
+              <span class="plate-num">PLATE 01</span>
+              <span class="plate-name">Coastal Roadster</span>
+              <span class="plate-note">Camel Blazer &amp; Como Scarf</span>
+            </button>
+            <button type="button" class="plate-btn" role="tab" aria-selected="false" data-plate="1">
+              <span class="plate-num">PLATE 02</span>
+              <span class="plate-name">Limestone Arcade</span>
+              <span class="plate-note">Double-Breasted Wool Suiting</span>
+            </button>
+            <button type="button" class="plate-btn" role="tab" aria-selected="false" data-plate="2">
+              <span class="plate-num">PLATE 03</span>
+              <span class="plate-name">Travertine Study</span>
+              <span class="plate-note">16-Momme Silk &amp; Signet Trio</span>
+            </button>
+            <button type="button" class="plate-btn" role="tab" aria-selected="false" data-plate="3">
+              <span class="plate-num">PLATE 04</span>
+              <span class="plate-name">Via Brera Steps</span>
+              <span class="plate-note">Carmine Wool-Cashmere Coat</span>
+            </button>
+          </div>
+
+          <div class="lookbook-viewer" aria-live="polite">
+            <div class="lookbook-frame">
+              <img
+                id="lookbook-img"
+                src="./assets/hero-convertible.jpg"
+                alt="Woman in camel blazer and silk headscarf leaning out of a crimson vintage convertible"
+                width="1376"
+                height="768"
+              >
+            </div>
+            <div class="lookbook-caption-bar">
+              <div>
+                <p class="lookbook-plate-id" id="lookbook-plate-id">PLATE 01 / GRAND TOURING</p>
+                <h3 class="lookbook-plate-title" id="lookbook-plate-title">Coastal Roadster</h3>
+                <p class="lookbook-plate-copy" id="lookbook-plate-copy">
+                  Camel virgin-wool jacket paired with the hand-rolled Como headscarf and 18k vermeil signet rings.
+                </p>
+              </div>
+              <button type="button" class="btn-look-add" id="lookbook-add-btn" data-add-id="camel-blazer">
+                Add Featured Piece &mdash; &euro;890
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Private Fitting & Dispatch (Crimson Red) -->
+    <section id="atelier" class="section section-crimson" aria-labelledby="heading-atelier">
+      <div class="wrap atelier-grid">
+        <div class="atelier-info">
+          <p class="section-kicker">04 / Private Appointments</p>
+          <h2 id="heading-atelier" class="section-title">Book a Showroom Fitting</h2>
+          <p class="atelier-lead">
+            Reserve one-on-one tailoring measurements in Milan or London, or request complimentary swatch cards from the Autumn cloth book.
+          </p>
+
+          <dl class="atelier-details">
+            <div>
+              <dt>Milan Showroom</dt>
+              <dd>Via Brera, Tuesday &ndash; Saturday, 10:00 &ndash; 19:00</dd>
+            </div>
+            <div>
+              <dt>London Salon</dt>
+              <dd>Marylebone Lane, Wednesday &ndash; Sunday, 11:00 &ndash; 18:30</dd>
+            </div>
+            <div>
+              <dt>Private Desk</dt>
+              <dd>concierge@modernheritage.example</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="atelier-form-wrap">
+          <form id="fitting-form" class="fitting-form" novalidate>
+            <div class="field">
+              <label for="fit-name">Full Name</label>
+              <input id="fit-name" name="name" type="text" autocomplete="name" placeholder="Elena Conti" required>
+              <span class="field-error" id="err-name" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="fit-email">Email Address</label>
+              <input id="fit-email" name="email" type="email" autocomplete="email" placeholder="elena@studio.example" required>
+              <span class="field-error" id="err-email" aria-live="polite"></span>
+            </div>
+
+            <div class="field-pair">
+              <div class="field">
+                <label for="fit-city">Showroom</label>
+                <select id="fit-city" name="city">
+                  <option value="Milan — Via Brera">Milan &mdash; Via Brera</option>
+                  <option value="London — Marylebone">London &mdash; Marylebone</option>
+                  <option value="Cloth Swatch Dispatch">Cloth Swatch Dispatch</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fit-capsule">Focus Garment</label>
+                <select id="fit-capsule" name="capsule">
+                  <option value="Brera Camel Blazer">Brera Camel Blazer</option>
+                  <option value="Carmine Wool Coat">Carmine Wool Coat</option>
+                  <option value="Touring Gabardine Trench">Touring Gabardine Trench</option>
+                  <option value="Full Autumn Capsule">Full Autumn Capsule</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Request Appointment &rarr;</button>
+          </form>
+
+          <div class="fitting-confirm" id="fitting-confirm" hidden aria-live="polite">
+            <p class="confirm-code">REFERENCE: MH-AUT-26</p>
+            <h3 class="confirm-title">Appointment Request Logged</h3>
+            <p class="confirm-body" id="confirm-summary"></p>
+            <button type="button" class="btn-confirm-reset" id="reset-fitting-btn">Submit Another Request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-col">
+        <p class="footer-label">Navigation</p>
+        <ul>
+          <li><a href="#new-in">New In Arrivals</a></li>
+          <li><a href="#collections">Three Chapters</a></li>
+          <li><a href="#lookbook">Autumn Lookbook</a></li>
+          <li><a href="#atelier">Showroom Fitting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Ateliers</p>
+        <ul>
+          <li>Via Brera, Milan</li>
+          <li>Marylebone Lane, London</li>
+          <li>concierge@modernheritage.example</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Season Notes</p>
+        <p class="footer-note">
+          Autumn Collection garments ship in cedar-lined cotton garment bags with complimentary sleeve and hem tailoring.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <p class="footer-wordmark">MODERN HERITAGE</p>
+    </div>
+  </footer>
+
+  <!-- Left Navigation Drawer -->
+  <div class="drawer-backdrop" id="nav-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="nav-drawer-title">
+    <div class="drawer-panel drawer-panel--left">
+      <div class="drawer-head">
+        <h2 id="nav-drawer-title" class="drawer-title">Modern Heritage</h2>
+        <button type="button" class="drawer-close" data-close-drawer="nav-drawer" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Drawer navigation">
+        <a href="#hero" data-drawer-link>Campaign Poster</a>
+        <a href="#new-in" data-drawer-link>New In Arrivals</a>
+        <a href="#collections" data-drawer-link>Collections &amp; Mills</a>
+        <a href="#lookbook" data-drawer-link>Autumn Lookbook</a>
+        <a href="#atelier" data-drawer-link>Private Fitting</a>
+      </nav>
+      <p class="drawer-foot">Autumn Collection &middot; 48 Numbered Pieces</p>
+    </div>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="drawer-backdrop" id="search-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="search-modal">
+      <div class="drawer-head">
+        <h2 id="search-title" class="drawer-title">Search Autumn Collection</h2>
+        <button type="button" class="drawer-close" data-close-drawer="search-overlay" aria-label="Close search">&times;</button>
+      </div>
+      <label class="sr-only" for="search-input">Search garments</label>
+      <input id="search-input" class="search-input" type="search" placeholder="Search blazer, silk, cashmere, camel, crimson...">
+      <div class="search-results" id="search-results" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Right Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="bag-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="bag-drawer-title">
+    <div class="drawer-panel drawer-panel--right">
+      <div class="drawer-head">
+        <h2 id="bag-drawer-title" class="drawer-title">Shopping Bag</h2>
+        <button type="button" class="drawer-close" data-close-drawer="bag-drawer" aria-label="Close shopping bag">&times;</button>
+      </div>
+
+      <div class="bag-items" id="bag-items" aria-live="polite"></div>
+
+      <div class="bag-footer" id="bag-footer">
+        <div class="bag-subtotal-row">
+          <span>Subtotal</span>
+          <span id="bag-subtotal" class="tabular">&euro;0</span>
+        </div>
+        <p class="bag-shipping-note">Complimentary express courier &amp; cotton garment bag included.</p>
+        <button type="button" class="btn-checkout" id="checkout-btn">Reserve Order</button>
+        <p class="bag-confirm-msg" id="bag-confirm-msg" hidden></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
