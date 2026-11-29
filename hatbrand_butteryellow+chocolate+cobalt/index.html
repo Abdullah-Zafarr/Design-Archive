@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDD77A">
+  <meta name="description" content="CAPELINA — Handwoven Madagascar raffia sunhats with 60 cm brims, blocked and vat-dyed in Positano.">
+  <title>CAPELINA — SHADE | Handwoven Raffia Hats Made in Positano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to collection</a>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="overlay-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Site navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">CAPELINA</span>
+      <button type="button" class="icon-btn icon-btn--light" id="drawer-close" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-links">
+      <a href="#silhouettes" data-filter-jump="wide-brim">Sun Hats</a>
+      <a href="#silhouettes" data-filter-jump="bags">Bags</a>
+      <a href="#workshop">Journal</a>
+      <a href="#atelier">Positano Shop</a>
+    </nav>
+    <div class="drawer-meta">
+      <p class="drawer-meta-label">Positano Atelier</p>
+      <p class="drawer-meta-value">Via Cristoforo Colombo 42</p>
+      <p class="drawer-meta-value">Daily 10:00 – 20:00 · 55–61 cm</p>
+    </div>
+  </aside>
+
+  <!-- Search Panel -->
+  <div class="search-panel" id="search-panel" role="region" aria-label="Search collection" hidden>
+    <div class="container search-panel-inner">
+      <label for="collection-search" class="sr-only">Search sunhats and raffia bags</label>
+      <input
+        type="search"
+        id="collection-search"
+        class="search-input"
+        placeholder="Search raffia hats, 60 cm brim, cobalt, bags..."
+        autocomplete="off"
+      >
+      <span class="search-count" id="search-count" aria-live="polite">6 pieces</span>
+      <button type="button" class="icon-btn" id="search-close" aria-label="Close search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="overlay-backdrop" id="bag-backdrop" hidden></div>
+  <aside class="bag-drawer" id="bag-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">SHOPPING BAG (<span id="bag-drawer-count">0</span>)</span>
+      <button type="button" class="icon-btn icon-btn--light" id="bag-close" aria-label="Close shopping bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="bag-items" id="bag-items">
+      <p class="bag-empty">Your bag is empty. Select a silhouette or size a hat in the Positano workshop.</p>
+    </div>
+
+    <div class="bag-footer">
+      <div class="bag-subtotal-row">
+        <span>Estimated Subtotal</span>
+        <strong class="bag-subtotal" id="bag-subtotal">€0</strong>
+      </div>
+      <p class="bag-shipping-note">Dispatched in rigid cylindrical millinery boxes from Positano.</p>
+      <a href="#atelier" class="btn-cobalt btn-cobalt--full" id="bag-proceed">Size &amp; Finalize Order</a>
+    </div>
+  </aside>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <img
+      src="assets/capelina-hero.jpg"
+      alt="Portrait against a sunlit butter-yellow wall wearing an oversized cobalt woven raffia sunhat"
+      class="hero-media"
+      width="1600"
+      height="900"
+      decoding="sync"
+      fetchpriority="high"
+    >
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <nav class="topbar" aria-label="Primary">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <button
+            type="button"
+            class="hamburger-btn"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-drawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <a href="#top" class="brand-wordmark">CAPELINA</a>
+        </div>
+
+        <ul class="topbar-links">
+          <li><a href="#silhouettes" data-filter-jump="wide-brim">SUN HATS</a></li>
+          <li><a href="#silhouettes" data-filter-jump="bags">BAGS</a></li>
+          <li><a href="#workshop">JOURNAL</a></li>
+          <li><a href="#atelier">POSITANO SHOP</a></li>
+        </ul>
+
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="search-toggle"
+            aria-label="Search collection"
+            aria-expanded="false"
+            aria-controls="search-panel"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="M20 20l-3.65-3.65"/>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="icon-btn bag-trigger"
+            id="bag-toggle"
+            aria-label="Open shopping bag"
+            aria-expanded="false"
+            aria-controls="bag-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 8h12l1 12H5L6 8z"/>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+            </svg>
+            <span class="bag-badge" id="bag-badge" hidden>0</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero-stage">
+      <div class="hero-stack">
+        <p class="hero-eyebrow">THE SUMMER HAT</p>
+        <span class="hero-rule" aria-hidden="true"></span>
+        <h1 class="hero-title">SHADE</h1>
+        <ul class="hero-specs" aria-label="Hat specifications">
+          <li>HANDWOVEN RAFFIA</li>
+          <li>60 CM BRIM</li>
+          <li>MADE IN POSITANO</li>
+        </ul>
+        <a href="#silhouettes" class="hero-cta">
+          <span>SHOP HATS</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 01 / Woven Raffia Silhouettes -->
+    <section class="section-silhouettes" id="silhouettes" aria-labelledby="silhouettes-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-index">01 / WOVEN RAFFIA SILHOUETTES</p>
+            <span class="section-rule" aria-hidden="true"></span>
+            <h2 class="section-title" id="silhouettes-heading">Sun hats &amp; coastal baskets</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter collection by silhouette">
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-pill" data-filter="wide-brim" aria-pressed="false">Wide Brim</button>
+            <button type="button" class="filter-pill" data-filter="cloche" aria-pressed="false">Bucket &amp; Cloche</button>
+            <button type="button" class="filter-pill" data-filter="bags" aria-pressed="false">Market Bags</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Card 1 -->
+          <article class="product-card" data-category="wide-brim" data-search="capelina 60 cm cobalt wide brim raffia positano">
+            <div class="product-visual" data-swatch-target>
+              <svg class="silhouette-svg" viewBox="0 0 240 150" role="img" aria-label="Wide brim Capelina 60 cm woven raffia hat silhouette">
+                <ellipse cx="120" cy="100" rx="108" ry="26" fill="currentColor" opacity="0.92"/>
+                <ellipse cx="120" cy="96" rx="108" ry="23" fill="none" stroke="#FEF4D8" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
+                <path d="M76 88 C78 46, 162 46, 164 88 Z" fill="currentColor"/>
+                <path d="M77 83 Q120 93 163 83" fill="none" stroke="#421E0E" stroke-width="5"/>
+                <ellipse cx="120" cy="54" rx="34" ry="8" fill="none" stroke="#FEF4D8" stroke-width="1" opacity="0.35"/>
+              </svg>
+              <span class="product-tag">FLAGSHIP · 60 CM</span>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Capelina 60 cm — <span class="product-color-label">Cobalt</span></h3>
+                <span class="product-price">€240</span>
+              </div>
+              <dl class="product-specs">
+                <div><dt>Brim</dt><dd>60 cm diameter</dd></div>
+                <div><dt>Weave</dt><dd>4.5 mm Madagascar raffia</dd></div>
+                <div><dt>Rating</dt><dd>UPF 50+ · 180 g</dd></div>
+              </dl>
+              <div class="product-footer">
+                <div class="swatch-group" role="group" aria-label="Colorways for Capelina 60 cm">
+                  <button type="button" class="swatch is-active" style="--swatch:#0F41B5" data-color="Cobalt" data-hex="#0F41B5" aria-label="Cobalt" aria-pressed="true"></button>
+                  <button type="button" class="swatch" style="--swatch:#421E0E" data-color="Espresso" data-hex="#421E0E" aria-label="Espresso" aria-pressed="false"></button>
+                  <button type="button" class="swatch" style="--swatch:#D9A732" data-color="Butter" data-hex="#D9A732" aria-label="Butter" aria-pressed="false"></button>
+                </div>
+                <button type="button" class="btn-outline-sm add-to-bag-btn" data-id="capelina-60" data-name="Capelina 60 cm" data-price="240">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card" data-category="wide-brim" data-search="amalfi boater espresso flat brim raffia hat">
+            <div class="product-visual" data-swatch-target style="--item-color:#421E0E">
+              <svg class="silhouette-svg" viewBox="0 0 240 150" role="img" aria-label="Amalfi Boater flat-crown woven raffia hat silhouette">
+                <ellipse cx="120" cy="98" rx="92" ry="20" fill="currentColor"/>
+                <rect x="76" y="54" width="88" height="40" rx="4" fill="currentColor"/>
+                <rect x="76" y="79" width="88" height="7" fill="#0F41B5"/>
+                <ellipse cx="120" cy="54" rx="44" ry="9" fill="currentColor" stroke="#FEF4D8" stroke-width="1" stroke-opacity="0.35"/>
+              </svg>
+              <span class="product-tag">WIDE BRIM · 48 CM</span>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Amalfi Boater — <span class="product-color-label">Espresso</span></h3>
+                <span class="product-price">€195</span>
+              </div>
+              <dl class="product-specs">
+                <div><dt>Brim</dt><dd>48 cm flat pitch</dd></div>
+                <div><dt>Weave</dt><dd>Double-braid raffia</dd></div>
+                <div><dt>Rating</dt><dd>UPF 50+ · 155 g</dd></div>
+              </dl>
+              <div class="product-footer">
+                <div class="swatch-group" role="group" aria-label="Colorways for Amalfi Boater">
+                  <button type="button" class="swatch is-active" style="--swatch:#421E0E" data-color="Espresso" data-hex="#421E0E" aria-label="Espresso" aria-pressed="true"></button>
+                  <button type="button" class="swatch" style="--swatch:#0F41B5" data-color="Cobalt" data-hex="#0F41B5" aria-label="Cobalt" aria-pressed="false"></button>
+                  <button type="button" class="swatch" style="--swatch:#D9A732" data-color="Butter" data-hex="#D9A732" aria-label="Butter" aria-pressed="false"></button>
+                </div>
+                <button type="button" class="btn-outline-sm add-to-bag-btn" data-id="amalfi-boater" data-name="Amalfi Boater" data-price="195">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card" data-category="bags" data-search="ravello tote natural raffia market bag basket">
+            <div class="product-visual" data-swatch-target style="--item-color:#B88725">
+              <svg class="silhouette-svg" viewBox="0 0 240 150" role="img" aria-label="Ravello Tote woven raffia market bag silhouette">
+                <path d="M90 55 C90 22, 150 22, 150 55" fill="none" stroke="#421E0E" stroke-width="4.5" stroke-linecap="round"/>
+                <path d="M58 55 L182 55 L164 128 L76 128 Z" fill="currentColor"/>
+                <path d="M62 72 H178 M66 90 H174 M71 108 H169" stroke="#FEF4D8" stroke-width="1.2" opacity="0.45"/>
+              </svg>
+              <span class="product-tag">MARKET BAG · 42 CM</span>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Ravello Tote — <span class="product-color-label">Natural Raffia</span></h3>
+                <span class="product-price">€175</span>
+              </div>
+              <dl class="product-specs">
+                <div><dt>Size</dt><dd>42 × 36 × 14 cm</dd></div>
+                <div><dt>Weave</dt><dd>Open-plait carryall</dd></div>
+                <div><dt>Strap</dt><dd>Vegetable-tanned bridle</dd></div>
+              </dl>
+              <div class="product-footer">
+                <div class="swatch-group" role="group" aria-label="Colorways for Ravello Tote">
+                  <button type="button" class="swatch is-active" style="--swatch:#B88725" data-color="Natural Raffia" data-hex="#B88725" aria-label="Natural Raffia" aria-pressed="true"></button>
+                  <button type="button" class="swatch" style="--swatch:#0F41B5" data-color="Cobalt" data-hex="#0F41B5" aria-label="Cobalt" aria-pressed="false"></button>
+                  <button type="button" class="swatch" style="--swatch:#421E0E" data-color="Espresso" data-hex="#421E0E" aria-label="Espresso" aria-pressed="false"></button>
+                </div>
+                <button type="button" class="btn-outline-sm add-to-bag-btn" data-id="ravello-tote" data-name="Ravello Tote" data-price="175">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card" data-category="cloche" data-search="sirenuse visor butter packable sun hat bucket cloche">
+            <div class="product-visual" data-swatch-target style="--item-color:#D9A732">
+              <svg class="silhouette-svg" viewBox="0 0 240 150" role="img" aria-label="Sirenuse Visor rollable raffia sun visor silhouette">
+                <path d="M52 96 Q120 122 188 96 Q165 70 120 70 Q75 70 52 96 Z" fill="currentColor"/>
+                <path d="M74 78 Q120 56 166 78" fill="none" stroke="#421E0E" stroke-width="8" stroke-linecap="round"/>
+                <path d="M62 93 Q120 112 178 93" fill="none" stroke="#FEF4D8" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+              </svg>
+              <span class="product-tag">ROLLABLE · 36 CM</span>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Sirenuse Visor — <span class="product-color-label">Butter</span></h3>
+                <span class="product-price">€140</span>
+              </div>
+              <dl class="product-specs">
+                <div><dt>Peak</dt><dd>36 cm arc · 12 cm drop</dd></div>
+                <div><dt>Weave</dt><dd>Fine crochet raffia</dd></div>
+                <div><dt>Weight</dt><dd>95 g · Elastic grosgrain</dd></div>
+              </dl>
+              <div class="product-footer">
+                <div class="swatch-group" role="group" aria-label="Colorways for Sirenuse Visor">
+                  <button type="button" class="swatch is-active" style="--swatch:#D9A732" data-color="Butter" data-hex="#D9A732" aria-label="Butter" aria-pressed="true"></button>
+                  <button type="button" class="swatch" style="--swatch:#0F41B5" data-color="Cobalt" data-hex="#0F41B5" aria-label="Cobalt" aria-pressed="false"></button>
+                  <button type="button" class="swatch" style="--swatch:#421E0E" data-color="Espresso" data-hex="#421E0E" aria-label="Espresso" aria-pressed="false"></button>
+                </div>
+                <button type="button" class="btn-outline-sm add-to-bag-btn" data-id="sirenuse-visor" data-name="Sirenuse Visor" data-price="140">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="product-card" data-category="cloche" data-search="praiano cloche cobalt bucket hat raffia">
+            <div class="product-visual" data-swatch-target style="--item-color:#0F41B5">
+              <svg class="silhouette-svg" viewBox="0 0 240 150" role="img" aria-label="Praiano Cloche deep-crown raffia bucket hat silhouette">
+                <path d="M72 86 C72 36, 168 36, 168 86 L186 112 Q120 124 54 112 Z" fill="currentColor"/>
+                <path d="M72 84 Q120 92 168 84" fill="none" stroke="#FDD77A" stroke-width="3.5"/>
+              </svg>
+              <span class="product-tag">CLOCHE · 34 CM</span>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Praiano Cloche — <span class="product-color-label">Cobalt</span></h3>
+                <span class="product-price">€165</span>
+              </div>
+              <dl class="product-specs">
+                <div><dt>Brim</dt><dd>34 cm down-slope</dd></div>
+                <div><dt>Weave</dt><dd>3.2 mm tight gauge</dd></div>
+                <div><dt>Rating</dt><dd>UPF 50+ · 130 g</dd></div>
+              </dl>
+              <div class="product-footer">
+                <div class="swatch-group" role="group" aria-label="Colorways for Praiano Cloche">
+                  <button type="button" class="swatch is-active" style="--swatch:#0F41B5" data-color="Cobalt" data-hex="#0F41B5" aria-label="Cobalt" aria-pressed="true"></button>
+                  <button type="button" class="swatch" style="--swatch:#421E0E" data-color="Espresso" data-hex="#421E0E" aria-label="Espresso" aria-pressed="false"></button>
+                  <button type="button" class="swatch" style="--swatch:#D9A732" data-color="Butter" data-hex="#D9A732" aria-label="Butter" aria-pressed="false"></button>
+                </div>
+                <button type="button" class="btn-outline-sm add-to-bag-btn" data-id="praiano-cloche" data-name="Praiano Cloche" data-price="165">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="product-card" data-category="bags" data-search="marina basket espresso market bag raffia">
+            <div class="product-visual" data-swatch-target style="--item-color:#421E0E">
+              <svg class="silhouette-svg" viewBox="0 0 240 150" role="img" aria-label="Marina Basket structured raffia beach basket silhouette">
+                <path d="M84 64 C84 26, 156 26, 156 64" fill="none" stroke="#0F41B5" stroke-width="5" stroke-linecap="round"/>
+                <path d="M48 64 L192 64 C190 112, 165 128, 120 128 C75 128, 50 112, 48 64 Z" fill="currentColor"/>
+                <path d="M54 84 Q120 94 186 84" fill="none" stroke="#FEF4D8" stroke-width="1.2" opacity="0.45"/>
+              </svg>
+              <span class="product-tag">BASKET · 46 CM</span>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Marina Basket — <span class="product-color-label">Espresso</span></h3>
+                <span class="product-price">€210</span>
+              </div>
+              <dl class="product-specs">
+                <div><dt>Size</dt><dd>46 × 32 × 18 cm</dd></div>
+                <div><dt>Weave</dt><dd>Structured twill plait</dd></div>
+                <div><dt>Base</dt><dd>Reinforced cedar foot</dd></div>
+              </dl>
+              <div class="product-footer">
+                <div class="swatch-group" role="group" aria-label="Colorways for Marina Basket">
+                  <button type="button" class="swatch is-active" style="--swatch:#421E0E" data-color="Espresso" data-hex="#421E0E" aria-label="Espresso" aria-pressed="true"></button>
+                  <button type="button" class="swatch" style="--swatch:#0F41B5" data-color="Cobalt" data-hex="#0F41B5" aria-label="Cobalt" aria-pressed="false"></button>
+                  <button type="button" class="swatch" style="--swatch:#B88725" data-color="Natural Raffia" data-hex="#B88725" aria-label="Natural Raffia" aria-pressed="false"></button>
+                </div>
+                <button type="button" class="btn-outline-sm add-to-bag-btn" data-id="marina-basket" data-name="Marina Basket" data-price="210">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-search-state" id="empty-search-state" hidden>No silhouettes match your search. Clear the filter to view all six Positano weaves.</p>
+      </div>
+    </section>
+
+    <!-- 02 / Positano Weaving Workshop (Chocolate Dark Chapter) -->
+    <section class="section-workshop" id="workshop" aria-labelledby="workshop-heading">
+      <div class="container">
+        <div class="workshop-header">
+          <div>
+            <p class="section-index section-index--light">02 / POSITANO WEAVING WORKSHOP</p>
+            <span class="section-rule section-rule--light" aria-hidden="true"></span>
+            <h2 class="section-title section-title--light" id="workshop-heading">Craft dossier &amp; weave tension</h2>
+          </div>
+
+          <div class="dossier-tabs" role="tablist" aria-label="Workshop craft stages">
+            <button type="button" class="dossier-tab is-active" role="tab" id="tab-raffia" aria-selected="true" aria-controls="panel-raffia">01 / Madagascar Raffia</button>
+            <button type="button" class="dossier-tab" role="tab" id="tab-blocking" aria-selected="false" aria-controls="panel-blocking">02 / Hand-Blocked 60 cm Brim</button>
+            <button type="button" class="dossier-tab" role="tab" id="tab-cobalt" aria-selected="false" aria-controls="panel-cobalt">03 / Vat-Dyed Cobalt</button>
+          </div>
+        </div>
+
+        <div class="dossier-grid">
+          <div class="dossier-panels">
+            <!-- Panel 1 -->
+            <article class="dossier-panel" id="panel-raffia" role="tabpanel" aria-labelledby="tab-raffia">
+              <div class="dossier-badge">STAGE 01 · HARVEST &amp; PLAITING</div>
+              <h3>Long-staple palm fiber stripped for packable tension</h3>
+              <p>Each hat begins with sun-cured Madagascar <em>Raphia farinifera</em> fronds split to uniform 4.5 mm ribbons. Because natural resin stays inside the fiber, the finished braid folds flat into carry-on luggage without snapping at the crease.</p>
+              <dl class="dossier-metrics">
+                <div><dt>Braid Gauge</dt><dd>4.5 mm</dd></div>
+                <div><dt>UPF Shield</dt><dd>UPF 50+</dd></div>
+                <div><dt>Weave Time</dt><dd>14 hours</dd></div>
+                <div><dt>Pack Recovery</dt><dd>120 folds</dd></div>
+              </dl>
+            </article>
+
+            <!-- Panel 2 -->
+            <article class="dossier-panel" id="panel-blocking" role="tabpanel" aria-labelledby="tab-blocking" hidden>
+              <div class="dossier-badge">STAGE 02 · STEAM &amp; LINDEN BLOCKS</div>
+              <h3>Sixty centimeters of cantilevered shade, set over carved wood</h3>
+              <p>Braids are chain-stitched concentrically from crown to outer rim, then steamed at 105 °C over hand-turned linden wood forms in Positano. An internal nylon memory thread along the edge stops the 60 cm brim from drooping in coastal wind.</p>
+              <dl class="dossier-metrics">
+                <div><dt>Brim Span</dt><dd>60 cm</dd></div>
+                <div><dt>Steam Cure</dt><dd>18 hours</dd></div>
+                <div><dt>Edge Memory</dt><dd>0.8 mm core</dd></div>
+                <div><dt>Crown Weight</dt><dd>180 g</dd></div>
+              </dl>
+            </article>
+
+            <!-- Panel 3 -->
+            <article class="dossier-panel" id="panel-cobalt" role="tabpanel" aria-labelledby="tab-cobalt" hidden>
+              <div class="dossier-badge">STAGE 03 · IMMERSION PIGMENT</div>
+              <h3>Small-batch Mediterranean cobalt sealed against salt spray</h3>
+              <p>Unbleached raffia hanks steep in 65 °C mineral-cobalt dye baths for six hours before weaving so the pigment penetrates the core rather than sitting on the surface. A cold beeswax rinse locks the shade under strong midday UV.</p>
+              <dl class="dossier-metrics">
+                <div><dt>Bath Temp</dt><dd>65 °C</dd></div>
+                <div><dt>Immersion</dt><dd>6.0 hours</dd></div>
+                <div><dt>UV Fastness</dt><dd>Grade 7 / 8</dd></div>
+                <div><dt>Seal Finish</dt><dd>Raw beeswax</dd></div>
+              </dl>
+            </article>
+          </div>
+
+          <aside class="dossier-diagram" aria-label="Technical brim geometry diagram">
+            <div class="diagram-header">
+              <span class="diagram-label" id="diagram-stage-label">FIG. 01 — FIBER CROSS-SECTION</span>
+              <span class="diagram-code" id="diagram-stage-code">4.5 MM · UPF 50+</span>
+            </div>
+            <svg class="diagram-svg" viewBox="0 0 420 240" aria-hidden="true">
+              <line x1="24" y1="186" x2="396" y2="186" stroke="#FDD77A" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+              <line x1="24" y1="208" x2="396" y2="208" stroke="#FDD77A" stroke-opacity="0.6" stroke-width="1"/>
+              <line x1="24" y1="202" x2="24" y2="214" stroke="#FDD77A" stroke-width="1.5"/>
+              <line x1="396" y1="202" x2="396" y2="214" stroke="#FDD77A" stroke-width="1.5"/>
+              <text x="210" y="226" text-anchor="middle" fill="#FDD77A" font-size="11" letter-spacing="2">60 CM TOTAL BRIM DIAMETER</text>
+
+              <!-- Concentric Cobalt Hat Profile -->
+              <path d="M24 186 Q115 162 152 130 L158 72 Q210 56 262 72 L268 130 Q305 162 396 186" fill="none" stroke="#FDD77A" stroke-width="2"/>
+              <path d="M52 178 Q125 158 158 134" fill="none" stroke="#0F41B5" stroke-width="8" stroke-linecap="round"/>
+              <path d="M262 134 Q295 158 368 178" fill="none" stroke="#0F41B5" stroke-width="8" stroke-linecap="round"/>
+              <rect x="155" y="114" width="110" height="10" fill="#0F41B5"/>
+
+              <!-- Dimension leader lines -->
+              <line x1="210" y1="40" x2="210" y2="62" stroke="#FDD77A" stroke-opacity="0.7"/>
+              <text x="210" y="32" text-anchor="middle" fill="#FEF4D8" font-size="11" letter-spacing="1.5">CROWN HEIGHT 11.5 CM</text>
+            </svg>
+            <p class="diagram-caption" id="diagram-caption">Concentric braid tension distributes load across 28 rings from crown dome to outer cobalt lip.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Positano Atelier & Custom Sizing (Butter Yellow Register) -->
+    <section class="section-atelier" id="atelier" aria-labelledby="atelier-heading">
+      <div class="container atelier-grid">
+        <div class="atelier-info">
+          <p class="section-index">03 / POSITANO ATELIER &amp; CUSTOM SIZING</p>
+          <span class="section-rule" aria-hidden="true"></span>
+          <h2 class="section-title" id="atelier-heading">Blocked to your exact circumference</h2>
+          <p class="atelier-lead">Measure one centimeter above the eyebrows and ears. Every hat includes a removable interior cotton grosgrain sweatband that can fine-tune fit by 0.5 cm on humid coastal afternoons.</p>
+
+          <dl class="atelier-facts">
+            <div>
+              <dt>Atelier Address</dt>
+              <dd>Via Cristoforo Colombo 42, 84017 Positano SA</dd>
+            </div>
+            <div>
+              <dt>Workshop Turnaround</dt>
+              <dd>3 business days steam-blocking + worldwide air courier</dd>
+            </div>
+            <div>
+              <dt>Fit Range</dt>
+              <dd>55 cm (S) · 57 cm (M) · 59 cm (L) · 61 cm (XL)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="sizing-card" id="custom-sizing-form" novalidate>
+          <div class="sizing-card-head">
+            <h3>Commission a Blocked Hat</h3>
+            <span class="sizing-price" id="custom-price">€240</span>
+          </div>
+
+          <div class="form-row">
+            <label for="custom-model">Silhouette</label>
+            <select id="custom-model" name="model">
+              <option value="Capelina 60 cm" data-base="240">Capelina 60 cm (€240)</option>
+              <option value="Amalfi Boater" data-base="195">Amalfi Boater (€195)</option>
+              <option value="Praiano Cloche" data-base="165">Praiano Cloche (€165)</option>
+            </select>
+          </div>
+
+          <fieldset class="form-fieldset">
+            <legend>Head Circumference (cm)</legend>
+            <div class="pill-radio-grid">
+              <label class="pill-radio">
+                <input type="radio" name="circumference" value="55 cm">
+                <span>55 cm</span>
+              </label>
+              <label class="pill-radio">
+                <input type="radio" name="circumference" value="57 cm" checked>
+                <span>57 cm</span>
+              </label>
+              <label class="pill-radio">
+                <input type="radio" name="circumference" value="59 cm">
+                <span>59 cm</span>
+              </label>
+              <label class="pill-radio">
+                <input type="radio" name="circumference" value="61 cm">
+                <span>61 cm</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-fieldset">
+            <legend>Brim Width</legend>
+            <div class="pill-radio-grid pill-radio-grid--2">
+              <label class="pill-radio">
+                <input type="radio" name="brim" value="45 cm">
+                <span>45 cm Travel</span>
+              </label>
+              <label class="pill-radio">
+                <input type="radio" name="brim" value="60 cm" checked>
+                <span>60 cm Shade (+€20)</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-fieldset">
+            <legend>Grosgrain Ribbon Trim</legend>
+            <div class="pill-radio-grid pill-radio-grid--2">
+              <label class="pill-radio">
+                <input type="radio" name="trim" value="Cobalt" checked>
+                <span><i class="dot" style="background:#0F41B5" aria-hidden="true"></i>Cobalt #0F41B5</span>
+              </label>
+              <label class="pill-radio">
+                <input type="radio" name="trim" value="Chocolate">
+                <span><i class="dot" style="background:#421E0E" aria-hidden="true"></i>Chocolate #421E0E</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="sizing-summary">
+            <div>
+              <span class="summary-label">Atelier Subtotal</span>
+              <strong class="summary-total" id="custom-subtotal">€240</strong>
+            </div>
+            <button type="submit" class="btn-cobalt">Add Custom Hat to Bag</button>
+          </div>
+
+          <div class="order-receipt" id="order-receipt" role="status" aria-live="polite" hidden>
+            <p class="receipt-title">Added to Positano Bag</p>
+            <p class="receipt-copy" id="receipt-copy"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Deep Espresso) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-label">POSITANO SHOP</p>
+          <p class="footer-text">Via Cristoforo Colombo 42<br>84017 Positano SA, Italy</p>
+          <p class="footer-text">Open Daily · 10:00 – 20:00 CET</p>
+        </div>
+        <div>
+          <p class="footer-label">SHIPPING &amp; CARE</p>
+          <p class="footer-text">Complimentary EU rigid hatbox dispatch on orders over €200. Worldwide DHL Express in 3–5 days.</p>
+          <p class="footer-text">Steam lightly over kettle vapor to refresh brim pitch.</p>
+        </div>
+        <div>
+          <p class="footer-label">ATELIER DESK</p>
+          <p class="footer-text"><a href="mailto:atelier@capelina-positano.example">atelier@capelina-positano.example</a></p>
+          <p class="footer-text">Custom millinery sizing · Trade &amp; coastal stockists</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-wordmark" aria-hidden="true">CAPELINA</span>
+        <p class="footer-legal">© 2026 CAPELINA POSITANO · HANDWOVEN MADAGASCAR RAFFIA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
