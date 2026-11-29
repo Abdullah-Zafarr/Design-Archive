@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 55 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 59 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Flagship Index (`main` branch)
 
@@ -63,6 +63,10 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 53 | **LUMEN AQUARIUM** Biolume Marine | Deep Sea Blue, Foam White, Sunset Orange | [aquarium_deepseablue+foamwhite+sunsetorange](./aquarium_deepseablue+foamwhite+sunsetorange/README.md) |
 | 54 | **VETRERIA BRINA** Murano Glassworks | Rose Marble, Oxblood, Jade Green | [glassworks_rosemarble+oxblood+jadegreen](./glassworks_rosemarble+oxblood+jadegreen/README.md) |
 | 55 | **Citra** Sparkling Lemonade | Lemon Yellow, Charcoal, Electric Lavender | [lemonade_lemonyellow+charcoal+electriclavender](./lemonade_lemonyellow+charcoal+electriclavender/README.md) |
+| 56 | **Aspro Hotel** Kimolos | Whitewash, Olive Green, Bougainvillea Pink | [boutiquehotel_whitewash+olivegreen+bougainvilleapink](./boutiquehotel_whitewash+olivegreen+bougainvilleapink/README.md) |
+| 57 | **KOICHA** Uji Matcha | Deep Plum, Rice White, Matcha Green | [tearoom_deepplum+ricewhite+matchagreen](./tearoom_deepplum+ricewhite+matchagreen/README.md) |
+| 58 | **CAPELINA** Positano Millinery | Butter Yellow, Chocolate, Cobalt | [hatbrand_butteryellow+chocolate+cobalt](./hatbrand_butteryellow+chocolate+cobalt/README.md) |
+| 59 | **Modern Heritage** Autumn Collection | Cerulean Blue, Warm Ivory, Vintage Crimson | [heritagefashion_ceruleanblue+warmivory+crimsonred](./heritagefashion_ceruleanblue+warmivory+crimsonred/README.md) |
 
 ---
 
@@ -835,6 +839,62 @@ Lemon Yellow `#FCD425` · Charcoal `#242426` · Electric Lavender `#894DF9` · [
 <summary>View full-page desktop capture</summary>
 
 ![Citra Sparkling Lemonade full desktop](./lemonade_lemonyellow+charcoal+electriclavender/screenshots/full-desktop.png)
+
+</details>
+
+### 56. Aspro Hotel — Kimolos
+Whitewash `#EBE7E2` · Olive Green `#313607` · Bougainvillea Pink `#D9399C` · [Open design folder](./boutiquehotel_whitewash+olivegreen+bougainvilleapink/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/hero-desktop.png" width="560" alt="Aspro Hotel Kimolos desktop hero" /> | <img src="./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/hero-mobile.png" width="165" alt="Aspro Hotel Kimolos mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Aspro Hotel Kimolos full desktop](./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/full-desktop.png)
+
+</details>
+
+### 57. KOICHA — Uji Matcha
+Deep Plum `#3D1219` · Rice White `#F7E9D7` · Matcha Green `#95CA41` · [Open design folder](./tearoom_deepplum+ricewhite+matchagreen/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./tearoom_deepplum+ricewhite+matchagreen/screenshots/hero-desktop.png" width="560" alt="KOICHA Uji Matcha desktop hero" /> | <img src="./tearoom_deepplum+ricewhite+matchagreen/screenshots/hero-mobile.png" width="165" alt="KOICHA Uji Matcha mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![KOICHA Uji Matcha full desktop](./tearoom_deepplum+ricewhite+matchagreen/screenshots/full-desktop.png)
+
+</details>
+
+### 58. CAPELINA — Positano Millinery
+Butter Yellow `#FDD77A` · Chocolate `#421E0E` · Cobalt `#0F41B5` · [Open design folder](./hatbrand_butteryellow+chocolate+cobalt/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./hatbrand_butteryellow+chocolate+cobalt/screenshots/hero-desktop.png" width="560" alt="CAPELINA Positano Millinery desktop hero" /> | <img src="./hatbrand_butteryellow+chocolate+cobalt/screenshots/hero-mobile.png" width="165" alt="CAPELINA Positano Millinery mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![CAPELINA Positano Millinery full desktop](./hatbrand_butteryellow+chocolate+cobalt/screenshots/full-desktop.png)
+
+</details>
+
+### 59. Modern Heritage — Autumn Collection
+Cerulean Blue `#175A7B` · Warm Ivory `#F7F4EE` · Vintage Crimson `#A81016` · [Open design folder](./heritagefashion_ceruleanblue+warmivory+crimsonred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/hero-desktop.png" width="560" alt="Modern Heritage Autumn Collection desktop hero" /> | <img src="./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/hero-mobile.png" width="165" alt="Modern Heritage Autumn Collection mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Modern Heritage Autumn Collection full desktop](./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/full-desktop.png)
 
 </details>
 
