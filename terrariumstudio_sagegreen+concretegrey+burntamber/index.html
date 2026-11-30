@@ -350,6 +350,241 @@
       </div>
     </section>
 
+    <!-- Section 02: Ecosystem Anatomy & Microclimate Ledger (Deep Sage surface) -->
+    <section class="section section--sage" id="biomes" aria-labelledby="biomes-heading">
+      <div class="container">
+        <div class="biome-grid">
+          <div class="biome-visual reveal">
+            <div class="biome-frame">
+              <img
+                src="./assets/verdane-terrarium-detail.jpg"
+                alt="Close studio view of Solis Cylinder Cloche showing moss strata, dark driftwood, linen book, and burnt amber arch"
+                width="900"
+                height="1000"
+                loading="lazy"
+              >
+            </div>
+            <dl class="climate-ledger" aria-label="Microclimate specification">
+              <div class="ledger-cell">
+                <dt>Relative Humidity</dt>
+                <dd class="is-amber">74–82%</dd>
+              </div>
+              <div class="ledger-cell">
+                <dt>Mist Cadence</dt>
+                <dd>14 Days</dd>
+              </div>
+              <div class="ledger-cell">
+                <dt>Indirect Light</dt>
+                <dd>1,200 lx</dd>
+              </div>
+              <div class="ledger-cell">
+                <dt>Vessel Mass</dt>
+                <dd>3.8 kg</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="biome-copy reveal">
+            <p class="section-index section-index--light">02 / ABOUT</p>
+            <h2 class="section-title section-title--light" id="biomes-heading">Built to Sustain Its Own Rain</h2>
+            <p class="biome-intro">
+              Every closed VERDANÉ vessel cycles moisture through four calibrated strata. Condensation forms along the borosilicate wall each afternoon and returns through moss into volcanic stone.
+            </p>
+
+            <div class="strata-tabs" role="tablist" aria-label="Terrarium anatomy layers">
+              <button type="button" class="strata-tab is-active" role="tab" aria-selected="true" data-strata="dome">01 / Glass Dome</button>
+              <button type="button" class="strata-tab" role="tab" aria-selected="false" data-strata="canopy">02 / Moss &amp; Canopy</button>
+              <button type="button" class="strata-tab" role="tab" aria-selected="false" data-strata="charcoal">03 / Charcoal Filter</button>
+              <button type="button" class="strata-tab" role="tab" aria-selected="false" data-strata="concrete">04 / Concrete Base</button>
+            </div>
+
+            <div class="strata-panel" id="strata-panel" aria-live="polite">
+              <h3 class="strata-heading" id="strata-heading">4 mm Hand-Blown Borosilicate Cylinder</h3>
+              <p class="strata-text" id="strata-text">
+                Low-iron optical clarity lets ambient daylight enter without green glass distortion while a precision-ground lip seals humidity against the concrete collar.
+              </p>
+              <dl class="strata-metrics">
+                <div><dt>Wall Gauge</dt><dd id="strata-m1">4.0 mm</dd></div>
+                <div><dt>Seal Tolerance</dt><dd id="strata-m2">0.4 mm</dd></div>
+                <div><dt>Cycle Loss</dt><dd id="strata-m3">&lt; 2% / mo</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Field Journal & Commission Studio (Pale Sage + Burnt Amber surface) -->
+    <section class="section section--stone" id="commission" aria-labelledby="commission-heading">
+      <div class="container">
+        <div class="journal-commission-grid">
+          <div class="journal-col reveal">
+            <p class="section-index">03 / JOURNAL</p>
+            <h2 class="section-title" id="commission-heading">Field Notes &amp; Studio Commissions</h2>
+            <p class="journal-lead">
+              We cure each concrete base for twenty-one days and acclimate mosses in studio light before dispatch.
+            </p>
+
+            <div class="journal-list">
+              <article class="journal-entry">
+                <span class="entry-num">01</span>
+                <div>
+                  <h3 class="entry-title">Afternoon Orientation</h3>
+                  <p class="entry-body">Position three feet from an east or north window. Avoid direct noon sun behind glass, which overheats the moss canopy.</p>
+                </div>
+              </article>
+              <article class="journal-entry">
+                <span class="entry-num">02</span>
+                <div>
+                  <h3 class="entry-title">Concrete Patina</h3>
+                  <p class="entry-body">Unsealed mineral grey (#A7A7A7) absorbs subtle ambient moisture at the rim and develops a matte travertine tone over six months.</p>
+                </div>
+              </article>
+              <article class="journal-entry">
+                <span class="entry-num">03</span>
+                <div>
+                  <h3 class="entry-title">Seasonal Pruning</h3>
+                  <p class="entry-body">Trim fern fronds twice per year with brass shears once shoots press against the upper glass curve.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="commission-card reveal">
+            <div class="commission-head">
+              <span class="commission-tag">STUDIO ORDER SPEC</span>
+              <h3 class="commission-title">Reserve a Vessel</h3>
+            </div>
+
+            <form id="commission-form" novalidate>
+              <div class="field-group">
+                <label for="vessel-select" class="field-label">Vessel Edition</label>
+                <select id="vessel-select" name="vessel" class="field-select">
+                  <option value="Solis Cylinder Cloche" data-price="240">Solis Cylinder Cloche — $240</option>
+                  <option value="Monolith Bell Dome" data-price="265">Monolith Bell Dome — $265</option>
+                  <option value="Mesa Low Basin" data-price="195">Mesa Low Basin — $195</option>
+                  <option value="Atrium Tall Column" data-price="310">Atrium Tall Column — $310</option>
+                  <option value="Kama Shelf Dish" data-price="175">Kama Shelf Dish — $175</option>
+                  <option value="Duet Study Pair" data-price="380">Duet Study Pair — $380</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <span class="field-label">Concrete Finish</span>
+                <div class="finish-grid" role="radiogroup" aria-label="Select concrete finish">
+                  <button type="button" class="finish-chip is-active" data-finish="Raw Ash Grey" aria-pressed="true">
+                    <span class="swatch-dot swatch-dot--grey" aria-hidden="true"></span>
+                    Raw Ash
+                  </button>
+                  <button type="button" class="finish-chip" data-finish="Warm Travertine" aria-pressed="false">
+                    <span class="swatch-dot swatch-dot--stone" aria-hidden="true"></span>
+                    Travertine
+                  </button>
+                  <button type="button" class="finish-chip" data-finish="Burnt Terracotta Rim" aria-pressed="false">
+                    <span class="swatch-dot swatch-dot--amber" aria-hidden="true"></span>
+                    Amber Rim
+                  </button>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field-group">
+                  <span class="field-label">Quantity</span>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" id="qty-minus" aria-label="Decrease quantity">−</button>
+                    <span class="stepper-val" id="qty-val">1</span>
+                    <button type="button" class="stepper-btn" id="qty-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Care Kit (+$32)</span>
+                  <button type="button" class="toggle-kit" id="kit-toggle" aria-pressed="false">
+                    <span id="kit-label">Include Brass Mister</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="client-email" class="field-label">Studio Dispatch Email</label>
+                <input
+                  type="email"
+                  id="client-email"
+                  name="email"
+                  class="field-input"
+                  placeholder="name@studio.example"
+                  autocomplete="email"
+                  required
+                >
+                <p class="field-error" id="email-error" hidden>Enter a valid email address for studio dispatch updates.</p>
+              </div>
+
+              <div class="summary-bar">
+                <div>
+                  <span class="summary-label">Estimated Studio Total</span>
+                  <strong class="summary-price" id="summary-total">$240</strong>
+                </div>
+                <button type="submit" class="btn-amber">Reserve Edition</button>
+              </div>
+            </form>
+
+            <div class="receipt-panel" id="receipt-panel" hidden aria-live="polite">
+              <div class="receipt-head">
+                <span class="receipt-code" id="receipt-code">VER-0418</span>
+                <span class="receipt-status">SPEC SAVED</span>
+              </div>
+              <p class="receipt-summary" id="receipt-summary"></p>
+              <div class="receipt-actions">
+                <button type="button" class="btn-secondary" id="print-receipt">Print Spec Slip</button>
+                <button type="button" class="btn-outline" id="reset-commission">Edit Order</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Footer (Deep Sage Charcoal surface) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <p class="footer-label">ATELIER</p>
+          <p class="footer-text">78 Atelier Passage, Portland</p>
+          <p class="footer-text">hello@verdane.example</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">HOURS</p>
+          <p class="footer-text">Tuesday – Sunday, 10:00 – 18:00</p>
+          <p class="footer-text">Private consultations by appointment</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">PALETTE SYSTEM</p>
+          <div class="palette-pills">
+            <span class="palette-item"><i class="dot dot--sage" aria-hidden="true"></i> Sage #9CAF88</span>
+            <span class="palette-item"><i class="dot dot--grey" aria-hidden="true"></i> Concrete #A7A7A7</span>
+            <span class="palette-item"><i class="dot dot--amber" aria-hidden="true"></i> Amber #CC5500</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <p class="footer-wordmark">VERDANÉ</p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>VERDANÉ Terrarium Studio</span>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#top">Home</a>
+          <a href="#collection">Work</a>
+          <a href="#biomes">About</a>
+          <a href="#commission">Journal</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
