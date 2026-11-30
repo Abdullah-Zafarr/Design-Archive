@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#59040E">
+  <meta name="description" content="STRAND — Next-gen kinetic wearables, micro-pneumatic wrist hardware, and tactile compression gloves engineered for motion.">
+  <meta property="og:title" content="STRAND — Next-Gen Wearables | Kinetic Wrist Hardware">
+  <meta property="og:description" content="Lightweight tactile gloves, micro-pneumatic wrist units, and 500 Hz motion telemetry.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>STRAND — Next-Gen Wearables | Kinetic Wrist Hardware</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "STRAND Wearable Systems",
+      "description": "Kinetic wearable gloves, micro-pneumatic wrist launchers, and palm telemetry modules.",
+      "openingHours": "Mo-Fr 09:00-18:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Hardware District, Pier 14",
+        "addressLocality": "San Francisco",
+        "addressCountry": "US"
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to wearables catalog</a>
+  <div class="sr-only" id="live-announcer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="overlay-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">STRAND</span>
+      <button type="button" class="icon-btn icon-btn--light" id="drawer-close" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-links">
+      <a href="#products">Products</a>
+      <a href="#technology">Technology</a>
+      <a href="#community">Community</a>
+      <a href="#support">Support</a>
+    </nav>
+    <div class="drawer-meta">
+      <p class="drawer-meta-label">Hardware Lab</p>
+      <p class="drawer-meta-value">Hardware District, Pier 14</p>
+      <p class="drawer-meta-value">Mon–Fri 09:00 – 18:00 · 18–23 cm fit</p>
+    </div>
+  </aside>
+
+  <!-- Hardware Kit Drawer -->
+  <div class="overlay-backdrop" id="kit-backdrop" hidden></div>
+  <aside class="kit-drawer" id="kit-drawer" aria-label="Hardware kit allocation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">HARDWARE KIT (<span id="kit-drawer-count">0</span>)</span>
+      <button type="button" class="icon-btn icon-btn--light" id="kit-close" aria-label="Close hardware kit">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div class="kit-items" id="kit-items">
+      <p class="kit-empty">Your kit is empty. Select hardware modules below or configure a custom palm fit.</p>
+    </div>
+    <div class="kit-footer">
+      <div class="kit-subtotal-row">
+        <span>Estimated Kit Total</span>
+        <strong class="kit-subtotal" id="kit-subtotal">$0</strong>
+      </div>
+      <p class="kit-shipping-note">Ships calibrated with dual polymer spools and magnetic USB-C dock.</p>
+      <a href="#support" class="btn-scarlet btn-scarlet--full" id="kit-proceed">Configure Wrist Sizing</a>
+    </div>
+  </aside>
+
+  <!-- Full-Bleed Hero Poster -->
+  <header class="hero" id="top">
+    <img
+      src="assets/wearables-hero.jpg"
+      alt="Crimson webbed wearable glove with brushed titanium wrist unit launching white tensile strands across a deep burgundy backdrop"
+      class="hero-media"
+      width="1600"
+      height="900"
+      decoding="sync"
+      fetchpriority="high"
+    >
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <!-- Subtle orbital arc matching the reference backdrop ring -->
+    <svg class="hero-arc" viewBox="0 0 1440 900" fill="none" aria-hidden="true">
+      <circle cx="885" cy="495" r="320" stroke="rgba(246, 229, 212, 0.12)" stroke-width="1.25" stroke-dasharray="420 1600" stroke-dashoffset="-140"/>
+      <circle cx="885" cy="495" r="215" fill="rgba(166, 17, 25, 0.12)"/>
+    </svg>
+
+    <div class="hero-inner container">
+      <!-- Top Navigation Bar -->
+      <div class="topbar">
+        <a href="#top" class="brand-mark" aria-label="STRAND home">
+          <span class="dot-grid" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+        </a>
+
+        <nav class="topbar-nav" aria-label="Primary navigation">
+          <a href="#products">PRODUCTS</a>
+          <a href="#technology">TECHNOLOGY</a>
+          <a href="#community">COMMUNITY</a>
+          <a href="#support">SUPPORT</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" class="mobile-menu-btn" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+          <a href="#support" class="nav-cta">
+            <span>Get Started</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Content Stage -->
+      <div class="hero-stage">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span>NEXT-GEN</span>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+          </p>
+          <h1 class="hero-title">WEARABLES</h1>
+          <p class="hero-subhead">Technology<br>that moves<br>with you.</p>
+          <a href="#products" class="hero-cta">
+            <span class="hero-cta-label">Explore Collection</span>
+            <span class="hero-cta-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <ul class="hero-pillars" aria-label="Core wearable attributes">
+          <li class="pillar-item">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+              </svg>
+            </span>
+            <span class="pillar-label">Lightweight<br>Design</span>
+          </li>
+          <li class="pillar-item">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/>
+                <path d="M3 12l9 4.5 9-4.5"/>
+                <path d="M3 16.5L12 21l9-4.5"/>
+              </svg>
+            </span>
+            <span class="pillar-label">Smart<br>Performance</span>
+          </li>
+          <li class="pillar-item">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 9h16M4 15h16"/>
+                <circle cx="9" cy="9" r="2" fill="#59040E"/>
+                <circle cx="15" cy="15" r="2" fill="#59040E"/>
+              </svg>
+            </span>
+            <span class="pillar-label">All-Day<br>Comfort</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+</body>
+</html>
