@@ -370,7 +370,161 @@
       </div>
     </section>
 
+    <!-- Section 03: Flagship Stores & Private Fitting (Blush Pink #F7BACA) -->
+    <section class="section-stores" id="stores" aria-labelledby="stores-heading">
+      <div class="container stores-grid">
+        <div class="stores-directory reveal reveal--up">
+          <p class="section-index">03 / FLAGSHIP STORES &amp; FITTING</p>
+          <h2 class="section-heading" id="stores-heading">Optical Bench Appointments</h2>
+          <p class="stores-intro">Every GLIMRA flagship houses a heated temple adjustment bench and prescription edging desk for custom bridge fitting.</p>
 
+          <div class="store-tabs" role="tablist" aria-label="Select flagship city">
+            <button type="button" class="store-tab is-active" role="tab" aria-selected="true" data-store="milan">Milan</button>
+            <button type="button" class="store-tab" role="tab" aria-selected="false" data-store="rome">Rome</button>
+            <button type="button" class="store-tab" role="tab" aria-selected="false" data-store="paris">Paris</button>
+            <button type="button" class="store-tab" role="tab" aria-selected="false" data-store="tokyo">Tokyo</button>
+          </div>
+
+          <div class="store-dossier" id="store-dossier">
+            <div class="store-dossier-head">
+              <h3 id="store-city-title">Milano · Brera Flagship</h3>
+              <span class="store-badge" id="store-badge">FULL OPTICAL LAB</span>
+            </div>
+            <dl class="store-facts">
+              <div>
+                <dt>District</dt>
+                <dd id="store-district">Via Brera · Zona 1, Milano</dd>
+              </div>
+              <div>
+                <dt>Studio Hours</dt>
+                <dd id="store-hours">Mon–Sat · 10:30 – 19:30</dd>
+              </div>
+              <div>
+                <dt>Available Stock</dt>
+                <dd id="store-stock">MIRAGE 01–06 · Custom Mirror Tints</dd>
+              </div>
+              <div>
+                <dt>Direct Desk</dt>
+                <dd id="store-contact">milano@glimra-optical.example</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="fitting-card reveal reveal--up">
+          <form class="fitting-form" id="fitting-form" novalidate>
+            <div class="form-head">
+              <h3 class="form-title">Reserve a Private Fitting</h3>
+              <span class="form-draft-note" id="draft-status">Draft saved locally</span>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="fit-name">Full Name</label>
+                <input type="text" id="fit-name" name="name" placeholder="Elena Conti" required>
+              </div>
+              <div class="field">
+                <label for="fit-email">Email</label>
+                <input type="email" id="fit-email" name="email" placeholder="elena@studio.example" required>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="fit-store">Flagship Store</label>
+                <select id="fit-store" name="store">
+                  <option value="milan">Milan · Via Brera</option>
+                  <option value="rome">Rome · Via del Babuino</option>
+                  <option value="paris">Paris · Le Marais</option>
+                  <option value="tokyo">Tokyo · Aoyama</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fit-lens">Lens Specification</label>
+                <select id="fit-lens" name="lens">
+                  <option value="Kelly Mirror (12% VLT)">Kelly Mirror (12% VLT)</option>
+                  <option value="Oxblood Rose (24% VLT)">Oxblood Rose (24% VLT)</option>
+                  <option value="Obsidian Polar (9% VLT)">Obsidian Polar (9% VLT)</option>
+                  <option value="Prescription Optical">Prescription Optical</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset class="field-fieldset">
+              <legend>Bridge &amp; Frame Width</legend>
+              <div class="width-pills">
+                <label class="width-pill">
+                  <input type="radio" name="width" value="134 mm">
+                  <span>134 mm</span>
+                </label>
+                <label class="width-pill">
+                  <input type="radio" name="width" value="140 mm" checked>
+                  <span>140 mm</span>
+                </label>
+                <label class="width-pill">
+                  <input type="radio" name="width" value="146 mm">
+                  <span>146 mm</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="fit-notes">Frame Preferences or Bag Summary</label>
+              <textarea id="fit-notes" name="notes" rows="2" placeholder="Optional: list frames or prescription notes"></textarea>
+            </div>
+
+            <p class="form-error" id="fitting-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn-kelly btn-kelly--full btn-interactive">
+              <span>Confirm Store Appointment</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+          </form>
+
+          <div class="fitting-confirmation" id="fitting-confirmation" hidden>
+            <p class="confirm-tag">APPOINTMENT CONFIRMED</p>
+            <h3 class="confirm-title" id="confirm-ref">Ref. GLM-4082</h3>
+            <dl class="confirm-summary" id="confirm-summary"></dl>
+            <div class="confirm-actions">
+              <button type="button" class="btn-kelly" id="print-pass">Print Fitting Pass</button>
+              <button type="button" class="btn-outline" id="reset-fitting">Book another fitting</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <p class="footer-label">ATELIER</p>
+          <p class="footer-text">GLIMRA Optical S.r.l.</p>
+          <p class="footer-text">Pieve di Cadore · Milano</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">NAVIGATION</p>
+          <ul class="footer-links">
+            <li><a href="#collection">Sunglasses</a></li>
+            <li><a href="#collection">Optical</a></li>
+            <li><a href="#optical-lab">Optical Lab</a></li>
+            <li><a href="#stores">Stores</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">OPTICAL STANDARDS</p>
+          <p class="footer-text">EN ISO 12312-1 · UV400</p>
+          <p class="footer-text">studio@glimra-optical.example</p>
+        </div>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">GLIMRA</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
