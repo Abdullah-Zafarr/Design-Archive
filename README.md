@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 76 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 77 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Visual Showcase
 
@@ -1142,6 +1142,21 @@ Black `#000412` · Ice White `#E8EEF2` · Aurora Green `#2BF08A` · [Open design
 
 </details>
 
+
+### 77. GLIMRA — MIRAGE
+Blush Pink `#F7BACA` · Deep Burgundy `#4C0213` · Kelly Green `#229409` · [Open design folder](./sunglassesbrand_blushpink+burgundy+kellygreen/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./sunglassesbrand_blushpink+burgundy+kellygreen/screenshots/hero-desktop.webp" width="560" alt="GLIMRA MIRAGE Mirrored Shield Sunglasses desktop hero" /> | <img src="./sunglassesbrand_blushpink+burgundy+kellygreen/screenshots/hero-mobile.webp" width="165" alt="GLIMRA MIRAGE Mirrored Shield Sunglasses mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![GLIMRA MIRAGE Mirrored Shield Sunglasses full desktop](./sunglassesbrand_blushpink+burgundy+kellygreen/screenshots/full-desktop.webp)
+
+</details>
+
 ---
 
 ## Flagship Index (`main` branch)
@@ -1226,6 +1241,7 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 74 | **Hush** Still Waters | Brown, Pale Gold, Glowing Gold | [silentretreat_brown+palegold+glowinggold](./silentretreat_brown+palegold+glowinggold/README.md) |
 | 75 | **LOUDHOUSE** Three Days Louder | Lime, Black, Hot Pink | [musicfestival_lime+black+hotpink](./musicfestival_lime+black+hotpink/README.md) |
 | 76 | **POLARIS** Northern Time | Black, Ice White, Aurora Green | [watchbrand_black+icewhite+auroragreen](./watchbrand_black+icewhite+auroragreen/README.md) |
+| 77 | **GLIMRA** Mirrored Shield Sunglasses | Blush Pink, Deep Burgundy, Kelly Green | [sunglassesbrand_blushpink+burgundy+kellygreen](./sunglassesbrand_blushpink+burgundy+kellygreen/README.md) |
 
 ---
 
