@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pallina Gelato — Gelato Made Daily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@200;300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <div class="header-left">
+        <a href="#top" class="brand-link is-active" data-nav="top">Pallina Gelato</a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#flavours" class="nav-link" data-nav="flavours">Flavours</a>
+          <a href="#shops" class="nav-link" data-nav="shops">Shops</a>
+          <a href="#delivery" class="nav-link" data-nav="delivery">Delivery</a>
+          <a href="#about" class="nav-link" data-nav="about">About</a>
+        </nav>
+      </div>
+
+      <div class="header-utils">
+        <button class="util-btn" id="searchToggle" type="button" aria-label="Search today's flavours">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="5.8" stroke="currentColor" stroke-width="1.5" />
+            <line x1="12.3" y1="12.3" x2="16.4" y2="16.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button class="util-btn util-btn--bag" id="openBagBtn" type="button" aria-label="Open tub order bag">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4.2 6.6H13.8L14.8 15.6H3.2L4.2 6.6Z" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" />
+            <path d="M6.4 6.6V5C6.4 3.56 7.56 2.4 9 2.4C10.44 2.4 11.6 3.56 11.6 5V6.6" stroke="currentColor" stroke-width="1.45" />
+          </svg>
+          <span class="bag-count" id="bagCountBadge" hidden>0</span>
+        </button>
+        <button class="util-btn util-btn--menu" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="18" height="13" viewBox="0 0 18 13" fill="none" aria-hidden="true">
+            <line x1="0" y1="1.5" x2="18" y2="1.5" stroke="currentColor" stroke-width="1.5" />
+            <line x1="0" y1="6.5" x2="18" y2="6.5" stroke="currentColor" stroke-width="1.5" />
+            <line x1="0" y1="11.5" x2="18" y2="11.5" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#flavours">Flavours</a>
+      <a href="#shops">Shops</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#about">About</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-stage wrap">
+        <div class="hero-lockup">
+          <h1 class="hero-title">
+            <span class="title-gelato">GELATO</span>
+            <span class="title-daily">MADE DAIL<span class="drip-y">Y<svg class="y-drip-svg" viewBox="0 0 24 44" fill="none" aria-hidden="true">
+                  <path d="M12 0C14 0 14.4 7 14.5 14C14.7 21 16.5 25.5 15.8 29.2C15.2 31.8 13.7 33 12 33C10.3 33 8.8 31.8 8.2 29.2C7.5 25.5 9.3 21 9.5 14C9.6 7 10 0 12 0Z" fill="#C41D40" />
+                  <circle cx="12" cy="39.5" r="2.7" fill="#C41D40" />
+                </svg></span></span>
+          </h1>
+          <div class="cone-wrap">
+            <img src="assets/cone-raspberry.png" alt="Melted raspberry gelato spilling from an overturned waffle cone" class="cone-img" />
+          </div>
+        </div>
+
+        <div class="hero-foot">
+          <p class="hero-meta">38 flavours today &middot; Open 11 am to 11 pm</p>
+          <span class="hero-rule" aria-hidden="true"></span>
+          <a class="btn-outline" href="#delivery">
+            <span>ORDER A TUB</span>
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+              <path d="M2.5 7.5H12.5M12.5 7.5L8.5 3.5M12.5 7.5L8.5 11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-paper" id="flavours">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">01 / Today's Counter</p>
+            <h2>Churned before 8 am in small copper batches</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter flavours by category">
+            <button class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all" type="button">All</button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="fruit" type="button">Fruit Sorbetto</button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="nut" type="button">Nut &amp; Crema</button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="seasonal" type="button">Seasonal</button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="vegan" type="button">Vegan</button>
+          </div>
+        </div>
+
+        <div class="tub-builder reveal" id="tubBuilder">
+          <div class="tub-builder-head">
+            <div>
+              <p class="tub-builder-label">Insulated Tub Builder</p>
+              <p class="tub-builder-status" id="tubBuilderStatus">Select up to 3 flavours for a 500g tub (&euro;16)</p>
+            </div>
+            <div class="tub-size-pills" role="group" aria-label="Tub size">
+              <button class="size-pill is-active" type="button" data-tub-size="500g" data-slots="3" data-price="16">500g &middot; 3</button>
+              <button class="size-pill" type="button" data-tub-size="750g" data-slots="4" data-price="22">750g &middot; 4</button>
+              <button class="size-pill" type="button" data-tub-size="1kg" data-slots="5" data-price="28">1kg &middot; 5</button>
+            </div>
+          </div>
+          <div class="tub-slots-row">
+            <div class="tub-chips" id="tubChips" aria-live="polite"></div>
+            <div class="tub-builder-actions">
+              <button class="btn-solid-ink" id="addTubToBagBtn" type="button" disabled>Add tub to bag &middot; &euro;16</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flavour-ledger" id="flavourLedger">
+          <article class="flavour-row reveal" data-cat="fruit vegan" data-name="Lampone di Bosco">
+            <span class="flavour-index">01</span>
+            <div class="flavour-main">
+              <h3>Lampone di Bosco</h3>
+              <p>Wild mountain raspberries pressed raw with lemon zest and pure cane syrup.</p>
+            </div>
+            <span class="flavour-tag">Fruit Sorbetto &middot; Vegan</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Lampone di Bosco">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="nut" data-name="Pistacchio di Bronte DOP">
+            <span class="flavour-index">02</span>
+            <div class="flavour-main">
+              <h3>Pistacchio di Bronte DOP</h3>
+              <p>Stone-ground Sicilian green pistachios lightly salted with Trapani sea flakes.</p>
+            </div>
+            <span class="flavour-tag">Nut &amp; Crema</span>
+            <span class="flavour-temp">-13&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Pistacchio di Bronte DOP">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="nut" data-name="Nocciola Piemonte IGP">
+            <span class="flavour-index">03</span>
+            <div class="flavour-main">
+              <h3>Nocciola Piemonte IGP</h3>
+              <p>Slow-roasted Alta Langa hazelnuts milled warm into pasture-milk crema.</p>
+            </div>
+            <span class="flavour-tag">Nut &amp; Crema</span>
+            <span class="flavour-temp">-13&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Nocciola Piemonte IGP">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="fruit vegan" data-name="Arancia Rossa Sanguinella">
+            <span class="flavour-index">04</span>
+            <div class="flavour-main">
+              <h3>Arancia Rossa Sanguinella</h3>
+              <p>Etna blood orange juice steeped overnight with cold-pressed peel oil.</p>
+            </div>
+            <span class="flavour-tag">Fruit Sorbetto &middot; Vegan</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Arancia Rossa Sanguinella">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="nut" data-name="Fior di Latte Alpine">
+            <span class="flavour-index">05</span>
+            <div class="flavour-main">
+              <h3>Fior di Latte Alpine</h3>
+              <p>Raw morning cream and mountain milk, zero eggs, spun to a clean finish.</p>
+            </div>
+            <span class="flavour-tag">Nut &amp; Crema</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Fior di Latte Alpine">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="seasonal" data-name="Fico &amp; Mascarpone">
+            <span class="flavour-index">06</span>
+            <div class="flavour-main">
+              <h3>Fico &amp; Mascarpone</h3>
+              <p>Caramelized black Mission figs folded through whipped Lombardy mascarpone.</p>
+            </div>
+            <span class="flavour-tag">Seasonal</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Fico &amp; Mascarpone">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="vegan nut" data-name="Fondente 72% Modica">
+            <span class="flavour-index">07</span>
+            <div class="flavour-main">
+              <h3>Fondente 72% Modica</h3>
+              <p>Single-origin water-based dark cocoa sorbetto with crisp cacao nibs.</p>
+            </div>
+            <span class="flavour-tag">Vegan</span>
+            <span class="flavour-temp">-13&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Fondente 72% Modica">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="fruit vegan" data-name="Limone di Amalfi">
+            <span class="flavour-index">08</span>
+            <div class="flavour-main">
+              <h3>Limone di Amalfi</h3>
+              <p>Sfusato lemon juice and grated yellow zest balanced with spring water.</p>
+            </div>
+            <span class="flavour-tag">Fruit Sorbetto &middot; Vegan</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Limone di Amalfi">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="seasonal nut" data-name="Stracciatella Cruda">
+            <span class="flavour-index">09</span>
+            <div class="flavour-main">
+              <h3>Stracciatella Cruda</h3>
+              <p>Fior di latte ribboned with hand-broken shards of warm 68% couverture.</p>
+            </div>
+            <span class="flavour-tag">Seasonal</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Stracciatella Cruda">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="seasonal fruit" data-name="Pesca &amp; Verbena">
+            <span class="flavour-index">10</span>
+            <div class="flavour-main">
+              <h3>Pesca &amp; Verbena</h3>
+              <p>White vineyard peaches infused with fresh garden lemon verbena leaves.</p>
+            </div>
+            <span class="flavour-tag">Seasonal &middot; Fruit Sorbetto</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Pesca &amp; Verbena">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="nut" data-name="Zabaione Marsala">
+            <span class="flavour-index">11</span>
+            <div class="flavour-main">
+              <h3>Zabaione Marsala</h3>
+              <p>Pasture egg yolks whisked over steam with dry ten-year Vergine wine.</p>
+            </div>
+            <span class="flavour-tag">Nut &amp; Crema</span>
+            <span class="flavour-temp">-13&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Zabaione Marsala">+ Add to tub</button>
+          </article>
+
+          <article class="flavour-row reveal" data-cat="fruit vegan" data-name="Fragola &amp; Balsamico">
+            <span class="flavour-index">12</span>
+            <div class="flavour-main">
+              <h3>Fragola &amp; Balsamico</h3>
+              <p>Crushed sweet strawberries finished with aged Modena grape must drops.</p>
+            </div>
+            <span class="flavour-tag">Fruit Sorbetto &middot; Vegan</span>
+            <span class="flavour-temp">-12&deg;C</span>
+            <button class="add-flavour-btn" type="button" data-add-flavour="Fragola &amp; Balsamico">+ Add to tub</button>
+          </article>
+        </div>
+
+        <div class="empty-ledger" id="emptyLedger" hidden>
+          <p>No batches match that filter right now.</p>
+          <button class="btn-outline-dark" id="resetFilterBtn" type="button">Show all 12 batches</button>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+</html>
