@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 59 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 63 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Flagship Index (`main` branch)
 
@@ -67,6 +67,10 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 57 | **KOICHA** Uji Matcha | Deep Plum, Rice White, Matcha Green | [tearoom_deepplum+ricewhite+matchagreen](./tearoom_deepplum+ricewhite+matchagreen/README.md) |
 | 58 | **CAPELINA** Positano Millinery | Butter Yellow, Chocolate, Cobalt | [hatbrand_butteryellow+chocolate+cobalt](./hatbrand_butteryellow+chocolate+cobalt/README.md) |
 | 59 | **Modern Heritage** Autumn Collection | Cerulean Blue, Warm Ivory, Vintage Crimson | [heritagefashion_ceruleanblue+warmivory+crimsonred](./heritagefashion_ceruleanblue+warmivory+crimsonred/README.md) |
+| 60 | **VERDANÉ** Living Terrarium Studio | Sage Green, Concrete Grey, Burnt Amber | [terrariumstudio_sagegreen+concretegrey+burntamber](./terrariumstudio_sagegreen+concretegrey+burntamber/README.md) |
+| 61 | **Atelier 964** Air-Cooled Restomod Studio | Obsidian Black, Off-White, Mint Green | [sportscarstudio_obsidianblack+offwhite+mintgreen](./sportscarstudio_obsidianblack+offwhite+mintgreen/README.md) |
+| 62 | **STRAND** Next-Gen Wearables | Deep Burgundy, Warm Cream, Scarlet Red | [wearabletech_burgundy+warmcream+scarlet](./wearabletech_burgundy+warmcream+scarlet/README.md) |
+| 63 | **NOCTURNE** After Dark Cultural Journal | Obsidian Black, Cobalt Blue, Vermilion Red | [culturaljournal_obsidianblack+cobaltblue+vermilionred](./culturaljournal_obsidianblack+cobaltblue+vermilionred/README.md) |
 
 ---
 
@@ -895,6 +899,62 @@ Cerulean Blue `#175A7B` · Warm Ivory `#F7F4EE` · Vintage Crimson `#A81016` · 
 <summary>View full-page desktop capture</summary>
 
 ![Modern Heritage Autumn Collection full desktop](./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/full-desktop.png)
+
+</details>
+
+### 60. VERDANÉ — Living Terrarium Studio
+Sage Green `#9CAF88` · Concrete Grey `#A7A7A7` · Burnt Amber `#CC5500` · [Open design folder](./terrariumstudio_sagegreen+concretegrey+burntamber/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/hero-desktop.png" width="560" alt="VERDANÉ Living Terrarium Studio desktop hero" /> | <img src="./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/hero-mobile.png" width="165" alt="VERDANÉ Living Terrarium Studio mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![VERDANÉ Living Terrarium Studio full desktop](./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/full-desktop.png)
+
+</details>
+
+### 61. Atelier 964 — Air-Cooled Restomod Studio
+Obsidian Black `#040404` · Off-White `#F4F5F3` · Mint Green `#84C6A9` · [Open design folder](./sportscarstudio_obsidianblack+offwhite+mintgreen/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/hero-desktop.png" width="560" alt="Atelier 964 desktop hero" /> | <img src="./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/hero-mobile.png" width="165" alt="Atelier 964 mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Atelier 964 full desktop](./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/full-desktop.png)
+
+</details>
+
+### 62. STRAND — Next-Gen Wearables
+Deep Burgundy `#59040E` · Warm Cream `#F6E5D4` · Scarlet Red `#D61B24` · [Open design folder](./wearabletech_burgundy+warmcream+scarlet/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./wearabletech_burgundy+warmcream+scarlet/screenshots/hero-desktop.png" width="560" alt="STRAND Next-Gen Wearables desktop hero" /> | <img src="./wearabletech_burgundy+warmcream+scarlet/screenshots/hero-mobile.png" width="165" alt="STRAND Next-Gen Wearables mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![STRAND Next-Gen Wearables full desktop](./wearabletech_burgundy+warmcream+scarlet/screenshots/full-desktop.png)
+
+</details>
+
+### 63. NOCTURNE — After Dark Cultural Journal
+Obsidian Black `#06090C` · Cobalt Blue `#0B0A3D` · Vermilion Red `#F32629` · [Open design folder](./culturaljournal_obsidianblack+cobaltblue+vermilionred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/hero-desktop.png" width="560" alt="NOCTURNE After Dark Cultural Journal desktop hero" /> | <img src="./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/hero-mobile.png" width="165" alt="NOCTURNE After Dark Cultural Journal mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![NOCTURNE After Dark Cultural Journal full desktop](./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/full-desktop.png)
 
 </details>
 
