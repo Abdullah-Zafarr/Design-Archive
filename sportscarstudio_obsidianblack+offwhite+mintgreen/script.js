@@ -297,5 +297,132 @@
     });
   });
 
+  // Commission Configurator + Save Spec + Persistence
+  const cfgSilhouette = document.getElementById('cfg-silhouette');
+  const cfgEngine = document.getElementById('cfg-engine');
+  const cfgName = document.getElementById('cfg-name');
+  const cfgEmail = document.getElementById('cfg-email');
+  const swatchBtns = document.querySelectorAll('.swatch-btn');
+  const commissionForm = document.getElementById('commission-form');
+  const cfgReset = document.getElementById('cfg-reset');
+  const formError = document.getElementById('form-error');
+  const receiptBox = document.getElementById('receipt-box');
+  const receiptMsg = document.getElementById('receipt-msg');
+  const printBtn = document.getElementById('print-spec');
 
+  let selectedPaint = { name: 'Mint Green', hex: '#84C6A9' };
+
+  function updateSummary() {
+    const sil = cfgSilhouette.value;
+    const eng = cfgEngine.value;
+    const sData = SILHOUETTE_PRICING[sil];
+    const eData = ENGINE_SPECS[eng];
+    const total = sData.base + eData.delta;
+    const weight = sData.weight + eData.weightDelta;
+
+    document.getElementById('sum-silhouette').textContent = sil;
+    document.getElementById('sum-engine').textContent = eng;
+    document.getElementById('sum-weight').textContent = `${weight.toLocaleString('en-US')} kg`;
+    document.getElementById('sum-output').textContent = eData.output;
+    document.getElementById('sum-window').textContent = eData.window;
+    document.getElementById('sum-price').textContent = `$${total.toLocaleString('en-US')}`;
+    document.getElementById('sum-paint-name').textContent = selectedPaint.name;
+    document.getElementById('sum-paint-dot').style.backgroundColor = selectedPaint.hex;
+
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        silhouette: sil,
+        engine: eng,
+        paint: selectedPaint,
+      }));
+    } catch {}
+  }
+
+  function selectPaint(paintName) {
+    swatchBtns.forEach((b) => {
+      const match = b.dataset.paint === paintName;
+      b.classList.toggle('is-selected', match);
+      b.setAttribute('aria-checked', String(match));
+      if (match) selectedPaint = { name: b.dataset.paint, hex: b.dataset.hex };
+    });
+    updateSummary();
+  }
+
+  swatchBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectPaint(btn.dataset.paint);
+      announce(`Selected ${btn.dataset.paint} finish.`);
+    });
+  });
+
+  cfgSilhouette.addEventListener('change', updateSummary);
+  cfgEngine.addEventListener('change', updateSummary);
+
+  document.querySelectorAll('[data-configure]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      cfgSilhouette.value = btn.dataset.silhouette;
+      cfgEngine.value = btn.dataset.engine;
+      selectPaint(btn.dataset.paint);
+      document.getElementById('commission').scrollIntoView();
+      announce(`Loaded ${btn.dataset.silhouette} in ${btn.dataset.paint} into configurator.`);
+    });
+  });
+
+  document.querySelectorAll('[data-save-spec]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.id;
+      if (!savedSpecs.some((s) => s.id === id)) {
+        savedSpecs.push({
+          id,
+          name: btn.dataset.name,
+          price: Number(btn.dataset.price),
+          meta: btn.dataset.meta,
+        });
+      }
+      renderBag();
+      btn.textContent = 'Saved to folio';
+      announce(`Saved ${btn.dataset.name} to spec folio.`);
+    });
+  });
+
+  commissionForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = cfgName.value.trim();
+    const email = cfgEmail.value.trim();
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      formError.hidden = false;
+      return;
+    }
+    formError.hidden = true;
+    receiptMsg.textContent = `Logged ${cfgSilhouette.value} in ${selectedPaint.name} (${cfgEngine.value}) for ${name}.`;
+    receiptBox.hidden = false;
+    announce('Allocation request logged.');
+  });
+
+  cfgReset.addEventListener('click', () => {
+    cfgSilhouette.value = 'Carrera Coupe';
+    cfgEngine.value = '3.8L Touring';
+    selectPaint('Mint Green');
+    cfgName.value = '';
+    cfgEmail.value = '';
+    formError.hidden = true;
+    receiptBox.hidden = true;
+    try { localStorage.removeItem(STORAGE_KEY); } catch {}
+  });
+
+  printBtn.addEventListener('click', () => window.print());
+
+  // Restore saved draft
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const saved = JSON.parse(raw);
+      if (saved.silhouette && SILHOUETTE_PRICING[saved.silhouette]) cfgSilhouette.value = saved.silhouette;
+      if (saved.engine && ENGINE_SPECS[saved.engine]) cfgEngine.value = saved.engine;
+      if (saved.paint?.name) selectPaint(saved.paint.name);
+    }
+  } catch {}
+
+  updateSummary();
+  renderBag();
 })();
