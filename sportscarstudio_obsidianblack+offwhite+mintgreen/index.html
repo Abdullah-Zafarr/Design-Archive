@@ -406,6 +406,201 @@
       </div>
     </section>
 
+    <!-- Chapter 03: Journal & Commission Configurator (Tinted Charcoal) -->
+    <section class="section section--tone" id="journal" aria-labelledby="journal-heading">
+      <div class="container">
+        <div class="journal-block">
+          <div class="section-head">
+            <div>
+              <p class="section-index section-index--mint">03 / STUDIO JOURNAL</p>
+              <h2 id="journal-heading" class="section-title section-title--light">Field notes from the assembly floor</h2>
+            </div>
+          </div>
+
+          <div class="journal-list" id="journal-list">
+            <article class="journal-row">
+              <button type="button" class="journal-trigger" aria-expanded="true" aria-controls="note-1">
+                <span class="journal-num tabular">01</span>
+                <span class="journal-title-text">Why 1,140 kilograms transforms steering feel</span>
+                <span class="journal-meta">Chassis · 4 min read</span>
+                <span class="journal-chevron" aria-hidden="true">+</span>
+              </button>
+              <div class="journal-detail" id="note-1">
+                <p>Replacing steel doors, front fenders, and engine decklid with autoclave pre-preg carbon removes 142 kg ahead of and behind the axles, sharpening turn-in without stiffening spring rates beyond road compliance.</p>
+              </div>
+            </article>
+
+            <article class="journal-row">
+              <button type="button" class="journal-trigger" aria-expanded="false" aria-controls="note-2">
+                <span class="journal-num tabular">02</span>
+                <span class="journal-title-text">Formulating Pistachio Mint over bare carbon weave</span>
+                <span class="journal-meta">Surface · 3 min read</span>
+                <span class="journal-chevron" aria-hidden="true">+</span>
+              </button>
+              <div class="journal-detail" id="note-2" hidden>
+                <p>Six hand-sanded primer coats and a custom non-metallic Mint Green base (#84C6A9) preserve crisp fender crease highlights under low studio light while sealing carbon edges cleanly.</p>
+              </div>
+            </article>
+
+            <article class="journal-row">
+              <button type="button" class="journal-trigger" aria-expanded="false" aria-controls="note-3">
+                <span class="journal-num tabular">03</span>
+                <span class="journal-title-text">Five analog dials in an age of glass cockpits</span>
+                <span class="journal-meta">Ergonomics · 5 min read</span>
+                <span class="journal-chevron" aria-hidden="true">+</span>
+              </button>
+              <div class="journal-detail" id="note-3" hidden>
+                <p>Every gauge sits in a spun-aluminum bezel with mineral anti-reflective glass and soft mint luminescence so oil temperature and engine speed remain legible at night without dashboard glare.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Commission Configurator -->
+        <div class="commission-block" id="commission" aria-labelledby="commission-heading">
+          <div class="commission-head">
+            <p class="section-index section-index--mint">04 / BESPOKE ALLOCATION</p>
+            <h2 id="commission-heading" class="section-title section-title--light">Specify your 2027 chassis</h2>
+          </div>
+
+          <div class="commission-grid">
+            <form class="commission-form" id="commission-form" novalidate>
+              <div class="form-row">
+                <label for="cfg-silhouette" class="form-label">Donor silhouette</label>
+                <select id="cfg-silhouette" class="form-select">
+                  <option value="Carrera Coupe">Carrera Coupe (Widebody Steel/Carbon)</option>
+                  <option value="Clubsport">Clubsport (Lightweight RS Spec)</option>
+                  <option value="Targa">Targa (Brushed Titanium Hoop)</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <span class="form-label">Exterior finish</span>
+                <div class="swatch-grid" role="radiogroup" aria-label="Exterior paint finish">
+                  <button type="button" class="swatch-btn is-selected" role="radio" aria-checked="true" data-paint="Mint Green" data-hex="#84C6A9">
+                    <span class="swatch-dot" style="background-color: #84C6A9;"></span>
+                    <span>Mint Green</span>
+                  </button>
+                  <button type="button" class="swatch-btn" role="radio" aria-checked="false" data-paint="Obsidian Black" data-hex="#171B19">
+                    <span class="swatch-dot" style="background-color: #171B19;"></span>
+                    <span>Obsidian Black</span>
+                  </button>
+                  <button type="button" class="swatch-btn" role="radio" aria-checked="false" data-paint="Chalk White" data-hex="#E2E4DF">
+                    <span class="swatch-dot" style="background-color: #E2E4DF;"></span>
+                    <span>Chalk White</span>
+                  </button>
+                  <button type="button" class="swatch-btn" role="radio" aria-checked="false" data-paint="Moss Pine" data-hex="#2C4A3E">
+                    <span class="swatch-dot" style="background-color: #2C4A3E;"></span>
+                    <span>Moss Pine</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="cfg-engine" class="form-label">Powertrain specification</label>
+                <select id="cfg-engine" class="form-select">
+                  <option value="3.8L Touring">3.8L Air-Cooled Touring (310 hp)</option>
+                  <option value="4.0L Clubsport">4.0L High-Compression ITB (360 hp)</option>
+                </select>
+              </div>
+
+              <div class="form-row form-row--split">
+                <div>
+                  <label for="cfg-name" class="form-label">Client name</label>
+                  <input type="text" id="cfg-name" class="form-input" placeholder="e.g. Lukas Weber" required>
+                </div>
+                <div>
+                  <label for="cfg-email" class="form-label">Direct email</label>
+                  <input type="email" id="cfg-email" class="form-input" placeholder="lukas@domain.example" required>
+                </div>
+              </div>
+
+              <p class="form-error" id="form-error" hidden>Enter your name and a valid email address to log an allocation request.</p>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-mint-solid">Request allocation</button>
+                <button type="button" class="btn-outline-light" id="cfg-reset">Reset build</button>
+              </div>
+            </form>
+
+            <div class="commission-summary" id="commission-summary">
+              <div class="summary-top">
+                <span class="summary-label">LIVE BUILD SPECIFICATION</span>
+                <span class="summary-swatch-pill" id="sum-paint-pill">
+                  <span class="swatch-dot" id="sum-paint-dot" style="background-color: #84C6A9;"></span>
+                  <span id="sum-paint-name">Mint Green</span>
+                </span>
+              </div>
+
+              <dl class="summary-ledger">
+                <div class="ledger-row">
+                  <dt>Silhouette</dt>
+                  <dd id="sum-silhouette">Carrera Coupe</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt>Powertrain</dt>
+                  <dd id="sum-engine">3.8L Touring</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt>Curb weight</dt>
+                  <dd id="sum-weight" class="tabular">1,140 kg</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt>Peak output</dt>
+                  <dd id="sum-output" class="tabular">310 hp</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt>Build window</dt>
+                  <dd id="sum-window" class="tabular">Q3 2027 · 10 months</dd>
+                </div>
+              </dl>
+
+              <div class="summary-total">
+                <span>Estimated commission</span>
+                <strong id="sum-price" class="tabular">$425,000</strong>
+              </div>
+
+              <div class="receipt-box" id="receipt-box" hidden>
+                <p class="receipt-tag" id="receipt-code">ALLOCATION #964-27-01</p>
+                <p class="receipt-msg" id="receipt-msg">Allocation dossier logged.</p>
+                <div class="receipt-actions">
+                  <button type="button" class="btn-outline-light" id="print-spec">Print build sheet</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-meta">
+        <div>
+          <p class="footer-label">STUDIO</p>
+          <p>Schwieberdinger Strasse<br>70435 Stuttgart, Germany</p>
+        </div>
+        <div>
+          <p class="footer-label">APPOINTMENTS</p>
+          <p>Tuesday – Saturday<br>Private Floor Inspections</p>
+        </div>
+        <div>
+          <p class="footer-label">CONTACT</p>
+          <p>studio@atelier964.example<br>+49 711 000 0964</p>
+        </div>
+        <div class="footer-links">
+          <a href="#top">Home</a>
+          <a href="#collection">Collection</a>
+          <a href="#about">About</a>
+          <a href="#journal">Journal</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">ATELIER 964</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
