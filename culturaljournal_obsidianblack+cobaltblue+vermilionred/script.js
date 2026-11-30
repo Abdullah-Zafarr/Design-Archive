@@ -353,4 +353,213 @@
   readerClose?.addEventListener('click', closeReader);
   readerBackdrop?.addEventListener('click', closeReader);
 
+  /* ---------------------------------------------------------
+     6. Night Sound Index — Web Audio Drone Synthesizer
+     --------------------------------------------------------- */
+  const trackRows = [...document.querySelectorAll('.track-row')];
+  const playBtn = document.getElementById('sound-play-btn');
+  const btnLabel = document.getElementById('sound-btn-label');
+  const stateLabel = document.getElementById('sound-state-label');
+  const nowTitle = document.getElementById('sound-now-title');
+  const nowMeta = document.getElementById('sound-now-meta');
+  const specCarrier = document.getElementById('spec-carrier');
+  const specHarmonic = document.getElementById('spec-harmonic');
+  const specFilter = document.getElementById('spec-filter');
+  const specDrift = document.getElementById('spec-drift');
+  const playerPanel = document.querySelector('.sound-player-panel');
+  const scopeBars = [...document.querySelectorAll('#scope-bars span')];
+
+  let activeTrack = 0;
+  let isPlaying = false;
+  let audioCtx = null;
+  let oscMain = null;
+  let oscHarm = null;
+  let lfoOsc = null;
+  let filterNode = null;
+  let masterGain = null;
+  let scopeTimer = null;
+
+  function updateTrackUI(idx) {
+    const t = TRACKS[idx];
+    if (!t) return;
+    if (nowTitle) nowTitle.textContent = t.title;
+    if (nowMeta) nowMeta.textContent = t.meta;
+    if (specCarrier) specCarrier.textContent = `${t.carrier.toFixed(1)} Hz`;
+    if (specHarmonic) specHarmonic.textContent = `${t.harmonic.toFixed(1)} Hz`;
+    if (specFilter) specFilter.textContent = `${t.cutoff} Hz`;
+    if (specDrift) specDrift.textContent = `${t.drift.toFixed(2)} Hz`;
+
+    trackRows.forEach((row, i) => {
+      const active = i === idx;
+      row.classList.toggle('is-active', active);
+      row.setAttribute('aria-checked', String(active));
+    });
+  }
+
+  function startScopeAnimation() {
+    if (prefersReducedMotion) return;
+    stopScopeAnimation();
+    scopeTimer = window.setInterval(() => {
+      scopeBars.forEach((bar, i) => {
+        const wave = 24 + Math.abs(Math.sin(Date.now() * 0.004 + i * 0.45)) * 68;
+        bar.style.height = `${Math.round(wave)}%`;
+      });
+    }, 120);
+  }
+
+  function stopScopeAnimation() {
+    if (scopeTimer) {
+      clearInterval(scopeTimer);
+      scopeTimer = null;
+    }
+    scopeBars.forEach((bar, i) => {
+      bar.style.height = `${18 + ((i * 7) % 24)}%`;
+    });
+  }
+
+  function startAudio() {
+    const t = TRACKS[activeTrack];
+    const AudioCtor = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtor) return;
+
+    if (!audioCtx) audioCtx = new AudioCtor();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+
+    stopAudioNodes();
+
+    oscMain = audioCtx.createOscillator();
+    oscHarm = audioCtx.createOscillator();
+    lfoOsc = audioCtx.createOscillator();
+    const lfoGain = audioCtx.createGain();
+    filterNode = audioCtx.createBiquadFilter();
+    masterGain = audioCtx.createGain();
+
+    oscMain.type = 'sawtooth';
+    oscMain.frequency.value = t.carrier;
+    oscHarm.type = 'triangle';
+    oscHarm.frequency.value = t.harmonic;
+
+    lfoOsc.type = 'sine';
+    lfoOsc.frequency.value = t.drift;
+    lfoGain.gain.value = 45;
+
+    filterNode.type = 'lowpass';
+    filterNode.frequency.value = t.cutoff;
+    filterNode.Q.value = 3.2;
+
+    masterGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+    masterGain.gain.exponentialRampToValueAtTime(0.08, audioCtx.currentTime + 0.35);
+
+    lfoOsc.connect(lfoGain);
+    lfoGain.connect(filterNode.frequency);
+    oscMain.connect(filterNode);
+    oscHarm.connect(filterNode);
+    filterNode.connect(masterGain);
+    masterGain.connect(audioCtx.destination);
+
+    oscMain.start();
+    oscHarm.start();
+    lfoOsc.start();
+  }
+
+  function stopAudioNodes() {
+    try {
+      oscMain?.stop();
+      oscHarm?.stop();
+      lfoOsc?.stop();
+    } catch {}
+    oscMain = null;
+    oscHarm = null;
+    lfoOsc = null;
+  }
+
+  function setPlaying(next) {
+    isPlaying = next;
+    playerPanel?.classList.toggle('is-playing', isPlaying);
+    playBtn?.setAttribute('aria-pressed', String(isPlaying));
+    if (btnLabel) btnLabel.textContent = isPlaying ? 'Mute Signal' : 'Play Signal';
+    if (stateLabel) stateLabel.textContent = isPlaying ? 'SIGNAL ACTIVE' : 'SIGNAL STANDBY';
+
+    if (isPlaying) {
+      startAudio();
+      startScopeAnimation();
+      announce(`Playing ${TRACKS[activeTrack].title}`);
+    } else {
+      stopAudioNodes();
+      stopScopeAnimation();
+      announce('Signal muted');
+    }
+  }
+
+  playBtn?.addEventListener('click', () => setPlaying(!isPlaying));
+
+  trackRows.forEach((row) => {
+    row.addEventListener('click', () => {
+      activeTrack = Number(row.dataset.trackIndex || 0);
+      updateTrackUI(activeTrack);
+      if (isPlaying) startAudio();
+    });
+  });
+
+  updateTrackUI(0);
+  stopScopeAnimation();
+
+  /* ---------------------------------------------------------
+     7. Print Edition Reservation Form
+     --------------------------------------------------------- */
+  const reserveForm = document.getElementById('reserve-form');
+  const emailInput = document.getElementById('reader-email');
+  const editionSelect = document.getElementById('edition-select');
+  const formError = document.getElementById('form-error');
+  const confirmation = document.getElementById('reserve-confirmation');
+  const confirmCode = document.getElementById('confirm-code');
+  const confirmDetail = document.getElementById('confirm-detail');
+  const reserveReset = document.getElementById('reserve-reset');
+
+  function showReservation(ref, editionText, email) {
+    if (!reserveForm || !confirmation) return;
+    reserveForm.hidden = true;
+    confirmation.hidden = false;
+    if (confirmCode) confirmCode.textContent = ref;
+    if (confirmDetail) {
+      confirmDetail.textContent = `Reserved ${editionText} for ${email}. Dispatch notification opens October 14.`;
+    }
+  }
+
+  try {
+    const saved = localStorage.getItem('nocturne_issue04_reservation');
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed?.ref && parsed?.email && parsed?.edition) {
+        showReservation(parsed.ref, parsed.edition, parsed.email);
+      }
+    }
+  } catch {}
+
+  reserveForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const email = (emailInput?.value || '').trim();
+    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!valid) {
+      if (formError) formError.hidden = false;
+      emailInput?.focus();
+      return;
+    }
+    if (formError) formError.hidden = true;
+    const editionText = editionSelect?.options[editionSelect.selectedIndex]?.text || 'Softcover Issue 04';
+    const ref = `REF NOC-04-${String(Math.floor(1000 + Math.random() * 8999))}`;
+    try {
+      localStorage.setItem('nocturne_issue04_reservation', JSON.stringify({ ref, edition: editionText, email }));
+    } catch {}
+    showReservation(ref, editionText, email);
+    announce(`Reservation confirmed with ${ref}`);
+  });
+
+  reserveReset?.addEventListener('click', () => {
+    try { localStorage.removeItem('nocturne_issue04_reservation'); } catch {}
+    if (confirmation) confirmation.hidden = true;
+    if (reserveForm) reserveForm.hidden = false;
+    if (emailInput) emailInput.value = '';
+    emailInput?.focus();
+  });
 })();
