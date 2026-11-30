@@ -1392,3 +1392,227 @@ body {
   background-color: rgba(54, 2, 8, 0.08);
 }
 
+/* ==========================================================================
+   FOOTER (Deepest Void #240105)
+   ========================================================================== */
+.site-footer {
+  background-color: var(--void);
+  color: var(--cream);
+  padding-top: 4rem;
+  overflow: hidden;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  padding-bottom: 3rem;
+}
+
+.footer-label {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  color: rgba(246, 229, 212, 0.62);
+}
+
+.footer-text {
+  margin: 0 0 0.45rem;
+  font-size: 0.92rem;
+  color: rgba(246, 229, 212, 0.86);
+  max-width: 34ch;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.footer-links a {
+  color: rgba(246, 229, 212, 0.86);
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.footer-links a:hover {
+  color: var(--cream);
+  text-decoration: underline;
+}
+
+.footer-wordmark {
+  margin: 0;
+  padding-bottom: 0.06em;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 16.5vw, 17.2rem);
+  line-height: 0.96;
+  letter-spacing: 0.015em;
+  text-align: center;
+  color: rgba(246, 229, 212, 0.12);
+  user-select: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 960px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dossier-grid,
+  .support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .logs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: auto;
+    min-height: 100dvh;
+  }
+
+  .hero-media {
+    object-position: 72% 55%;
+  }
+
+  .hero-scrim {
+    background:
+      linear-gradient(180deg, rgba(89, 4, 14, 0.78) 0%, rgba(89, 4, 14, 0.42) 45%, rgba(36, 1, 5, 0.92) 100%);
+  }
+
+  .topbar {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+  }
+
+  .topbar-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .hero-inner {
+    min-height: 100dvh;
+    padding-bottom: max(2.25rem, env(safe-area-inset-bottom));
+  }
+
+  .hero-stage {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    flex: 1;
+  }
+
+  .hero-pillars {
+    width: 100%;
+    margin-top: 1.5rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem 1.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(246, 229, 212, 0.22);
+  }
+}
+
+@media (max-width: 620px) {
+  .product-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dossier-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pill-radio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pill-radio-grid--2 {
+    grid-template-columns: 1fr;
+  }
+
+  .form-summary {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .product-card,
+  .filter-pill,
+  .dossier-tab,
+  .sizing-form,
+  .nav-cta {
+    border-width: 2px;
+  }
+}
+
+@media (forced-colors: active) {
+  .filter-pill,
+  .dossier-tab,
+  .hero-cta,
+  .btn-scarlet,
+  .add-kit-btn,
+  .nav-cta,
+  .print-receipt-btn {
+    border: 1px solid ButtonText;
+  }
+
+  .filter-pill.is-active,
+  .dossier-tab.is-active {
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+  }
+}
+
+@media print {
+  .hero,
+  .nav-drawer,
+  .kit-drawer,
+  .overlay-backdrop,
+  .catalog-controls,
+  .print-receipt-btn,
+  .reset-receipt-btn,
+  .site-footer {
+    display: none !important;
+  }
+
+  body,
+  .section,
+  .sizing-form {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
