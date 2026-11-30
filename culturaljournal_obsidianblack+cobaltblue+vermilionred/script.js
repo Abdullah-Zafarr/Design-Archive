@@ -203,4 +203,154 @@
     revealEls.forEach((el) => observer.observe(el));
   }
 
+  /* ---------------------------------------------------------
+     4. Dispatches Filter, Search & Show-All Toggle
+     --------------------------------------------------------- */
+  const filterTabs = [...document.querySelectorAll('.filter-tab')];
+  const cards = [...document.querySelectorAll('.dispatch-card')];
+  const searchInput = document.getElementById('dispatch-search');
+  const dispatchCount = document.getElementById('dispatch-count');
+  const dispatchEmpty = document.getElementById('dispatch-empty');
+  const resetFiltersBtn = document.getElementById('reset-filters-btn');
+  const toggleAllBtn = document.getElementById('toggle-all-dispatches');
+
+  let activeCategory = 'all';
+  let showAll = false;
+
+  function applyDispatchFilters() {
+    const query = (searchInput?.value || '').trim().toLowerCase();
+    const isFiltering = activeCategory !== 'all' || query.length > 0;
+    let visibleCount = 0;
+
+    cards.forEach((card) => {
+      const cat = card.dataset.category || '';
+      const text = card.textContent?.toLowerCase() || '';
+      const matchesCat = activeCategory === 'all' || cat === activeCategory;
+      const matchesQuery = !query || text.includes(query);
+      const isExtra = card.classList.contains('is-extra');
+      const allowedByLimit = isFiltering || showAll || !isExtra;
+      const visible = matchesCat && matchesQuery && allowedByLimit;
+
+      card.hidden = !visible;
+      if (visible) visibleCount += 1;
+    });
+
+    if (dispatchCount) {
+      dispatchCount.textContent = String(visibleCount).padStart(2, '0');
+    }
+    if (dispatchEmpty) {
+      dispatchEmpty.hidden = visibleCount > 0;
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.hidden = isFiltering;
+      toggleAllBtn.textContent = showAll ? 'Show Featured Four' : 'View All Six Dispatches';
+      toggleAllBtn.setAttribute('aria-expanded', String(showAll));
+    }
+  }
+
+  function setCategory(cat) {
+    activeCategory = cat;
+    filterTabs.forEach((tab) => {
+      const selected = tab.dataset.filter === cat;
+      tab.classList.toggle('is-active', selected);
+      tab.setAttribute('aria-selected', String(selected));
+    });
+    applyDispatchFilters();
+  }
+
+  filterTabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => setCategory(tab.dataset.filter || 'all'));
+    tab.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const next = e.key === 'ArrowRight'
+          ? filterTabs[(idx + 1) % filterTabs.length]
+          : filterTabs[(idx - 1 + filterTabs.length) % filterTabs.length];
+        next.focus();
+        setCategory(next.dataset.filter || 'all');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-filter-jump]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const cat = link.getAttribute('data-filter-jump');
+      if (cat) setCategory(cat);
+    });
+  });
+
+  searchInput?.addEventListener('input', applyDispatchFilters);
+  toggleAllBtn?.addEventListener('click', () => {
+    showAll = !showAll;
+    applyDispatchFilters();
+  });
+  resetFiltersBtn?.addEventListener('click', () => {
+    if (searchInput) searchInput.value = '';
+    setCategory('all');
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && document.activeElement?.tagName !== 'INPUT' && document.activeElement?.tagName !== 'SELECT') {
+      e.preventDefault();
+      searchInput?.focus();
+    }
+    if (e.key === 'Escape') {
+      if (drawer?.classList.contains('is-open')) closeDrawer();
+      if (readerModal && !readerModal.hidden) closeReader();
+    }
+  });
+
+  applyDispatchFilters();
+
+  /* ---------------------------------------------------------
+     5. Dispatch Reader Modal
+     --------------------------------------------------------- */
+  const readerModal = document.getElementById('reader-modal');
+  const readerBackdrop = document.getElementById('reader-backdrop');
+  const readerClose = document.getElementById('reader-close');
+  const readerPlate = document.getElementById('reader-plate');
+  const readerMeta = document.getElementById('reader-meta');
+  const readerTitle = document.getElementById('reader-title');
+  const readerAuthor = document.getElementById('reader-author');
+  const readerCopy = document.getElementById('reader-copy');
+  const readerSpecs = document.getElementById('reader-specs');
+  let modalTrigger = null;
+
+  function openReader(id) {
+    const item = DISPATCHES[id];
+    if (!item || !readerModal || !readerBackdrop) return;
+    modalTrigger = document.activeElement;
+    if (readerPlate) readerPlate.textContent = item.plate;
+    if (readerMeta) readerMeta.textContent = item.kicker;
+    if (readerTitle) readerTitle.textContent = item.title;
+    if (readerAuthor) readerAuthor.textContent = item.author;
+    if (readerCopy) {
+      readerCopy.innerHTML = item.paragraphs.map((p) => `<p>${p}</p>`).join('');
+    }
+    if (readerSpecs) {
+      readerSpecs.innerHTML = item.specs
+        .map((s) => `<div><dt>${s.label}</dt><dd>${s.value}</dd></div>`)
+        .join('');
+    }
+    readerBackdrop.hidden = false;
+    readerModal.hidden = false;
+    readerClose?.focus();
+  }
+
+  function closeReader() {
+    if (!readerModal || !readerBackdrop) return;
+    readerModal.hidden = true;
+    readerBackdrop.hidden = true;
+    if (modalTrigger instanceof HTMLElement) modalTrigger.focus();
+  }
+
+  document.querySelectorAll('[data-open-dispatch]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = Number(btn.getAttribute('data-open-dispatch'));
+      openReader(id);
+    });
+  });
+  readerClose?.addEventListener('click', closeReader);
+  readerBackdrop?.addEventListener('click', closeReader);
+
 })();
