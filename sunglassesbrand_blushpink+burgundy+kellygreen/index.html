@@ -199,6 +199,33 @@
   </header>
 
   <main id="main-content">
+    <!-- Section 01: Summer Collection (Rose Paper #FDF2F5) -->
+    <section class="section-collection" id="collection" aria-labelledby="collection-heading">
+      <div class="container">
+        <div class="section-header reveal reveal--up">
+          <div class="section-title-group">
+            <p class="section-index">01 / SUMMER COLLECTION</p>
+            <h2 class="section-heading" id="collection-heading">Mirrored Shields &amp; Opticals</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter eyewear categories">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-category="all">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="sunglasses">Sunglasses</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="optical">Optical</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="limited">Limited</button>
+          </div>
+        </div>
+
+        <div class="collection-grid" id="collection-grid"></div>
+
+        <div class="empty-state" id="collection-empty" hidden>
+          <span class="empty-code">00</span>
+          <p class="empty-title">No frames match the active filter or search term.</p>
+          <button type="button" class="btn-kelly" id="reset-filters">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
 
   </main>
 </body>
