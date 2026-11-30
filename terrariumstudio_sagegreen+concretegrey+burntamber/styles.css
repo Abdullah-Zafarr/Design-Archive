@@ -729,3 +729,382 @@ select {
   justify-content: center;
 }
 
+/* ==========================================================================
+   Section 02: Ecosystem Anatomy & Microclimate Ledger
+   ========================================================================== */
+.biome-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.biome-frame {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(245, 241, 232, 0.14);
+}
+
+.biome-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 10;
+  object-fit: cover;
+}
+
+.climate-ledger {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 1rem 0 0;
+  border-top: 1px solid rgba(245, 241, 232, 0.16);
+  border-left: 1px solid rgba(245, 241, 232, 0.16);
+}
+
+.ledger-cell {
+  padding: 0.9rem 1rem;
+  border-right: 1px solid rgba(245, 241, 232, 0.16);
+  border-bottom: 1px solid rgba(245, 241, 232, 0.16);
+}
+
+.ledger-cell dt {
+  font-size: 0.75rem;
+  color: var(--ivory-muted);
+}
+
+.ledger-cell dd {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--ivory);
+}
+
+.ledger-cell dd.is-amber {
+  color: var(--amber-on-dark);
+}
+
+.biome-intro {
+  margin: 1.25rem 0 1.75rem;
+  color: var(--ivory-muted);
+  max-width: 50ch;
+}
+
+.strata-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 1.25rem;
+}
+
+.strata-tab {
+  min-height: 40px;
+  padding: 0.5rem 0.95rem;
+  border-radius: 8px;
+  border: 1px solid rgba(245, 241, 232, 0.22);
+  background: rgba(36, 41, 29, 0.35);
+  color: var(--ivory-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 200ms var(--ease), color 200ms var(--ease), border-color 200ms var(--ease);
+}
+
+.strata-tab.is-active {
+  background-color: var(--amber-accessible);
+  border-color: var(--amber-accessible);
+  color: var(--white);
+}
+
+.strata-panel {
+  padding: 1.5rem;
+  border-radius: 14px;
+  background-color: rgba(36, 41, 29, 0.55);
+  border: 1px solid rgba(245, 241, 232, 0.16);
+}
+
+.strata-heading {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: var(--ivory);
+}
+
+.strata-text {
+  margin: 0 0 1.25rem;
+  color: var(--ivory-muted);
+  font-size: 0.92rem;
+}
+
+.strata-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(245, 241, 232, 0.14);
+}
+
+.strata-metrics dt {
+  font-size: 0.72rem;
+  color: var(--ivory-muted);
+}
+
+.strata-metrics dd {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--ivory);
+}
+
+/* ==========================================================================
+   Section 03: Journal & Commission Form
+   ========================================================================== */
+.journal-commission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.journal-lead {
+  margin: 1rem 0 2rem;
+  color: var(--ink-muted);
+  max-width: 44ch;
+}
+
+.journal-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--concrete-border);
+}
+
+.journal-entry {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--concrete-border);
+}
+
+.entry-num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--amber-accessible);
+  padding-top: 0.25rem;
+}
+
+.entry-title {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.entry-body {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.commission-card {
+  background-color: var(--concrete-card);
+  border: 1px solid var(--concrete-border);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.commission-head {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--concrete-border);
+}
+
+.commission-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--amber-accessible);
+}
+
+.commission-title {
+  margin: 0.35rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 500;
+}
+
+.field-group {
+  margin-bottom: 1.25rem;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.field-select,
+.field-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid rgba(36, 40, 30, 0.25);
+  background-color: var(--white);
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+
+.finish-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.finish-chip {
+  min-height: 42px;
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--concrete-border);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  cursor: pointer;
+}
+
+.finish-chip.is-active {
+  border-color: var(--amber-accessible);
+  background-color: #FDF5EF;
+}
+
+.swatch-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(36, 40, 30, 0.25);
+}
+
+.swatch-dot--grey { background-color: var(--concrete-swatch); }
+.swatch-dot--stone { background-color: #D2CAC0; }
+.swatch-dot--amber { background-color: var(--amber); }
+
+.field-row {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 1rem;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0.25rem;
+  border-radius: 8px;
+  border: 1px solid rgba(36, 40, 30, 0.25);
+  background: var(--white);
+}
+
+.stepper-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: none;
+  background: var(--sage-pale);
+  color: var(--ink);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.stepper-val {
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+.toggle-kit {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid rgba(36, 40, 30, 0.25);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.toggle-kit.is-active {
+  background-color: var(--sage-deep);
+  border-color: var(--sage-deep);
+  color: var(--ivory);
+}
+
+.field-error {
+  margin: 0.4rem 0 0;
+  font-size: 0.8rem;
+  color: var(--amber-hover);
+}
+
+.summary-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--concrete-border);
+}
+
+.summary-label {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.summary-price {
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+}
+
+.receipt-panel {
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+  border-radius: 12px;
+  background-color: var(--sage-pale);
+  border: 1px solid var(--amber-accessible);
+}
+
+.receipt-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.receipt-status {
+  color: var(--amber-accessible);
+  font-weight: 500;
+}
+
+.receipt-summary {
+  margin: 0 0 1rem;
+  font-size: 0.92rem;
+}
+
+.receipt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
