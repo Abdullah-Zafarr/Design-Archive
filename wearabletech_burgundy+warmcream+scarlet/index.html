@@ -185,5 +185,244 @@
     </div>
   </header>
 
+  <main id="main-content">
+    <!-- Section 01: Hardware Catalog (Warm Cream) -->
+    <section class="section section-cream" id="products" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">01 / WEARABLE HARDWARE</p>
+            <h2 class="section-title" id="products-heading">Modular kinetic gear</h2>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="kit-trigger-btn" id="kit-toggle" aria-expanded="false" aria-controls="kit-drawer">
+              <span>Hardware Kit</span>
+              <span class="kit-count-pill" id="kit-badge">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-bar" role="tablist" aria-label="Filter hardware by category">
+            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" tabindex="0" data-category="all">All</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" tabindex="-1" data-category="gloves">Gloves</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" tabindex="-1" data-category="wrist">Wrist Units</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" tabindex="-1" data-category="telemetry">Telemetry</button>
+          </div>
+
+          <div class="search-wrap">
+            <label for="catalog-search" class="sr-only">Search hardware modules</label>
+            <input
+              type="search"
+              id="catalog-search"
+              class="catalog-search"
+              placeholder="Search gloves, titanium wrist unit, telemetry..."
+              autocomplete="off"
+            >
+            <span class="search-meta" id="search-count" aria-live="polite">6 modules · <kbd>/</kbd></span>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Card 1 -->
+          <article class="product-card" data-category="gloves" data-tags="glove tactile web scarlet mk-iv compression">
+            <div class="product-visual">
+              <svg viewBox="0 0 260 150" fill="none" aria-hidden="true">
+                <circle cx="130" cy="75" r="54" fill="rgba(214, 27, 36, 0.08)" stroke="rgba(54, 2, 8, 0.16)"/>
+                <path d="M96 122V66l14-24 12 6-6 30M122 80l10-38 14 4-8 38M138 84l18-26 12 8-14 34M96 102c-14-12-22-24-20-36 10-4 20 8 24 18" stroke="#360208" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M96 86h56M98 98h48" stroke="#D61B24" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span class="product-tag">FLAGSHIP</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">STRAND MK-IV Glove</h3>
+                <span class="product-price">$290</span>
+              </div>
+              <p class="product-desc">Breathable scarlet knit with raised elastomeric tendon ribs and palm trigger switch.</p>
+              <dl class="product-specs">
+                <div><dt>Mass</dt><dd>118 g</dd></div>
+                <div><dt>Trigger</dt><dd>4.2 ms</dd></div>
+                <div><dt>Grip</dt><dd>180 N</dd></div>
+              </dl>
+              <div class="product-actions">
+                <div class="swatch-row" aria-label="MK-IV colorway">
+                  <button type="button" class="swatch-btn is-selected" data-color="Scarlet" aria-label="Select Scarlet colorway" style="background:#D61B24"></button>
+                  <button type="button" class="swatch-btn" data-color="Oxblood" aria-label="Select Oxblood colorway" style="background:#59040E"></button>
+                </div>
+                <button type="button" class="add-kit-btn" data-id="mk4-glove" data-title="STRAND MK-IV Glove" data-price="290">Add to Kit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card" data-category="wrist" data-tags="wrist launcher titanium nozzle unit spool">
+            <div class="product-visual">
+              <svg viewBox="0 0 260 150" fill="none" aria-hidden="true">
+                <rect x="64" y="48" width="110" height="54" rx="12" stroke="#360208" stroke-width="2"/>
+                <rect x="78" y="60" width="52" height="30" rx="6" fill="rgba(54, 2, 8, 0.08)" stroke="#360208" stroke-width="1.5"/>
+                <path d="M174 66h46M174 75h54M174 84h42" stroke="#D61B24" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="152" cy="75" r="7" fill="#D61B24"/>
+              </svg>
+              <span class="product-tag">TITANIUM</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">VECTR Wrist Launcher</h3>
+                <span class="product-price">$420</span>
+              </div>
+              <p class="product-desc">CNC-milled Grade 5 titanium cuff housing twin micro-pneumatic filament nozzles.</p>
+              <dl class="product-specs">
+                <div><dt>Mass</dt><dd>142 g</dd></div>
+                <div><dt>Pressure</dt><dd>18 bar</dd></div>
+                <div><dt>Tensile</dt><dd>2.4 kN</dd></div>
+              </dl>
+              <div class="product-actions">
+                <div class="swatch-row" aria-label="VECTR colorway">
+                  <button type="button" class="swatch-btn is-selected" data-color="Gunmetal" aria-label="Select Gunmetal colorway" style="background:#4A4548"></button>
+                  <button type="button" class="swatch-btn" data-color="Burgundy" aria-label="Select Burgundy colorway" style="background:#59040E"></button>
+                </div>
+                <button type="button" class="add-kit-btn" data-id="vectr-unit" data-title="VECTR Wrist Launcher" data-price="420">Add to Kit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card" data-category="telemetry" data-tags="telemetry imu sensor palm haptic cuff">
+            <div class="product-visual">
+              <svg viewBox="0 0 260 150" fill="none" aria-hidden="true">
+                <circle cx="130" cy="75" r="46" stroke="rgba(54, 2, 8, 0.2)" stroke-width="1.5" stroke-dasharray="6 4"/>
+                <path d="M62 75h26l14-26 18 52 18-42 14 16h46" stroke="#D61B24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="product-tag">500 HZ</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">PULSE Haptic Cuff</h3>
+                <span class="product-price">$185</span>
+              </div>
+              <p class="product-desc">9-axis wrist IMU streaming real-time palm flexion and tension feedback to mobile.</p>
+              <dl class="product-specs">
+                <div><dt>Mass</dt><dd>38 g</dd></div>
+                <div><dt>Sample</dt><dd>500 Hz</dd></div>
+                <div><dt>Runtime</dt><dd>48 hr</dd></div>
+              </dl>
+              <div class="product-actions">
+                <div class="swatch-row" aria-label="PULSE colorway">
+                  <button type="button" class="swatch-btn is-selected" data-color="Oxblood" aria-label="Select Oxblood colorway" style="background:#59040E"></button>
+                  <button type="button" class="swatch-btn" data-color="Cream" aria-label="Select Cream colorway" style="background:#E6D2BE"></button>
+                </div>
+                <button type="button" class="add-kit-btn" data-id="pulse-cuff" data-title="PULSE Haptic Cuff" data-price="185">Add to Kit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card" data-category="wrist" data-tags="spool cartridge polymer strand refill arachne">
+            <div class="product-visual">
+              <svg viewBox="0 0 260 150" fill="none" aria-hidden="true">
+                <circle cx="105" cy="75" r="30" stroke="#360208" stroke-width="2"/>
+                <circle cx="105" cy="75" r="11" stroke="#D61B24" stroke-width="2"/>
+                <circle cx="158" cy="75" r="30" stroke="#360208" stroke-width="2"/>
+                <circle cx="158" cy="75" r="11" stroke="#D61B24" stroke-width="2"/>
+                <path d="M105 45h53M105 105h53" stroke="#360208" stroke-width="1.5"/>
+              </svg>
+              <span class="product-tag">DUAL PACK</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">ARACHNE Spool Pair</h3>
+                <span class="product-price">$75</span>
+              </div>
+              <p class="product-desc">Twin quick-lock bio-polymer micro-fiber cartridges rated for high-load recoil.</p>
+              <dl class="product-specs">
+                <div><dt>Mass</dt><dd>64 g</dd></div>
+                <div><dt>Length</dt><dd>18 m</dd></div>
+                <div><dt>Swap</dt><dd>1.8 s</dd></div>
+              </dl>
+              <div class="product-actions">
+                <div class="swatch-row" aria-label="ARACHNE filament finish">
+                  <button type="button" class="swatch-btn is-selected" data-color="Ivory" aria-label="Select Ivory filament" style="background:#FFF3E8"></button>
+                  <button type="button" class="swatch-btn" data-color="Scarlet" aria-label="Select Scarlet filament" style="background:#D61B24"></button>
+                </div>
+                <button type="button" class="add-kit-btn" data-id="arachne-spool" data-title="ARACHNE Spool Pair" data-price="75">Add to Kit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="product-card" data-category="gloves" data-tags="sleeve compression arm breathable apex">
+            <div class="product-visual">
+              <svg viewBox="0 0 260 150" fill="none" aria-hidden="true">
+                <path d="M64 114L196 42" stroke="#360208" stroke-width="16" stroke-linecap="round" stroke-opacity="0.14"/>
+                <path d="M64 114L196 42" stroke="#360208" stroke-width="2" stroke-linecap="round"/>
+                <path d="M88 101l14-24M118 85l14-24M148 69l14-24" stroke="#D61B24" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span class="product-tag">UPF 50+</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">APEX Compression Sleeve</h3>
+                <span class="product-price">$110</span>
+              </div>
+              <p class="product-desc">Seamless merino-elastane forearm conduit that routes power and anchors the cuff.</p>
+              <dl class="product-specs">
+                <div><dt>Mass</dt><dd>92 g</dd></div>
+                <div><dt>Grade</dt><dd>22 mmHg</dd></div>
+                <div><dt>Wash</dt><dd>IP67</dd></div>
+              </dl>
+              <div class="product-actions">
+                <div class="swatch-row" aria-label="APEX sleeve colorway">
+                  <button type="button" class="swatch-btn is-selected" data-color="Scarlet" aria-label="Select Scarlet colorway" style="background:#D61B24"></button>
+                  <button type="button" class="swatch-btn" data-color="Oxblood" aria-label="Select Oxblood colorway" style="background:#59040E"></button>
+                </div>
+                <button type="button" class="add-kit-btn" data-id="apex-sleeve" data-title="APEX Compression Sleeve" data-price="110">Add to Kit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="product-card" data-category="telemetry" data-tags="sensor node battery pod magnetic dock">
+            <div class="product-visual">
+              <svg viewBox="0 0 260 150" fill="none" aria-hidden="true">
+                <circle cx="130" cy="75" r="32" stroke="#360208" stroke-width="2"/>
+                <circle cx="130" cy="75" r="18" stroke="#D61B24" stroke-width="1.5"/>
+                <circle cx="130" cy="75" r="5" fill="#D61B24"/>
+                <path d="M130 28v15M130 107v15M83 75h15M162 75h15" stroke="#360208" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+              <span class="product-tag">IP68</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">NODE Core Sensor Pod</h3>
+                <span class="product-price">$145</span>
+              </div>
+              <p class="product-desc">Drop-in magnetic telemetry core logging valve pressure, heat, and cycle count.</p>
+              <dl class="product-specs">
+                <div><dt>Mass</dt><dd>24 g</dd></div>
+                <div><dt>Sync</dt><dd>BLE 5.4</dd></div>
+                <div><dt>Rating</dt><dd>IP68</dd></div>
+              </dl>
+              <div class="product-actions">
+                <div class="swatch-row" aria-label="NODE pod finish">
+                  <button type="button" class="swatch-btn is-selected" data-color="Graphite" aria-label="Select Graphite finish" style="background:#2A2628"></button>
+                  <button type="button" class="swatch-btn" data-color="Scarlet" aria-label="Select Scarlet finish" style="background:#D61B24"></button>
+                </div>
+                <button type="button" class="add-kit-btn" data-id="node-pod" data-title="NODE Core Sensor Pod" data-price="145">Add to Kit</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="empty-search-state" hidden>
+          <p class="empty-code">00 MATCHES</p>
+          <p class="empty-copy">No wearable hardware matched your active filter or search term.</p>
+          <button type="button" class="btn-scarlet" id="reset-filters-btn">Reset Catalog Filters</button>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
 </body>
 </html>
