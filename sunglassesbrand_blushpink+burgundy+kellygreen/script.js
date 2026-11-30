@@ -1,0 +1,309 @@
+(() => {
+  'use strict';
+
+  const STORAGE_BAG_KEY = 'glimra_bag_v1';
+  const STORAGE_DRAFT_KEY = 'glimra_fitting_draft_v1';
+
+  const FRAMES = [
+    {
+      id: 'mirage-01',
+      name: 'MIRAGE 01',
+      category: 'sunglasses',
+      badge: 'SHIELD',
+      subtitle: 'Monolithic 8-base wrap visor with milled Italian acetate bridge',
+      dims: '140-00-135 mm',
+      price: 340,
+      shape: 'shield',
+      variants: [
+        { label: 'Kelly Mirror', swatch: '#229409', frame: '#229409', lens: '#0B3A05', reflection: '#5CD13F', vlt: '12% VLT' },
+        { label: 'Oxblood Mirror', swatch: '#6E1025', frame: '#4C0213', lens: '#2D040D', reflection: '#F7BACA', vlt: '16% VLT' },
+        { label: 'Obsidian Polar', swatch: '#141418', frame: '#16161B', lens: '#09090C', reflection: '#96A0AA', vlt: '9% VLT' },
+      ],
+    },
+    {
+      id: 'solaris-02',
+      name: 'SOLARIS 02',
+      category: 'sunglasses',
+      badge: 'TORIC',
+      subtitle: 'Wide brow-bar shield engineered for coastal glare and open-road sun',
+      dims: '142-00-138 mm',
+      price: 360,
+      shape: 'toric',
+      variants: [
+        { label: 'Emerald Toric', swatch: '#1B7D07', frame: '#1B7D07', lens: '#093404', reflection: '#5CD13F', vlt: '14% VLT' },
+        { label: 'Blush Tint', swatch: '#E28BA4', frame: '#4C0213', lens: '#963A55', reflection: '#FDF2F5', vlt: '38% VLT' },
+      ],
+    },
+    {
+      id: 'verde-03',
+      name: 'VERDE 03',
+      category: 'limited',
+      badge: 'LIMITED',
+      subtitle: 'Numbered Cadore edition in bio-acetate with silver temple core',
+      dims: '144-00-140 mm',
+      price: 410,
+      shape: 'wrap',
+      variants: [
+        { label: 'Acid Wrap Shield', swatch: '#39B81C', frame: '#229409', lens: '#072A03', reflection: '#8DF273', vlt: '10% VLT' },
+        { label: 'Matte Noir', swatch: '#1F1B1D', frame: '#240109', lens: '#0D0B0C', reflection: '#5CD13F', vlt: '11% VLT' },
+      ],
+    },
+    {
+      id: 'cadore-04',
+      name: 'CADORE 04',
+      category: 'optical',
+      badge: 'OPTICAL',
+      subtitle: 'Architectural rectangular optical chassis with blue-light filtration',
+      dims: '52-19-145 mm',
+      price: 290,
+      shape: 'optical-rect',
+      variants: [
+        { label: 'Burgundy / Kelly Temple', swatch: '#4C0213', frame: '#4C0213', lens: '#EFE3E7', reflection: '#229409', vlt: '92% VLT' },
+        { label: 'Blush Crystal', swatch: '#F7BACA', frame: '#D67B96', lens: '#F8EEF1', reflection: '#4C0213', vlt: '94% VLT' },
+      ],
+    },
+    {
+      id: 'vela-05',
+      name: 'VELA 05',
+      category: 'sunglasses',
+      badge: 'RIMLESS',
+      subtitle: 'Featherweight rimless monoshield mounted on beta-titanium temples',
+      dims: '138-00-135 mm',
+      price: 385,
+      shape: 'rimless',
+      variants: [
+        { label: 'Flash Green', swatch: '#229409', frame: '#4C0213', lens: '#145907', reflection: '#77E55C', vlt: '11% VLT' },
+        { label: 'Rose Smoke', swatch: '#A24B65', frame: '#4C0213', lens: '#5C1C30', reflection: '#F7BACA', vlt: '24% VLT' },
+      ],
+    },
+    {
+      id: 'prisma-06',
+      name: 'PRISMA 06',
+      category: 'optical',
+      badge: 'OPTICAL',
+      subtitle: 'Beveled geometric optical frame with five-barrel stainless hinge',
+      dims: '50-20-142 mm',
+      price: 310,
+      shape: 'optical-hex',
+      variants: [
+        { label: 'Oxblood Core', swatch: '#6E1025', frame: '#4C0213', lens: '#F2E7EA', reflection: '#4C0213', vlt: '94% VLT' },
+        { label: 'Emerald Tortoise', swatch: '#185A0D', frame: '#185A0D', lens: '#EEF4ED', reflection: '#229409', vlt: '92% VLT' },
+      ],
+    },
+  ];
+
+  const TINT_DATA = {
+    kelly: {
+      name: 'KELLY MIRROR',
+      matchedId: 'mirage-01',
+      matchedName: 'MIRAGE 01',
+      vlt: 12,
+      base: '8-Base Toric',
+      curve: [0, 0, 0, 5, 16, 19, 11, 7, 5],
+      note: 'Kelly green flash mirror cuts harsh green-yellow noon reflections while holding road contrast sharp.',
+    },
+    oxblood: {
+      name: 'OXBLOOD ROSE',
+      matchedId: 'vela-05',
+      matchedName: 'VELA 05',
+      vlt: 24,
+      base: '6-Base Cylindrical',
+      curve: [0, 0, 0, 12, 16, 22, 34, 42, 46],
+      note: 'Warm oxblood rose dye lifts red and terracotta contrast under hazy coastal glare and evening light.',
+    },
+    obsidian: {
+      name: 'OBSIDIAN POLAR',
+      matchedId: 'verde-03',
+      matchedName: 'VERDE 03',
+      vlt: 9,
+      base: '8-Base Polarized',
+      curve: [0, 0, 0, 8, 10, 10, 9, 9, 8],
+      note: 'Neutral Category 3 polarization flattens intense specular bounce on alpine snow and open water.',
+    },
+    clear: {
+      name: 'CLEAR BLUE-CUT',
+      matchedId: 'cadore-04',
+      matchedName: 'CADORE 04',
+      vlt: 92,
+      base: '2-Base Prescription',
+      curve: [0, 0, 0, 62, 88, 93, 94, 95, 95],
+      note: 'High-clarity CR-39 lens absorbs 400–430 nm blue scatter while keeping true color rendition indoors.',
+    },
+  };
+
+  const ENV_DATA = {
+    noon: { label: 'HIGH NOON GLARE', scale: 1.0, glareBonus: 0 },
+    snow: { label: 'ALPINE SNOW', scale: 0.9, glareBonus: 4 },
+    water: { label: 'COASTAL WATER', scale: 0.94, glareBonus: 3 },
+    dusk: { label: 'URBAN DUSK', scale: 1.08, glareBonus: -2 },
+  };
+
+  const STORES = {
+    milan: {
+      title: 'Milano · Brera Flagship',
+      badge: 'FULL OPTICAL LAB',
+      district: 'Via Brera · Zona 1, Milano',
+      hours: 'Mon–Sat · 10:30 – 19:30',
+      stock: 'MIRAGE 01–06 · Custom Mirror Tints',
+      contact: 'milano@glimra-optical.example',
+    },
+    rome: {
+      title: 'Roma · Babuino Atelier',
+      badge: 'PRESCRIPTION DESK',
+      district: 'Via del Babuino · Campo Marzio, Roma',
+      hours: 'Mon–Sat · 10:30 – 19:30',
+      stock: 'MIRAGE 01–06 · Optical Sizing',
+      contact: 'roma@glimra-optical.example',
+    },
+    paris: {
+      title: 'Paris · Le Marais',
+      badge: 'TEMPLE BENCH',
+      district: 'Rue des Francs-Bourgeois · 3e, Paris',
+      hours: 'Tue–Sun · 11:00 – 19:00',
+      stock: 'MIRAGE 01, SOLARIS 02, VERDE 03',
+      contact: 'paris@glimra-optical.example',
+    },
+    tokyo: {
+      title: 'Tokyo · Aoyama Salon',
+      badge: 'BESPOKE BRIDGE',
+      district: 'Minami-Aoyama · Minato-ku, Tokyo',
+      hours: 'Daily · 11:00 – 20:00',
+      stock: 'Full Summer Shield & Acetate Archive',
+      contact: 'tokyo@glimra-optical.example',
+    },
+  };
+
+  // Elements
+  const announcer = document.getElementById('live-announcer');
+  const topbar = document.getElementById('topbar');
+  const navLinks = Array.from(document.querySelectorAll('.topbar-links a'));
+  const menuToggle = document.getElementById('menu-toggle');
+  const navDrawer = document.getElementById('nav-drawer');
+  const drawerBackdrop = document.getElementById('drawer-backdrop');
+  const drawerClose = document.getElementById('drawer-close');
+
+  const searchToggle = document.getElementById('search-toggle');
+  const searchPanel = document.getElementById('search-panel');
+  const searchInput = document.getElementById('collection-search');
+  const searchCount = document.getElementById('search-count');
+  const searchClose = document.getElementById('search-close');
+
+  const bagToggle = document.getElementById('bag-toggle');
+  const bagDrawer = document.getElementById('bag-drawer');
+  const bagBackdrop = document.getElementById('bag-backdrop');
+  const bagClose = document.getElementById('bag-close');
+  const bagBadge = document.getElementById('bag-badge');
+  const bagDrawerCount = document.getElementById('bag-drawer-count');
+  const bagItemsEl = document.getElementById('bag-items');
+  const bagSubtotalEl = document.getElementById('bag-subtotal');
+  const bagProceed = document.getElementById('bag-proceed');
+
+  const collectionGrid = document.getElementById('collection-grid');
+  const collectionEmpty = document.getElementById('collection-empty');
+  const resetFiltersBtn = document.getElementById('reset-filters');
+  const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
+
+  // State
+  let activeCategory = 'all';
+  let searchQuery = '';
+  let selectedVariantIdx = Object.fromEntries(FRAMES.map((f) => [f.id, 0]));
+  let activeTint = 'kelly';
+  let activeEnv = 'noon';
+  let lastTriggerEl = null;
+
+  let bag = [];
+  try {
+    const saved = localStorage.getItem(STORAGE_BAG_KEY);
+    if (saved) bag = JSON.parse(saved);
+  } catch {
+    bag = [];
+  }
+
+  function announce(msg) {
+    if (announcer) announcer.textContent = msg;
+  }
+
+  function saveBag() {
+    try {
+      localStorage.setItem(STORAGE_BAG_KEY, JSON.stringify(bag));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }
+
+  function buildFrameSvg(shape, v) {
+    const defs = `
+      <defs>
+        <linearGradient id="shine-${shape}-${v.frame.slice(1)}" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="${v.reflection}" stop-opacity="0.48"/>
+          <stop offset="45%" stop-color="${v.lens}" stop-opacity="0.92"/>
+          <stop offset="100%" stop-color="${v.lens}" stop-opacity="1"/>
+        </linearGradient>
+      </defs>`;
+    const gradId = `url(#shine-${shape}-${v.frame.slice(1)})`;
+
+    if (shape === 'shield') {
+      return `
+        <svg class="frame-svg" viewBox="0 0 280 110" aria-hidden="true">
+          ${defs}
+          <path d="M18 32 Q140 16 262 32 L252 72 Q212 94 162 76 L146 52 Q140 46 134 52 L118 76 Q68 94 28 72 Z" fill="${v.frame}"/>
+          <path d="M26 36 Q140 22 254 36 L245 68 Q208 86 164 70 L146 47 Q140 41 134 47 L116 70 Q72 86 35 68 Z" fill="${gradId}"/>
+          <path d="M46 40 L94 40 L68 72 L36 66 Z" fill="${v.reflection}" opacity="0.22"/>
+        </svg>`;
+    }
+
+    if (shape === 'toric') {
+      return `
+        <svg class="frame-svg" viewBox="0 0 280 110" aria-hidden="true">
+          ${defs}
+          <rect x="20" y="24" width="240" height="10" rx="5" fill="${v.frame}"/>
+          <path d="M24 30 L256 30 L248 78 Q198 92 154 70 L140 50 L126 70 Q82 92 32 78 Z" fill="${gradId}" stroke="${v.frame}" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M170 36 L224 36 L202 74 L164 68 Z" fill="${v.reflection}" opacity="0.24"/>
+        </svg>`;
+    }
+
+    if (shape === 'wrap') {
+      return `
+        <svg class="frame-svg" viewBox="0 0 280 110" aria-hidden="true">
+          ${defs}
+          <path d="M14 38 C56 14 224 14 266 38 L256 76 C214 96 168 82 146 54 L134 54 C112 82 66 96 24 76 Z" fill="${v.frame}"/>
+          <path d="M22 42 C60 22 220 22 258 42 L249 71 C210 88 170 76 149 50 L131 50 C110 76 70 88 31 71 Z" fill="${gradId}"/>
+          <path d="M42 42 L110 38 L86 72 L34 66 Z" fill="${v.reflection}" opacity="0.22"/>
+        </svg>`;
+    }
+
+    if (shape === 'rimless') {
+      return `
+        <svg class="frame-svg" viewBox="0 0 280 110" aria-hidden="true">
+          ${defs}
+          <path d="M24 34 Q140 24 256 34 L246 76 Q198 90 152 70 L140 52 L128 70 Q82 90 34 76 Z" fill="${gradId}"/>
+          <rect x="13" y="42" width="16" height="6" rx="2" fill="${v.frame}"/>
+          <rect x="251" y="42" width="16" height="6" rx="2" fill="${v.frame}"/>
+          <circle cx="42" cy="45" r="2" fill="${v.reflection}"/>
+          <circle cx="238" cy="45" r="2" fill="${v.reflection}"/>
+        </svg>`;
+    }
+
+    if (shape === 'optical-rect') {
+      return `
+        <svg class="frame-svg" viewBox="0 0 280 110" aria-hidden="true">
+          ${defs}
+          <rect x="26" y="26" width="98" height="58" rx="10" fill="${v.lens}" stroke="${v.frame}" stroke-width="8"/>
+          <rect x="156" y="26" width="98" height="58" rx="10" fill="${v.lens}" stroke="${v.frame}" stroke-width="8"/>
+          <path d="M124 44 Q140 38 156 44" fill="none" stroke="${v.frame}" stroke-width="7" stroke-linecap="round"/>
+          <line x1="42" y1="36" x2="66" y2="70" stroke="${v.reflection}" stroke-width="2" opacity="0.32"/>
+          <line x1="172" y1="36" x2="196" y2="70" stroke="${v.reflection}" stroke-width="2" opacity="0.32"/>
+        </svg>`;
+    }
+
+    // optical-hex
+    return `
+      <svg class="frame-svg" viewBox="0 0 280 110" aria-hidden="true">
+        ${defs}
+        <polygon points="44,24 108,24 126,46 116,84 36,84 26,46" fill="${v.lens}" stroke="${v.frame}" stroke-width="7" stroke-linejoin="round"/>
+        <polygon points="172,24 236,24 254,46 244,84 164,84 154,46" fill="${v.lens}" stroke="${v.frame}" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M124 44 L156 44" stroke="${v.frame}" stroke-width="6" stroke-linecap="round"/>
+      </svg>`;
+  }
+
+})();
