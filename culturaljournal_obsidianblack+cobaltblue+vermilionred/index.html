@@ -506,7 +506,160 @@
       </div>
     </section>
 
+    <!-- Chapter 03: Archive Ledger & Print Specs (Obsidian Void #06090C) -->
+    <section class="chapter chapter--obsidian" id="archive" aria-labelledby="archive-heading">
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <div class="chapter-kicker">
+            <span class="reg-mark" aria-hidden="true"></span>
+            <span class="mono">03 / ARCHIVE LEDGER</span>
+          </div>
+          <div class="chapter-intro-grid">
+            <h2 class="chapter-title" id="archive-heading">Four printed volumes from the night desk</h2>
+            <p class="chapter-lead">
+              Every quarterly volume pairs long-form field reporting with risograph spot inks on uncoated archival stock.
+            </p>
+          </div>
+        </div>
 
+        <div class="archive-ledger reveal">
+          <div class="ledger-row is-active" data-issue="04">
+            <span class="mono ledger-num tabular">04</span>
+            <h3 class="ledger-title">The Night Edition</h3>
+            <p class="ledger-focus">Sub-bass architecture, cyanotype photograms, after-hours micro-presses.</p>
+            <span class="mono ledger-date tabular">OCT 2026</span>
+            <span class="mono ledger-status ledger-status--live">IN PRINT</span>
+          </div>
+
+          <div class="ledger-row" data-issue="03">
+            <span class="mono ledger-num tabular">03</span>
+            <h3 class="ledger-title">Subterranean Bloom</h3>
+            <p class="ledger-focus">Bioluminescence, nocturnal botany, subterranean transit acoustics.</p>
+            <span class="mono ledger-date tabular">JUN 2026</span>
+            <span class="mono ledger-status">84 LEFT</span>
+          </div>
+
+          <div class="ledger-row" data-issue="02">
+            <span class="mono ledger-num tabular">02</span>
+            <h3 class="ledger-title">Brutalist Dusk</h3>
+            <p class="ledger-focus">Concrete civic plazas after midnight, sodium streetlighting studies.</p>
+            <span class="mono ledger-date tabular">FEB 2026</span>
+            <span class="mono ledger-status">ARCHIVED</span>
+          </div>
+
+          <div class="ledger-row" data-issue="01">
+            <span class="mono ledger-num tabular">01</span>
+            <h3 class="ledger-title">Static &amp; Neon</h3>
+            <p class="ledger-focus">Pirate FM transmitters, nocturnal print shops, tape dubbing circles.</p>
+            <span class="mono ledger-date tabular">OCT 2025</span>
+            <span class="mono ledger-status">SOLD OUT</span>
+          </div>
+        </div>
+
+        <dl class="print-specs-bar reveal">
+          <div class="spec-cell">
+            <dt>Page Count</dt>
+            <dd class="tabular">192 pp</dd>
+          </div>
+          <div class="spec-cell">
+            <dt>Paper Stock</dt>
+            <dd>Munken Lynx 120 gsm</dd>
+          </div>
+          <div class="spec-cell">
+            <dt>Spot Inks</dt>
+            <dd>Vermilion + Cobalt</dd>
+          </div>
+          <div class="spec-cell">
+            <dt>Print Run</dt>
+            <dd class="tabular">1,500 Copies</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Chapter 04: Loud Vermilion Print Reservation Slab (#F32629) -->
+    <section class="chapter chapter--vermilion" id="reserve" aria-labelledby="reserve-heading">
+      <div class="wrap">
+        <div class="reserve-grid reveal">
+          <div class="reserve-copy">
+            <p class="mono reserve-kicker">04 / PRINT EDITION RESERVATION</p>
+            <h2 class="reserve-title" id="reserve-heading">CLAIM ISSUE 04 IN PRINT</h2>
+            <p class="reserve-lead">
+              Numbered softcover and clothbound slipcase copies ship worldwide in protective black kraft mailers. Includes download key for the four lossless night signals.
+            </p>
+          </div>
+
+          <form class="reserve-form" id="reserve-form" novalidate>
+            <div class="form-row">
+              <label for="edition-select" class="mono form-label">EDITION FORMAT</label>
+              <select id="edition-select" name="edition" class="form-control">
+                <option value="softcover">Softcover Issue 04 — EUR 28</option>
+                <option value="slipcase">Numbered Slipcase + 7-inch Flexi — EUR 64</option>
+                <option value="bundle">Issues 03 + 04 Archive Pair — EUR 52</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="reader-email" class="mono form-label">DISPATCH EMAIL</label>
+              <input
+                type="email"
+                id="reader-email"
+                name="email"
+                class="form-control"
+                placeholder="reader@nocturne.example"
+                required
+              >
+              <p class="form-error mono" id="form-error" hidden>Enter a valid email address to reserve a copy.</p>
+            </div>
+
+            <button type="submit" class="btn-obsidian">
+              <span>Reserve Copy</span>
+              <svg width="15" height="11" viewBox="0 0 15 11" fill="none" aria-hidden="true">
+                <path d="M1 5.5H13.5M9.5 1.5L13.5 5.5L9.5 9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+
+          <div class="reserve-confirmation" id="reserve-confirmation" hidden>
+            <p class="mono confirm-code" id="confirm-code">REF NOC-04-0891</p>
+            <h3 class="confirm-title">Copy Reserved for Dispatch</h3>
+            <p class="confirm-detail" id="confirm-detail"></p>
+            <button type="button" class="btn-obsidian" id="reserve-reset">Reserve Another Edition</button>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="mono footer-label">COLOPHON</p>
+          <p class="footer-text">NOCTURNE is an independent cultural journal edited after dark in Berlin and London. Published quarterly in numbered print runs.</p>
+        </div>
+        <div class="footer-col">
+          <p class="mono footer-label">INDEX</p>
+          <ul class="footer-links">
+            <li><a href="#top">Cover / Issue 04</a></li>
+            <li><a href="#essays">Dispatches</a></li>
+            <li><a href="#sound">Night Sound</a></li>
+            <li><a href="#archive">Archive Ledger</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="mono footer-label">CONTACT</p>
+          <p class="footer-text mono">desk@nocturne.example</p>
+          <p class="footer-text mono">ISSUE 05 OPENS JAN 2027</p>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <p class="footer-wordmark">NOCTURNE</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
 </body>
 </html>
