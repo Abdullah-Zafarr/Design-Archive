@@ -1052,3 +1052,235 @@ textarea {
   color: var(--burgundy);
 }
 
+/* Section 02: Optical Lab (Deep Burgundy #34010D) */
+.section-lab {
+  background-color: var(--burgundy-deep);
+  color: var(--rose-paper);
+}
+
+.lab-bench {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.lab-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.lab-label {
+  margin: 0 0 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--blush);
+}
+
+.lab-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.lab-choice {
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(247, 186, 202, 0.22);
+  background: rgba(36, 1, 9, 0.55);
+  color: var(--rose-paper);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+}
+
+.lab-choice:hover {
+  border-color: rgba(247, 186, 202, 0.55);
+}
+
+.lab-choice.is-active {
+  border-color: var(--kelly-bright);
+  background: rgba(92, 209, 63, 0.12);
+}
+
+.lab-swatch {
+  width: 22px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.lab-swatch--clear {
+  background: linear-gradient(90deg, rgba(253, 242, 245, 0.85), rgba(92, 209, 63, 0.45));
+}
+
+.lab-choice span:nth-child(2) {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.lab-choice-meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: rgba(253, 242, 245, 0.72);
+}
+
+.lab-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.lab-env-btn {
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(247, 186, 202, 0.24);
+  background: transparent;
+  color: var(--rose-paper);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.lab-env-btn:hover {
+  border-color: var(--blush);
+}
+
+.lab-env-btn.is-active {
+  background: var(--blush);
+  border-color: var(--blush);
+  color: var(--burgundy);
+  font-weight: 600;
+}
+
+.lab-summary-note {
+  padding: 1.25rem;
+  border-radius: 12px;
+  background: var(--burgundy-void);
+  border: 1px solid rgba(247, 186, 202, 0.14);
+}
+
+.lab-summary-note p {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  color: rgba(253, 242, 245, 0.86);
+}
+
+.lab-analyzer {
+  background: var(--burgundy-void);
+  border: 1px solid rgba(247, 186, 202, 0.18);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.analyzer-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.analyzer-title {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--rose-paper);
+}
+
+.analyzer-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  background: rgba(92, 209, 63, 0.14);
+  color: var(--kelly-bright);
+  border: 1px solid rgba(92, 209, 63, 0.4);
+}
+
+.spectral-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.lab-metrics {
+  margin: 1.25rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(247, 186, 202, 0.14);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.lab-metrics dt {
+  font-size: 0.74rem;
+  color: rgba(253, 242, 245, 0.7);
+  margin-bottom: 0.25rem;
+}
+
+.lab-metrics dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--rose-paper);
+}
+
+.lab-metrics .lab-metric-pop {
+  color: var(--kelly-bright);
+}
+
+/* Bottom 3-column Hairline Craft Ledger (prevent 2px seams) */
+.craft-ledger {
+  margin: 3.5rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid rgba(247, 186, 202, 0.18);
+  border-left: 1px solid rgba(247, 186, 202, 0.18);
+}
+
+.craft-item {
+  padding: 1.75rem;
+  border-right: 1px solid rgba(247, 186, 202, 0.18);
+  border-bottom: 1px solid rgba(247, 186, 202, 0.18);
+  transition: background-color 200ms var(--ease), color 200ms var(--ease);
+}
+
+.craft-item dt {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--kelly-bright);
+  margin-bottom: 0.65rem;
+  transition: color 200ms var(--ease), transform 200ms var(--ease);
+}
+
+.craft-item dd {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(253, 242, 245, 0.84);
+  transition: color 200ms var(--ease);
+}
+
+.fill-hover:hover {
+  background-color: var(--kelly-bright);
+}
+
+.fill-hover:hover dt {
+  color: var(--kelly-ink);
+  transform: translateX(4px);
+}
+
+.fill-hover:hover dd {
+  color: var(--kelly-ink);
+}
+
