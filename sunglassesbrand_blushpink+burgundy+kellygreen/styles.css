@@ -1,0 +1,167 @@
+:root {
+  /* Quiet 1: Blush Pink & Rose Paper */
+  --blush: #F7BACA;
+  --blush-wall: #F3BCC0;
+  --rose-paper: #FDF2F5;
+  --rose-tint: #F8DDE4;
+
+  /* Quiet 2: Deep Burgundy */
+  --burgundy: #4C0213;
+  --burgundy-deep: #34010D;
+  --burgundy-void: #240109;
+  --burgundy-muted: #6E2334;
+
+  /* Loud Accent: Kelly Shield Green */
+  --kelly: #229409;
+  --kelly-cta: #1B7D07;
+  --kelly-bright: #5CD13F;
+  --kelly-ink: #072202;
+  --ink-white: #FFFFFF;
+
+  /* Typography */
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 4.5vw, 4rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--burgundy-void);
+  color: var(--burgundy);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--blush);
+  color: var(--burgundy);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+/* Tabular figures across optical measurements, prices, and indices */
+.hero-specs,
+.frame-price,
+.frame-dims,
+.frame-vlt,
+.lab-choice-meta,
+.lab-metrics dd,
+.store-facts dd,
+.bag-badge,
+.bag-subtotal,
+.bag-item-price,
+.bag-qty-val,
+.search-count,
+.confirm-summary dd,
+.footer-text {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--kelly-cta);
+  outline-offset: 3px;
+}
+
+.section-lab :focus-visible,
+.site-footer :focus-visible,
+.nav-drawer :focus-visible,
+.bag-drawer :focus-visible {
+  outline: 2px solid var(--kelly-bright);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--kelly-cta);
+  color: var(--ink-white);
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  z-index: 120;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+/* Scrollbar (desktop >= 901px only) */
+@media (min-width: 901px) {
+  @supports not selector(::-webkit-scrollbar) {
+    html {
+      scrollbar-color: var(--burgundy) var(--burgundy-void);
+      scrollbar-width: auto;
+    }
+  }
+
+  ::-webkit-scrollbar {
+    width: 16px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--burgundy-void);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #6E2334;
+    border: 3px solid var(--burgundy-void);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    background: var(--kelly-bright);
+  }
+
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+}
+
