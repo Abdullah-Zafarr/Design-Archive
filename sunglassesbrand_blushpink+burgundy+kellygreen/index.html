@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F7BACA">
+  <meta name="description" content="GLIMRA — MIRAGE mirrored shield sunglasses and architectural eyewear milled in Cadore, Italy with full UV400 protection.">
+  <meta property="og:title" content="GLIMRA — MIRAGE | Mirrored Shield Sunglasses Made in Italy">
+  <meta property="og:description" content="Architectural mirrored shield sunglasses and optical frames with 100% UV400 filtration, made in Cadore, Italy.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>GLIMRA — MIRAGE | Mirrored Shield Sunglasses Made in Italy</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "GLIMRA Optical Studio",
+      "description": "Italian optical shield sunglasses and architectural eyewear studio in Cadore and Milan.",
+      "openingHours": "Mo-Sa 10:30-19:30",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via Brera",
+        "addressLocality": "Milano",
+        "addressCountry": "IT"
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to collection</a>
+  <div class="sr-only" id="live-announcer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="overlay-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Site navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">GLIMRA</span>
+      <button type="button" class="icon-btn icon-btn--light" id="drawer-close" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-links" aria-label="Drawer navigation">
+      <a href="#collection" data-filter-jump="sunglasses">Sunglasses</a>
+      <a href="#collection" data-filter-jump="optical">Optical</a>
+      <a href="#optical-lab">Collections &amp; Optical Lab</a>
+      <a href="#stores">Stores &amp; Fittings</a>
+    </nav>
+    <div class="drawer-meta">
+      <p class="drawer-meta-label">Cadore &amp; Milan Studio</p>
+      <p class="drawer-meta-value">Via Brera District · Milano</p>
+      <p class="drawer-meta-value">Mon–Sat 10:30 – 19:30 · UV400 Bench</p>
+    </div>
+  </aside>
+
+  <!-- Search Panel -->
+  <div class="search-panel" id="search-panel" role="region" aria-label="Search collection" hidden>
+    <div class="container search-panel-inner">
+      <label for="collection-search" class="sr-only">Search sunglasses and optical frames</label>
+      <input
+        type="search"
+        id="collection-search"
+        class="search-input"
+        placeholder="Search shield lenses, kelly green, optical, 140 mm..."
+        autocomplete="off"
+      >
+      <span class="search-count" id="search-count" aria-live="polite">6 frames · <kbd>/</kbd></span>
+      <button type="button" class="icon-btn" id="search-close" aria-label="Close search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="overlay-backdrop" id="bag-backdrop" hidden></div>
+  <aside class="bag-drawer" id="bag-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">SHOPPING BAG (<span id="bag-drawer-count">0</span>)</span>
+      <button type="button" class="icon-btn icon-btn--light" id="bag-close" aria-label="Close shopping bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="bag-items" id="bag-items">
+      <p class="bag-empty">Your bag is empty. Select a frame silhouette or match a lens tint in the Optical Lab.</p>
+    </div>
+
+    <div class="bag-footer">
+      <div class="bag-subtotal-row">
+        <span>Estimated Subtotal</span>
+        <strong class="bag-subtotal" id="bag-subtotal">€0</strong>
+      </div>
+      <p class="bag-shipping-note">Dispatched in molded hard-shell cases with microfiber cloth from Cadore.</p>
+      <a href="#stores" class="btn-kelly btn-kelly--full" id="bag-proceed">Book Fitting &amp; Reserve</a>
+    </div>
+  </aside>
+
+
+</body>
+</html>
