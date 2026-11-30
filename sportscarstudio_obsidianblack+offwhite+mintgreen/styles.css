@@ -397,3 +397,385 @@ select {
   color: var(--ink-light);
 }
 
+/* ==========================================================================
+   CHAPTER 01: COLLECTION (PAPER)
+   ========================================================================== */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-tab {
+  padding: 0.55rem 1.15rem;
+  border: 1px solid var(--hairline-light);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--ink-dark-muted);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.filter-tab:hover {
+  border-color: var(--ink-dark);
+  color: var(--ink-dark);
+}
+
+.filter-tab.is-active {
+  background-color: var(--mint);
+  border-color: var(--mint);
+  color: var(--ink-on-mint);
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.chassis-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--hairline-light);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 220ms var(--ease);
+}
+
+.chassis-card:hover {
+  border-color: rgba(10, 13, 12, 0.36);
+}
+
+.chassis-card[hidden] {
+  display: none;
+}
+
+.chassis-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background-color: #080A09;
+  overflow: hidden;
+}
+
+.chassis-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 420ms var(--ease);
+}
+
+.chassis-card:hover .chassis-media img {
+  transform: scale(1.03);
+}
+
+.chassis-tag {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background-color: rgba(5, 6, 6, 0.86);
+  border: 1px solid rgba(247, 244, 245, 0.16);
+  color: var(--ink-light);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.chassis-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.chassis-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.65rem;
+}
+
+.chassis-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink-dark);
+}
+
+.chassis-price {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--mint-deep-text);
+}
+
+.chassis-desc {
+  margin: 0 0 1.4rem;
+  font-size: 14px;
+  color: var(--ink-dark-muted);
+}
+
+.chassis-specs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--hairline-light);
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.chassis-specs dt {
+  font-size: 11px;
+  color: var(--ink-dark-muted);
+  margin-bottom: 0.2rem;
+}
+
+.chassis-specs dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-dark);
+}
+
+.chassis-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn-dark-solid {
+  padding: 0.75rem 1.35rem;
+  border: 1px solid var(--ink-dark);
+  border-radius: 999px;
+  background-color: var(--ink-dark);
+  color: var(--ink-light);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.btn-dark-solid:hover {
+  background-color: var(--mint);
+  border-color: var(--mint);
+  color: var(--ink-on-mint);
+}
+
+.btn-outline-dark {
+  padding: 0.75rem 1.25rem;
+  border: 1px solid rgba(10, 13, 12, 0.28);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--ink-dark);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+}
+
+.btn-outline-dark:hover {
+  border-color: var(--ink-dark);
+  background-color: rgba(10, 13, 12, 0.05);
+}
+
+/* ==========================================================================
+   CHAPTER 02: CRAFT (SLAB)
+   ========================================================================== */
+.craft-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.craft-intro {
+  margin: 1.25rem 0 2rem;
+  max-width: 48ch;
+  color: var(--ink-light-muted);
+  font-size: 15px;
+}
+
+.craft-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.75rem;
+}
+
+.craft-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.15rem;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-light-muted);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.craft-tab:hover {
+  border-color: rgba(247, 244, 245, 0.45);
+  color: var(--ink-light);
+}
+
+.craft-tab.is-active {
+  background-color: var(--mint);
+  border-color: var(--mint);
+  color: var(--ink-on-mint);
+}
+
+.craft-panel {
+  padding: 1.75rem;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.craft-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--mint);
+  margin-bottom: 0.5rem;
+}
+
+.craft-panel-title {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.craft-panel-copy {
+  margin: 0 0 1.5rem;
+  font-size: 14px;
+  color: var(--ink-light-muted);
+}
+
+.craft-ledger,
+.summary-ledger {
+  margin: 0;
+}
+
+.ledger-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.ledger-row dt {
+  font-size: 13px;
+  color: var(--ink-light-muted);
+}
+
+.ledger-row dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--ink-light);
+}
+
+.craft-frame {
+  border: 1px solid var(--hairline-dark);
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background-color: #060807;
+}
+
+.craft-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==========================================================================
+   CHAPTER 03: JOURNAL & COMMISSION STUDIO (TONE)
+   ========================================================================== */
+.journal-block {
+  margin-bottom: clamp(4rem, 7vw, 6rem);
+}
+
+.journal-list {
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.journal-row {
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.journal-trigger {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 3.5rem 1fr auto 2rem;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.4rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink-light);
+  text-align: left;
+  cursor: pointer;
+  transition: color 180ms var(--ease);
+}
+
+.journal-trigger:hover .journal-title-text {
+  color: var(--mint);
+}
+
+.journal-num {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--mint);
+}
+
+.journal-title-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 700;
+  transition: color 180ms var(--ease);
+}
+
+.journal-meta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-light-muted);
+}
+
+.journal-chevron {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--mint);
+}
+
+.journal-detail {
+  padding: 0 0 1.5rem 4.5rem;
+  max-width: 66ch;
+  color: var(--ink-light-muted);
+  font-size: 14px;
+}
+
+.journal-detail p {
+  margin: 0;
+}
+
