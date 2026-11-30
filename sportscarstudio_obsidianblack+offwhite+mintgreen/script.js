@@ -178,4 +178,124 @@
   drawerBackdrop.addEventListener('click', closeAllOverlays);
   navDrawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeAllOverlays));
 
+  function renderBag() {
+    bagBody.innerHTML = '';
+    if (!savedSpecs.length) {
+      bagBody.innerHTML = '<p class="bag-item-meta">No chassis spec folios saved yet. Select "Save spec" on any build in Collection.</p>';
+      bagBadge.hidden = true;
+      bagTotal.textContent = '$0';
+      return;
+    }
+    bagBadge.hidden = false;
+    bagBadge.textContent = String(savedSpecs.length);
+    let total = 0;
+    savedSpecs.forEach((spec, idx) => {
+      total += spec.price;
+      const row = document.createElement('div');
+      row.className = 'bag-item';
+      row.innerHTML = `
+        <div>
+          <p class="bag-item-title">${spec.name}</p>
+          <p class="bag-item-meta">${spec.meta} · $${spec.price.toLocaleString('en-US')}</p>
+        </div>
+        <button type="button" class="icon-close-btn" aria-label="Remove ${spec.name}">×</button>
+      `;
+      row.querySelector('button').addEventListener('click', () => {
+        savedSpecs.splice(idx, 1);
+        renderBag();
+        announce(`Removed ${spec.name} from saved specs.`);
+      });
+      bagBody.appendChild(row);
+    });
+    bagTotal.textContent = `$${total.toLocaleString('en-US')}`;
+  }
+
+  bagTrigger.addEventListener('click', () => {
+    closeAllOverlays();
+    renderBag();
+    bagBackdrop.hidden = false;
+    bagDrawer.hidden = false;
+    bagDrawer.setAttribute('aria-hidden', 'false');
+    bagClose.focus();
+  });
+  bagClose.addEventListener('click', closeAllOverlays);
+  bagBackdrop.addEventListener('click', closeAllOverlays);
+  bagProceed.addEventListener('click', closeAllOverlays);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAllOverlays();
+    if (e.key === '/' && document.activeElement?.tagName !== 'INPUT' && document.activeElement?.tagName !== 'SELECT') {
+      e.preventDefault();
+      openSearch();
+    }
+  });
+
+  // Collection filter tabs
+  const filterTabs = document.querySelectorAll('.filter-tab');
+  const chassisCards = document.querySelectorAll('.chassis-card');
+
+  filterTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const cat = tab.dataset.filter;
+      filterTabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', String(active));
+      });
+      let count = 0;
+      chassisCards.forEach((card) => {
+        const match = cat === 'all' || card.dataset.category === cat;
+        card.hidden = !match;
+        if (match) {
+          card.classList.add('is-visible');
+          count++;
+        }
+      });
+      announce(`Showing ${count} ${cat === 'all' ? '' : cat + ' '}commissions.`);
+    });
+  });
+
+  // Craft tabs
+  const craftTabs = document.querySelectorAll('.craft-tab');
+  const craftBadge = document.getElementById('craft-badge');
+  const craftTitle = document.getElementById('craft-title');
+  const craftCopy = document.getElementById('craft-copy');
+  const craftImg = document.getElementById('craft-img');
+
+  function setCraftPillar(key) {
+    const data = CRAFT_PILLARS[key];
+    if (!data) return;
+    craftTabs.forEach((t) => {
+      const active = t.dataset.craft === key;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+    craftBadge.textContent = data.badge;
+    craftTitle.textContent = data.title;
+    craftCopy.textContent = data.copy;
+    data.rows.forEach((pair, i) => {
+      document.getElementById(`craft-k${i + 1}`).textContent = pair[0];
+      document.getElementById(`craft-v${i + 1}`).textContent = pair[1];
+    });
+    craftImg.src = data.img;
+    craftImg.alt = data.alt;
+    announce(`Loaded ${data.title}`);
+  }
+
+  craftTabs.forEach((tab) => {
+    tab.addEventListener('click', () => setCraftPillar(tab.dataset.craft));
+  });
+
+  // Journal accordions
+  document.querySelectorAll('.journal-trigger').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      const panel = document.getElementById(btn.getAttribute('aria-controls'));
+      btn.setAttribute('aria-expanded', String(!expanded));
+      btn.querySelector('.journal-chevron').textContent = expanded ? '+' : '−';
+      if (panel) panel.hidden = expanded;
+    });
+  });
+
+
 })();
