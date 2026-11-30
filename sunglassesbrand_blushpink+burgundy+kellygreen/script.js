@@ -705,4 +705,203 @@
     });
   }
 
+  // Flagship Store Tabs
+  const storeTabs = Array.from(document.querySelectorAll('.store-tab'));
+  function selectStore(tab) {
+    const key = tab.dataset.store;
+    const data = STORES[key];
+    if (!data) return;
+
+    storeTabs.forEach((t) => {
+      const active = t === tab;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+
+    document.getElementById('store-city-title').textContent = data.title;
+    document.getElementById('store-badge').textContent = data.badge;
+    document.getElementById('store-district').textContent = data.district;
+    document.getElementById('store-hours').textContent = data.hours;
+    document.getElementById('store-stock').textContent = data.stock;
+    document.getElementById('store-contact').textContent = data.contact;
+
+    const storeSelect = document.getElementById('fit-store');
+    if (storeSelect) storeSelect.value = key;
+  }
+
+  storeTabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => selectStore(tab));
+    tab.addEventListener('keydown', (e) => {
+      let nextIdx = idx;
+      if (e.key === 'ArrowRight') nextIdx = (idx + 1) % storeTabs.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + storeTabs.length) % storeTabs.length;
+      else return;
+      e.preventDefault();
+      storeTabs[nextIdx].focus();
+      selectStore(storeTabs[nextIdx]);
+    });
+  });
+
+  // Fitting Form + localStorage Draft
+  const fittingForm = document.getElementById('fitting-form');
+  const fittingError = document.getElementById('fitting-error');
+  const fittingConfirmation = document.getElementById('fitting-confirmation');
+  const confirmRefEl = document.getElementById('confirm-ref');
+  const confirmSummaryEl = document.getElementById('confirm-summary');
+  const draftStatusEl = document.getElementById('draft-status');
+  const printPassBtn = document.getElementById('print-pass');
+  const resetFittingBtn = document.getElementById('reset-fitting');
+
+  function saveDraft() {
+    if (!fittingForm) return;
+    const fd = new FormData(fittingForm);
+    const payload = {
+      name: fd.get('name') || '',
+      email: fd.get('email') || '',
+      store: fd.get('store') || 'milan',
+      lens: fd.get('lens') || 'Kelly Mirror (12% VLT)',
+      width: fd.get('width') || '140 mm',
+      notes: fd.get('notes') || '',
+    };
+    try {
+      localStorage.setItem(STORAGE_DRAFT_KEY, JSON.stringify(payload));
+      if (draftStatusEl) draftStatusEl.textContent = 'Draft saved locally';
+    } catch {
+      // Ignore storage error
+    }
+  }
+
+  function restoreDraft() {
+    if (!fittingForm) return;
+    try {
+      const raw = localStorage.getItem(STORAGE_DRAFT_KEY);
+      if (!raw) return;
+      const d = JSON.parse(raw);
+      if (d.name) fittingForm.elements.name.value = d.name;
+      if (d.email) fittingForm.elements.email.value = d.email;
+      if (d.store) fittingForm.elements.store.value = d.store;
+      if (d.lens) fittingForm.elements.lens.value = d.lens;
+      if (d.notes) fittingForm.elements.notes.value = d.notes;
+      if (d.width) {
+        const radio = fittingForm.querySelector(`input[name="width"][value="${d.width}"]`);
+        if (radio) radio.checked = true;
+      }
+    } catch {
+      // Ignore parse error
+    }
+  }
+
+  if (fittingForm) {
+    restoreDraft();
+    fittingForm.addEventListener('input', saveDraft);
+    fittingForm.addEventListener('change', saveDraft);
+
+    fittingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fd = new FormData(fittingForm);
+      const name = String(fd.get('name') || '').trim();
+      const email = String(fd.get('email') || '').trim();
+      const storeKey = String(fd.get('store') || 'milan');
+      const lens = String(fd.get('lens') || '');
+      const width = String(fd.get('width') || '140 mm');
+
+      if (!name || !email || !email.includes('@')) {
+        fittingError.textContent = 'Enter your full name and a valid email address to reserve an appointment.';
+        fittingError.hidden = false;
+        return;
+      }
+
+      fittingError.hidden = true;
+      const refNum = `GLM-${Math.floor(1000 + (Date.now() % 9000))}`;
+      confirmRefEl.textContent = `Ref. ${refNum}`;
+      const storeTitle = STORES[storeKey]?.title || 'Milano · Brera Flagship';
+
+      confirmSummaryEl.innerHTML = `
+        <div><dt>Guest</dt><dd>${name}</dd></div>
+        <div><dt>Flagship</dt><dd>${storeTitle}</dd></div>
+        <div><dt>Lens Spec</dt><dd>${lens}</dd></div>
+        <div><dt>Frame Width</dt><dd>${width}</dd></div>
+      `;
+
+      fittingForm.hidden = true;
+      fittingConfirmation.hidden = false;
+      announce(`Appointment ${refNum} confirmed for ${storeTitle}.`);
+    });
+  }
+
+  if (printPassBtn) {
+    printPassBtn.addEventListener('click', () => window.print());
+  }
+
+  if (resetFittingBtn) {
+    resetFittingBtn.addEventListener('click', () => {
+      fittingConfirmation.hidden = true;
+      fittingForm.hidden = false;
+      fittingForm.reset();
+      try {
+        localStorage.removeItem(STORAGE_DRAFT_KEY);
+      } catch {}
+    });
+  }
+
+  // Header Scroll & Scroll-Spy
+  function handleScroll() {
+    if (!topbar) return;
+    topbar.classList.toggle('is-scrolled', window.scrollY > 28);
+  }
+  window.addEventListener('scroll', handleScroll, { passive: true });
+  handleScroll();
+
+  const spyTargets = ['collection', 'optical-lab', 'stores']
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  if ('IntersectionObserver' in window && spyTargets.length) {
+    const spyObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        navLinks.forEach((a) => {
+          const href = a.getAttribute('href') || '';
+          a.classList.toggle('is-current', href === `#${id}`);
+        });
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+
+    spyTargets.forEach((sec) => spyObserver.observe(sec));
+  }
+
+  // Scroll Reveal Choreography
+  const reveals = Array.from(document.querySelectorAll('.reveal'));
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reducedMotion || !('IntersectionObserver' in window)) {
+    reveals.forEach((el) => el.classList.add('is-visible'));
+  } else {
+    requestAnimationFrame(() => {
+      reveals.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.92) {
+          el.classList.add('is-visible');
+        }
+      });
+    });
+
+    const revealObs = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+    reveals.forEach((el) => {
+      if (!el.classList.contains('is-visible')) revealObs.observe(el);
+    });
+  }
+
+  // Initial Render
+  renderCollection();
+  renderBag();
+  updateOpticalLab();
 })();
