@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06090C">
+  <title>NOCTURNE — After Dark / Culture in Motion</title>
+  <meta name="description" content="NOCTURNE Issue 04: The Night Edition. Independent cultural journal documenting artists, sound systems, architecture, and underground scenes after dark.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to Issue 04</a>
+  <div class="sr-only" id="live-announcer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Fixed Minimal Masthead Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-wordmark" aria-label="NOCTURNE home">NOCTURNE</a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#essays" class="nav-link">EDITION</a>
+        <a href="#essays" class="nav-link" data-filter-jump="architecture">ESSAYS</a>
+        <a href="#sound" class="nav-link">SOUND</a>
+        <a href="#archive" class="nav-link">ARCHIVE</a>
+        <a href="#reserve" class="nav-link">ABOUT</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="nav-drawer" id="mobile-drawer" aria-label="Journal navigation" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="brand-wordmark">NOCTURNE</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav" aria-label="Drawer links">
+      <a href="#top" class="drawer-link"><span class="mono">00</span> Cover / Issue 04</a>
+      <a href="#essays" class="drawer-link"><span class="mono">01</span> Dispatches &amp; Essays</a>
+      <a href="#sound" class="drawer-link"><span class="mono">02</span> Night Sound Index</a>
+      <a href="#archive" class="drawer-link"><span class="mono">03</span> Print Archive Ledger</a>
+      <a href="#reserve" class="drawer-link"><span class="mono">04</span> Reserve Issue 04</a>
+    </nav>
+    <div class="drawer-meta">
+      <p class="mono">ISSUE 04 / OCTOBER 2026</p>
+      <p>Independent Cultural Journal</p>
+      <p class="mono">ISSN 2994-0408 / 1,500 COPIES</p>
+    </div>
+  </aside>
+
+  <!-- Dispatch Reader Modal -->
+  <div class="modal-backdrop" id="reader-backdrop" hidden></div>
+  <aside class="reader-modal" id="reader-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="reader-head">
+      <span class="mono reader-plate-tag" id="reader-plate">PLATE 01</span>
+      <button type="button" class="drawer-close" id="reader-close" aria-label="Close dispatch reader">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <div class="reader-body">
+      <p class="mono reader-kicker" id="reader-meta">NIGHT ARCHITECTURE / 12 MIN READ</p>
+      <h3 class="reader-title" id="reader-title">Dispatch Title</h3>
+      <p class="reader-author mono" id="reader-author">By Author</p>
+      <div class="reader-copy" id="reader-copy"></div>
+      <dl class="reader-specs" id="reader-specs"></dl>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero Poster Stage -->
+    <section class="hero" id="top" aria-labelledby="hero-masthead">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="hero-cobalt-glow"></div>
+        <div class="hero-flora-layer hero-flora-layer--back">
+          <img
+            src="./assets/nocturne-flora.jpg"
+            alt="Bioluminescent cobalt-blue botanical stem with glowing crimson veins and floating glass bubbles against obsidian black"
+            class="hero-flora-img"
+            width="1600"
+            height="900"
+            decoding="sync"
+            fetchpriority="high"
+          >
+        </div>
+        <div class="hero-flora-layer hero-flora-layer--weave">
+          <img
+            src="./assets/nocturne-flora.jpg"
+            alt=""
+            class="hero-flora-img"
+            width="1600"
+            height="900"
+          >
+        </div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="hero-meta-row">
+          <span class="mono hero-meta-item">ISSUE 04 / OCTOBER 2026</span>
+          <span class="mono hero-meta-item">THE NIGHT EDITION</span>
+        </div>
+
+        <div class="hero-masthead-wrap">
+          <h1 class="hero-masthead" id="hero-masthead">NOCTURNE</h1>
+        </div>
+
+        <div class="hero-lower-grid">
+          <div class="hero-editorial-col">
+            <p class="hero-subhead">
+              <span>AFTER DARK /</span>
+              <span>CULTURE IN MOTION</span>
+            </p>
+            <p class="hero-blurb mono">
+              Artists, sounds, spaces and ideas shaping the night - from raw underground to the mainstream, and everything in between.
+            </p>
+            <a href="#essays" class="hero-cta">
+              <span>ENTER THE ISSUE</span>
+              <svg class="cta-arrow" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                <path d="M1 6H14M10 1.5L14.5 6L10 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class="hero-vertical-colophon mono" aria-hidden="true">INDEPENDENT CULTURAL JOURNAL</p>
+    </section>
+
+  </main>
+</body>
+</html>
