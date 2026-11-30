@@ -259,7 +259,212 @@
       </div>
     </section>
 
+    <section class="section-ink" id="shops">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker kicker--light">02 / Shops &amp; Craft</p>
+            <h2>Three counters, one cold-chain kitchen</h2>
+          </div>
+        </div>
 
+        <dl class="proof-bar reveal">
+          <div class="proof-cell">
+            <dt>Daily pozzetti pans</dt>
+            <dd class="proof-num proof-num--pistachio">38</dd>
+          </div>
+          <div class="proof-cell">
+            <dt>Counter holding temp</dt>
+            <dd class="proof-num">&minus;12&deg;C</dd>
+          </div>
+          <div class="proof-cell">
+            <dt>Hours every day</dt>
+            <dd class="proof-num">11 am&ndash;11 pm</dd>
+          </div>
+        </dl>
+
+        <div class="shops-grid">
+          <article class="shop-card fill-hover reveal">
+            <span class="shop-index">01 / Flagship</span>
+            <h3>Brera</h3>
+            <p>Via Solferino corner counter with visible copper batch churns and waffle press.</p>
+            <div class="shop-meta">
+              <span>11 am &ndash; 11 pm</span>
+              <span class="shop-arrow">&rarr;</span>
+            </div>
+          </article>
+
+          <article class="shop-card fill-hover reveal">
+            <span class="shop-index">02 / Canal</span>
+            <h3>Navigli</h3>
+            <p>Alzaia Naviglio Grande window counter serving late-evening brioche and cones.</p>
+            <div class="shop-meta">
+              <span>11 am &ndash; 11 pm</span>
+              <span class="shop-arrow">&rarr;</span>
+            </div>
+          </article>
+
+          <article class="shop-card fill-hover reveal">
+            <span class="shop-index">03 / Garden</span>
+            <h3>Porta Venezia</h3>
+            <p>Viale Tunisia stone counter beside Indro Montanelli gardens, stocked hourly.</p>
+            <div class="shop-meta">
+              <span>11 am &ndash; 11 pm</span>
+              <span class="shop-arrow">&rarr;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-raspberry" id="delivery">
+      <div class="wrap">
+        <div class="delivery-grid">
+          <div class="delivery-intro reveal">
+            <p class="kicker kicker--white">03 / Same-Day Delivery</p>
+            <h2>Packed in cork boxes for a 90-minute melt-free window</h2>
+            <p class="delivery-copy">Every tub leaves our cold kitchen inside high-density Portuguese cork sleeves with chilled eutectic packs, arriving spoon-ready at &minus;12&deg;C.</p>
+
+            <div class="delivery-config">
+              <div class="config-block">
+                <p class="config-label">Tub weight</p>
+                <div class="config-pills" role="group" aria-label="Delivery tub weight">
+                  <button class="cfg-pill is-active" type="button" data-del-size="500g" data-del-price="16">500g &middot; &euro;16</button>
+                  <button class="cfg-pill" type="button" data-del-size="750g" data-del-price="22">750g &middot; &euro;22</button>
+                  <button class="cfg-pill" type="button" data-del-size="1kg" data-del-price="28">1kg &middot; &euro;28</button>
+                </div>
+              </div>
+
+              <div class="config-block">
+                <p class="config-label">Courier window</p>
+                <div class="config-pills" role="group" aria-label="Delivery courier window">
+                  <button class="cfg-pill is-active" type="button" data-del-slot="14:00–16:00">14:00&ndash;16:00</button>
+                  <button class="cfg-pill" type="button" data-del-slot="18:00–20:00">18:00&ndash;20:00</button>
+                  <button class="cfg-pill" type="button" data-del-slot="20:00–22:00">20:00&ndash;22:00</button>
+                </div>
+              </div>
+
+              <dl class="delivery-summary">
+                <div>
+                  <dt>Selected box</dt>
+                  <dd id="deliverySummarySize">500g cork box (&euro;16)</dd>
+                </div>
+                <div>
+                  <dt>Dispatch slot</dt>
+                  <dd id="deliverySummarySlot">14:00&ndash;16:00 today</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="delivery-form-wrap reveal">
+            <form class="delivery-form" id="deliveryForm" novalidate>
+              <div class="form-row">
+                <label for="customerName">Name</label>
+                <input id="customerName" name="name" type="text" placeholder="Giulia Ferretti" required />
+              </div>
+
+              <div class="form-row">
+                <label for="customerEmail">Email</label>
+                <input id="customerEmail" name="email" type="email" placeholder="giulia@example.com" required />
+              </div>
+
+              <div class="form-row">
+                <label for="customerDistrict">Neighbourhood</label>
+                <select id="customerDistrict" name="district">
+                  <option value="Brera">Brera</option>
+                  <option value="Navigli">Navigli</option>
+                  <option value="Porta Venezia">Porta Venezia</option>
+                  <option value="Isola">Isola</option>
+                  <option value="Centro Storico">Centro Storico</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="flavourNotes">Flavours &amp; cone notes</label>
+                <textarea id="flavourNotes" name="notes" rows="3" placeholder="Lampone di Bosco, Pistacchio di Bronte DOP, 4 rolled waffle cones"></textarea>
+              </div>
+
+              <p class="form-error" id="formError" role="alert" hidden></p>
+
+              <button class="btn-submit-ink" type="submit">Schedule chilled delivery</button>
+            </form>
+
+            <div class="delivery-confirm" id="deliveryConfirm" hidden>
+              <p class="confirm-kicker">Courier reserved</p>
+              <h3>Cork box scheduled</h3>
+              <p id="confirmDetails">Your 500g insulated tub is queued for the 14:00&ndash;16:00 courier run.</p>
+              <p class="confirm-code" id="confirmCode">PG-0000</p>
+              <button class="btn-outline-white" id="resetOrderBtn" type="button">Place another order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer" id="about">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-about">
+          <p class="kicker kicker--light">About Pallina Gelato</p>
+          <p class="footer-statement">Pallina churns 38 small-batch flavours before 8 am daily using orchard fruit, Bronte pistachios, and fresh alpine milk. No artificial stabilizers, no air-whipped bulk, just honest cold gelato.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#top">Home</a>
+          <a href="#flavours">Flavours</a>
+          <a href="#shops">Shops</a>
+          <a href="#delivery">Delivery</a>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <span>Pallina Gelato &middot; Milan</span>
+        <span>Open daily 11 am to 11 pm &middot; hello@pallinagelato.example</span>
+      </div>
+
+      <p class="footer-wordmark" aria-hidden="true">PALLINA</p>
+    </div>
+  </footer>
+
+  <aside class="bag-drawer" id="bagDrawer" aria-labelledby="bagDrawerTitle" hidden>
+    <div class="drawer-backdrop" id="bagBackdrop"></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="bagDrawerTitle">
+      <div class="drawer-head">
+        <h2 id="bagDrawerTitle">Insulated Tub Bag</h2>
+        <button class="util-btn" id="closeBagBtn" type="button" aria-label="Close bag">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 3L13 13M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-body" id="bagItemsList"></div>
+      <div class="drawer-foot">
+        <div class="bag-total-row">
+          <span>Subtotal</span>
+          <strong id="bagSubtotal">&euro;0</strong>
+        </div>
+        <button class="btn-solid-ink btn-full" id="proceedDeliveryBtn" type="button">Proceed to delivery</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="search-modal" id="searchModal" hidden>
+    <div class="modal-backdrop" id="searchBackdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+      <div class="modal-head">
+        <h2 id="searchModalTitle">Search 38 daily flavours</h2>
+        <button class="util-btn" id="closeSearchBtn" type="button" aria-label="Close search">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 3L13 13M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <input class="search-input" id="searchInput" type="search" placeholder="Search raspberry, pistachio, vegan, lemon" aria-label="Filter flavours by name or ingredient" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
