@@ -485,4 +485,224 @@
     }
   }
 
+  // Drawer & Overlay Controls
+  function closeAllOverlays() {
+    if (navDrawer) {
+      navDrawer.classList.remove('is-open');
+      navDrawer.setAttribute('aria-hidden', 'true');
+    }
+    if (bagDrawer) {
+      bagDrawer.classList.remove('is-open');
+      bagDrawer.setAttribute('aria-hidden', 'true');
+    }
+    if (drawerBackdrop) drawerBackdrop.hidden = true;
+    if (bagBackdrop) bagBackdrop.hidden = true;
+    if (searchPanel) searchPanel.hidden = true;
+    if (menuToggle) menuToggle.setAttribute('aria-expanded', 'false');
+    if (bagToggle) bagToggle.setAttribute('aria-expanded', 'false');
+    if (searchToggle) searchToggle.setAttribute('aria-expanded', 'false');
+    if (lastTriggerEl && typeof lastTriggerEl.focus === 'function') {
+      lastTriggerEl.focus();
+      lastTriggerEl = null;
+    }
+  }
+
+  function openNavDrawer() {
+    lastTriggerEl = menuToggle;
+    closeAllOverlays();
+    navDrawer.classList.add('is-open');
+    navDrawer.setAttribute('aria-hidden', 'false');
+    drawerBackdrop.hidden = false;
+    menuToggle.setAttribute('aria-expanded', 'true');
+    drawerClose.focus();
+  }
+
+  function openBagDrawer() {
+    lastTriggerEl = bagToggle;
+    closeAllOverlays();
+    bagDrawer.classList.add('is-open');
+    bagDrawer.setAttribute('aria-hidden', 'false');
+    bagBackdrop.hidden = false;
+    bagToggle.setAttribute('aria-expanded', 'true');
+    bagClose.focus();
+  }
+
+  function toggleSearchPanel() {
+    const isHidden = searchPanel.hidden;
+    closeAllOverlays();
+    if (isHidden) {
+      lastTriggerEl = searchToggle;
+      searchPanel.hidden = false;
+      searchToggle.setAttribute('aria-expanded', 'true');
+      searchInput.focus();
+    }
+  }
+
+  if (menuToggle) menuToggle.addEventListener('click', openNavDrawer);
+  if (drawerClose) drawerClose.addEventListener('click', closeAllOverlays);
+  if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeAllOverlays);
+
+  if (bagToggle) bagToggle.addEventListener('click', openBagDrawer);
+  if (bagClose) bagClose.addEventListener('click', closeAllOverlays);
+  if (bagBackdrop) bagBackdrop.addEventListener('click', closeAllOverlays);
+  if (bagProceed) bagProceed.addEventListener('click', closeAllOverlays);
+
+  if (searchToggle) searchToggle.addEventListener('click', toggleSearchPanel);
+  if (searchClose) searchClose.addEventListener('click', closeAllOverlays);
+
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderCollection();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeAllOverlays();
+      return;
+    }
+    if (e.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) {
+      e.preventDefault();
+      if (searchPanel && searchPanel.hidden) toggleSearchPanel();
+      else if (searchInput) searchInput.focus();
+    }
+  });
+
+  // Topbar filter jumps
+  document.querySelectorAll('[data-filter-jump]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const targetCat = link.getAttribute('data-filter-jump');
+      if (targetCat) {
+        activeCategory = targetCat;
+        filterTabs.forEach((tab) => {
+          const match = tab.dataset.category === targetCat;
+          tab.classList.toggle('is-active', match);
+          tab.setAttribute('aria-selected', String(match));
+        });
+        renderCollection();
+      }
+      closeAllOverlays();
+    });
+  });
+
+  // Collection Event Delegation
+  if (collectionGrid) {
+    collectionGrid.addEventListener('click', (e) => {
+      const swatchBtn = e.target.closest('.swatch-btn');
+      if (swatchBtn) {
+        const frameId = swatchBtn.dataset.frame;
+        const vIdx = Number(swatchBtn.dataset.variantIdx);
+        selectedVariantIdx[frameId] = vIdx;
+        renderCollection();
+        return;
+      }
+
+      const addBtn = e.target.closest('[data-add-frame]');
+      if (addBtn) {
+        addToBag(addBtn.dataset.addFrame);
+        openBagDrawer();
+      }
+    });
+  }
+
+  // Category Tabs + Roving Keyboard Nav
+  function setActiveFilterTab(tab) {
+    activeCategory = tab.dataset.category || 'all';
+    filterTabs.forEach((t) => {
+      const active = t === tab;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+    renderCollection();
+  }
+
+  filterTabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => setActiveFilterTab(tab));
+    tab.addEventListener('keydown', (e) => {
+      let nextIdx = idx;
+      if (e.key === 'ArrowRight') nextIdx = (idx + 1) % filterTabs.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + filterTabs.length) % filterTabs.length;
+      else if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = filterTabs.length - 1;
+      else return;
+      e.preventDefault();
+      filterTabs[nextIdx].focus();
+      setActiveFilterTab(filterTabs[nextIdx]);
+    });
+  });
+
+  if (resetFiltersBtn) {
+    resetFiltersBtn.addEventListener('click', () => {
+      activeCategory = 'all';
+      searchQuery = '';
+      if (searchInput) searchInput.value = '';
+      setActiveFilterTab(filterTabs[0]);
+    });
+  }
+
+  // Bag Item Stepper Delegation
+  if (bagItemsEl) {
+    bagItemsEl.addEventListener('click', (e) => {
+      const incBtn = e.target.closest('[data-bag-inc]');
+      const decBtn = e.target.closest('[data-bag-dec]');
+      const remBtn = e.target.closest('[data-bag-remove]');
+
+      if (incBtn) {
+        const entry = bag.find((b) => b.key === incBtn.dataset.bagInc);
+        if (entry) entry.qty += 1;
+      } else if (decBtn) {
+        const key = decBtn.dataset.bagDec;
+        const entry = bag.find((b) => b.key === key);
+        if (entry) {
+          entry.qty -= 1;
+          if (entry.qty <= 0) bag = bag.filter((b) => b.key !== key);
+        }
+      } else if (remBtn) {
+        const key = remBtn.dataset.bagRemove;
+        bag = bag.filter((b) => b.key !== key);
+      } else {
+        return;
+      }
+
+      saveBag();
+      renderBag();
+    });
+  }
+
+  // Optical Lab Controls
+  document.querySelectorAll('[data-tint]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeTint = btn.dataset.tint;
+      document.querySelectorAll('[data-tint]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      updateOpticalLab();
+    });
+  });
+
+  document.querySelectorAll('[data-env]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeEnv = btn.dataset.env;
+      document.querySelectorAll('[data-env]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      updateOpticalLab();
+    });
+  });
+
+  const labAddBtn = document.getElementById('lab-add-matched');
+  if (labAddBtn) {
+    labAddBtn.addEventListener('click', () => {
+      const tint = TINT_DATA[activeTint];
+      if (!tint) return;
+      addToBag(tint.matchedId, 0);
+      openBagDrawer();
+    });
+  }
+
 })();
