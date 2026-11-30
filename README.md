@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 77 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 78 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Visual Showcase
 
@@ -1157,6 +1157,21 @@ Blush Pink `#F7BACA` · Deep Burgundy `#4C0213` · Kelly Green `#229409` · [Ope
 
 </details>
 
+
+### 78. Pallina Gelato — Gelato Made Daily
+Pistachio Green `#C0D991` · Ink Black `#10100C` · Raspberry `#C41D40` · [Open design folder](./gelateria_pistachio+black+raspberry/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./gelateria_pistachio+black+raspberry/screenshots/hero-desktop.webp" width="560" alt="Pallina Gelato Gelato Made Daily desktop hero" /> | <img src="./gelateria_pistachio+black+raspberry/screenshots/hero-mobile.webp" width="165" alt="Pallina Gelato Gelato Made Daily mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Pallina Gelato Gelato Made Daily full desktop](./gelateria_pistachio+black+raspberry/screenshots/full-desktop.webp)
+
+</details>
+
 ---
 
 ## Flagship Index (`main` branch)
@@ -1242,6 +1257,7 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 75 | **LOUDHOUSE** Three Days Louder | Lime, Black, Hot Pink | [musicfestival_lime+black+hotpink](./musicfestival_lime+black+hotpink/README.md) |
 | 76 | **POLARIS** Northern Time | Black, Ice White, Aurora Green | [watchbrand_black+icewhite+auroragreen](./watchbrand_black+icewhite+auroragreen/README.md) |
 | 77 | **GLIMRA** Mirrored Shield Sunglasses | Blush Pink, Deep Burgundy, Kelly Green | [sunglassesbrand_blushpink+burgundy+kellygreen](./sunglassesbrand_blushpink+burgundy+kellygreen/README.md) |
+| 78 | **Pallina Gelato** Gelato Made Daily | Pistachio Green, Ink Black, Raspberry | [gelateria_pistachio+black+raspberry](./gelateria_pistachio+black+raspberry/README.md) |
 
 ---
 
