@@ -306,4 +306,183 @@
       </svg>`;
   }
 
+  function renderCollection() {
+    const query = searchQuery.trim().toLowerCase();
+    const filtered = FRAMES.filter((item) => {
+      const catMatch = activeCategory === 'all' || item.category === activeCategory;
+      if (!catMatch) return false;
+      if (!query) return true;
+      const haystack = [
+        item.name,
+        item.badge,
+        item.subtitle,
+        item.dims,
+        item.category,
+        ...item.variants.map((v) => v.label),
+      ].join(' ').toLowerCase();
+      return haystack.includes(query);
+    });
+
+    if (searchCount) {
+      searchCount.innerHTML = `${filtered.length} ${filtered.length === 1 ? 'frame' : 'frames'} · <kbd>/</kbd>`;
+    }
+
+    if (filtered.length === 0) {
+      collectionGrid.innerHTML = '';
+      collectionEmpty.hidden = false;
+      return;
+    }
+
+    collectionEmpty.hidden = true;
+    collectionGrid.innerHTML = filtered.map((item) => {
+      const idx = selectedVariantIdx[item.id] || 0;
+      const v = item.variants[idx];
+      return `
+        <article class="frame-card" data-frame-id="${item.id}">
+          <div>
+            <div class="frame-stage">
+              <span class="frame-tag">${item.badge}</span>
+              <span class="frame-vlt">${v.vlt}</span>
+              ${buildFrameSvg(item.shape, v)}
+            </div>
+            <div class="frame-head" style="margin-top: 1.1rem;">
+              <h3 class="frame-name">${item.name}</h3>
+              <span class="frame-price">€${item.price}</span>
+            </div>
+            <p class="frame-subtitle">${item.subtitle}</p>
+          </div>
+
+          <div>
+            <div class="frame-meta-row">
+              <span class="frame-dims">${item.dims}</span>
+              <div class="swatch-group" role="group" aria-label="${item.name} lens colorways">
+                ${item.variants.map((variant, vIdx) => `
+                  <button
+                    type="button"
+                    class="swatch-btn ${vIdx === idx ? 'is-active' : ''}"
+                    data-frame="${item.id}"
+                    data-variant-idx="${vIdx}"
+                    aria-label="Select ${variant.label} for ${item.name}"
+                    aria-pressed="${vIdx === idx}"
+                  >
+                    <span class="swatch-dot" style="background-color: ${variant.swatch};"></span>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="frame-footer" style="margin-top: 0.9rem;">
+              <span class="frame-variant-label">${v.label}</span>
+              <button
+                type="button"
+                class="btn-add-frame"
+                data-add-frame="${item.id}"
+              >Add to bag</button>
+            </div>
+          </div>
+        </article>`;
+    }).join('');
+  }
+
+  function addToBag(frameId, explicitVariantIdx) {
+    const frame = FRAMES.find((f) => f.id === frameId);
+    if (!frame) return;
+    const vIdx = typeof explicitVariantIdx === 'number' ? explicitVariantIdx : (selectedVariantIdx[frameId] || 0);
+    const variant = frame.variants[vIdx] || frame.variants[0];
+    const key = `${frame.id}::${variant.label}`;
+    const existing = bag.find((b) => b.key === key);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      bag.push({
+        key,
+        id: frame.id,
+        name: frame.name,
+        variant: variant.label,
+        price: frame.price,
+        qty: 1,
+      });
+    }
+    saveBag();
+    renderBag();
+    announce(`${frame.name} in ${variant.label} added to shopping bag.`);
+  }
+
+  function renderBag() {
+    const totalCount = bag.reduce((acc, item) => acc + item.qty, 0);
+    const subtotal = bag.reduce((acc, item) => acc + item.price * item.qty, 0);
+
+    if (bagBadge) {
+      bagBadge.textContent = String(totalCount);
+      bagBadge.hidden = totalCount === 0;
+    }
+    if (bagDrawerCount) bagDrawerCount.textContent = String(totalCount);
+    if (bagSubtotalEl) bagSubtotalEl.textContent = `€${subtotal}`;
+
+    if (!bagItemsEl) return;
+    if (bag.length === 0) {
+      bagItemsEl.innerHTML = '<p class="bag-empty">Your bag is empty. Select a frame silhouette or match a lens tint in the Optical Lab.</p>';
+      return;
+    }
+
+    bagItemsEl.innerHTML = bag.map((item) => `
+      <div class="bag-item">
+        <div>
+          <p class="bag-item-title">${item.name}</p>
+          <p class="bag-item-variant">${item.variant}</p>
+          <div class="bag-item-controls">
+            <button type="button" class="bag-qty-btn" data-bag-dec="${item.key}" aria-label="Decrease quantity of ${item.name}">−</button>
+            <span class="bag-qty-val">${item.qty}</span>
+            <button type="button" class="bag-qty-btn" data-bag-inc="${item.key}" aria-label="Increase quantity of ${item.name}">+</button>
+          </div>
+        </div>
+        <div class="bag-item-right">
+          <span class="bag-item-price">€${item.price * item.qty}</span>
+          <button type="button" class="bag-remove-btn" data-bag-remove="${item.key}">Remove</button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  // Optical Lab Spectral Engine
+  function updateOpticalLab() {
+    const tint = TINT_DATA[activeTint];
+    const env = ENV_DATA[activeEnv];
+    if (!tint || !env) return;
+
+    const xCoords = [48, 120, 192, 252, 312, 372, 432, 484, 536];
+    const points = tint.curve.map((pct, i) => {
+      const scaled = Math.min(98, Math.max(0, pct * env.scale));
+      return [xCoords[i], 224 - scaled * 2];
+    });
+
+    const lineD = points.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p[0]} ${p[1].toFixed(1)}`).join(' ');
+    const areaD = `${lineD} L 536 224 L 48 224 Z`;
+
+    const curveEl = document.getElementById('spectral-curve');
+    const areaEl = document.getElementById('spectral-area');
+    if (curveEl) curveEl.setAttribute('d', lineD);
+    if (areaEl) areaEl.setAttribute('d', areaD);
+
+    const effectiveVlt = Math.min(95, Math.max(5, Math.round(tint.vlt * env.scale)));
+    const glareReduction = Math.min(96, Math.max(8, 100 - effectiveVlt + env.glareBonus));
+
+    const titleEl = document.getElementById('analyzer-title');
+    const vltEl = document.getElementById('metric-vlt');
+    const glareEl = document.getElementById('metric-glare');
+    const baseEl = document.getElementById('metric-base');
+    const recEl = document.getElementById('lab-recommendation');
+    const addBtn = document.getElementById('lab-add-matched');
+
+    if (titleEl) titleEl.textContent = `${tint.name} · ${env.label}`;
+    if (vltEl) vltEl.textContent = `${effectiveVlt}% VLT`;
+    if (glareEl) glareEl.textContent = `${glareReduction}% Filter`;
+    if (baseEl) baseEl.textContent = tint.base;
+    if (recEl) recEl.textContent = tint.note;
+    if (addBtn) {
+      const labelSpan = addBtn.querySelector('span');
+      if (labelSpan) labelSpan.textContent = `Add matched ${tint.matchedName}`;
+    }
+  }
+
 })();
