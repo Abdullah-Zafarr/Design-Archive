@@ -226,6 +226,150 @@
       </div>
     </section>
 
+    <!-- Section 02: Cadore Optical Lab (Deep Burgundy #34010D) -->
+    <section class="section-lab" id="optical-lab" aria-labelledby="lab-heading">
+      <div class="container">
+        <div class="section-header section-header--dark reveal reveal--up">
+          <div class="section-title-group">
+            <p class="section-index section-index--light">02 / CADORE OPTICAL LAB</p>
+            <h2 class="section-heading section-heading--light" id="lab-heading">UV400 Spectral Transmission</h2>
+          </div>
+          <p class="section-lead">Test shield lens dyes against alpine snow, coastal water, and noon glare across the 280–700 nm spectrum.</p>
+        </div>
+
+        <div class="lab-bench reveal reveal--up">
+          <div class="lab-controls">
+            <div class="lab-control-block">
+              <p class="lab-label" id="tint-group-label">Lens Dye &amp; Mirror</p>
+              <div class="lab-btn-grid" role="group" aria-labelledby="tint-group-label">
+                <button type="button" class="lab-choice is-active" data-tint="kelly" aria-pressed="true">
+                  <span class="lab-swatch" style="background-color: #229409;" aria-hidden="true"></span>
+                  <span>Kelly Mirror</span>
+                  <span class="lab-choice-meta">12% VLT</span>
+                </button>
+                <button type="button" class="lab-choice" data-tint="oxblood" aria-pressed="false">
+                  <span class="lab-swatch" style="background-color: #6E1025;" aria-hidden="true"></span>
+                  <span>Oxblood Rose</span>
+                  <span class="lab-choice-meta">24% VLT</span>
+                </button>
+                <button type="button" class="lab-choice" data-tint="obsidian" aria-pressed="false">
+                  <span class="lab-swatch" style="background-color: #16161A;" aria-hidden="true"></span>
+                  <span>Obsidian Polar</span>
+                  <span class="lab-choice-meta">9% VLT</span>
+                </button>
+                <button type="button" class="lab-choice" data-tint="clear" aria-pressed="false">
+                  <span class="lab-swatch lab-swatch--clear" aria-hidden="true"></span>
+                  <span>Clear Blue-Cut</span>
+                  <span class="lab-choice-meta">92% VLT</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lab-control-block">
+              <p class="lab-label" id="env-group-label">Light Environment</p>
+              <div class="lab-pill-row" role="group" aria-labelledby="env-group-label">
+                <button type="button" class="lab-env-btn is-active" data-env="noon" aria-pressed="true">High Noon Glare</button>
+                <button type="button" class="lab-env-btn" data-env="snow" aria-pressed="false">Alpine Snow</button>
+                <button type="button" class="lab-env-btn" data-env="water" aria-pressed="false">Coastal Water</button>
+                <button type="button" class="lab-env-btn" data-env="dusk" aria-pressed="false">Urban Dusk</button>
+              </div>
+            </div>
+
+            <div class="lab-summary-note">
+              <p id="lab-recommendation">Kelly green flash mirror cuts harsh green-yellow noon reflections while holding road contrast sharp.</p>
+              <button type="button" class="btn-kelly-bright btn-interactive" id="lab-add-matched">
+                <span>Add matched MIRAGE 01</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/>
+                  <path d="M13 6l6 6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="lab-analyzer">
+            <div class="analyzer-head">
+              <span class="analyzer-title" id="analyzer-title">KELLY MIRROR · HIGH NOON GLARE</span>
+              <span class="analyzer-badge">UV400 VERIFIED</span>
+            </div>
+
+            <svg class="spectral-svg" viewBox="0 0 560 270" role="img" aria-labelledby="spectral-svg-title">
+              <title id="spectral-svg-title">Spectral transmission curve from 280 nm to 700 nm showing 100 percent UV400 block below 400 nm</title>
+              <defs>
+                <linearGradient id="curve-fill-grad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#5CD13F" stop-opacity="0.34"/>
+                  <stop offset="100%" stop-color="#5CD13F" stop-opacity="0.02"/>
+                </linearGradient>
+              </defs>
+
+              <!-- UV400 Blocked Zone (280nm to 400nm -> x: 48 to 192) -->
+              <rect x="48" y="24" width="144" height="200" fill="rgba(247, 186, 202, 0.08)"/>
+              <line x1="192" y1="24" x2="192" y2="224" stroke="rgba(247, 186, 202, 0.45)" stroke-dasharray="4 4"/>
+              <text x="120" y="44" text-anchor="middle" fill="#F7BACA" font-family="JetBrains Mono, monospace" font-size="11">UV400 BLOCKED</text>
+              <text x="120" y="60" text-anchor="middle" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">0.0% TRANS</text>
+
+              <!-- Grid Horizontal Lines -->
+              <line x1="48" y1="24" x2="536" y2="24" stroke="rgba(253, 242, 245, 0.14)"/>
+              <line x1="48" y1="74" x2="536" y2="74" stroke="rgba(253, 242, 245, 0.14)"/>
+              <line x1="48" y1="124" x2="536" y2="124" stroke="rgba(253, 242, 245, 0.14)"/>
+              <line x1="48" y1="174" x2="536" y2="174" stroke="rgba(253, 242, 245, 0.14)"/>
+              <line x1="48" y1="224" x2="536" y2="224" stroke="rgba(253, 242, 245, 0.28)"/>
+
+              <!-- Y Axis Labels -->
+              <text x="40" y="28" text-anchor="end" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">100%</text>
+              <text x="40" y="128" text-anchor="end" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">50%</text>
+              <text x="40" y="228" text-anchor="end" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">0%</text>
+
+              <!-- X Axis Labels -->
+              <text x="48" y="248" text-anchor="middle" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">280 nm</text>
+              <text x="192" y="248" text-anchor="middle" fill="#F7BACA" font-family="JetBrains Mono, monospace" font-size="11">400 nm</text>
+              <text x="312" y="248" text-anchor="middle" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">500 nm</text>
+              <text x="432" y="248" text-anchor="middle" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">600 nm</text>
+              <text x="536" y="248" text-anchor="end" fill="rgba(253, 242, 245, 0.72)" font-family="JetBrains Mono, monospace" font-size="11">700 nm</text>
+
+              <!-- Dynamic Spectral Area & Curve -->
+              <path id="spectral-area" d="" fill="url(#curve-fill-grad)"/>
+              <path id="spectral-curve" d="" fill="none" stroke="#5CD13F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+            <dl class="lab-metrics">
+              <div>
+                <dt>Visible Transmission</dt>
+                <dd class="lab-metric-pop" id="metric-vlt">12% VLT</dd>
+              </div>
+              <div>
+                <dt>UV Cutoff</dt>
+                <dd id="metric-uv">400 nm · 100%</dd>
+              </div>
+              <div>
+                <dt>Glare Reduction</dt>
+                <dd id="metric-glare">88% Filter</dd>
+              </div>
+              <div>
+                <dt>Lens Base Curve</dt>
+                <dd id="metric-base">8-Base Toric</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <dl class="craft-ledger reveal reveal--up">
+          <div class="craft-item fill-hover">
+            <dt>01 · Shield Optics</dt>
+            <dd>2.0 mm shatter-resistant polycarbonate toric visor with hydro-oleophobic rear anti-reflective coating</dd>
+          </div>
+          <div class="craft-item fill-hover">
+            <dt>02 · Milled Chassis</dt>
+            <dd>High-density Italian acetate frame fronts anchored by custom five-barrel stainless steel hinges</dd>
+          </div>
+          <div class="craft-item fill-hover">
+            <dt>03 · Temple Balance</dt>
+            <dd>28 g weighted temple tips calibrated to distribute nose-bridge pressure across full-day wear</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
 
   </main>
 </body>
