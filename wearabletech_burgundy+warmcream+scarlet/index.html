@@ -422,7 +422,204 @@
       </div>
     </section>
 
+    <!-- Section 02: Technology Architecture (Deep Oxblood) -->
+    <section class="section section-oxblood" id="technology" aria-labelledby="tech-heading">
+      <div class="container">
+        <div class="dossier-grid">
+          <div class="dossier-copy">
+            <p class="section-kicker section-kicker--cream">02 / KINETIC ARCHITECTURE</p>
+            <h2 class="section-title section-title--cream" id="tech-heading">Engineered for zero drag</h2>
 
+            <div class="dossier-tabs" role="tablist" aria-label="Wearable subsystem specifications">
+              <button type="button" class="dossier-tab is-active" role="tab" aria-selected="true" tabindex="0" id="tab-valve" aria-controls="panel-valve">01 / Micro-Valve</button>
+              <button type="button" class="dossier-tab" role="tab" aria-selected="false" tabindex="-1" id="tab-matrix" aria-controls="panel-matrix">02 / Tendon Knit</button>
+              <button type="button" class="dossier-tab" role="tab" aria-selected="false" tabindex="-1" id="tab-imu" aria-controls="panel-imu">03 / Palm IMU</button>
+            </div>
+
+            <div class="dossier-panel" id="panel-valve" role="tabpanel" aria-labelledby="tab-valve">
+              <p class="dossier-lead">Dual piezo-actuated titanium solenoids fire compressed bio-polymer strands in 4.2 ms with repeatable recoil tension.</p>
+              <dl class="dossier-metrics">
+                <div><dt>Actuation</dt><dd>4.2 ms</dd></div>
+                <div><dt>Peak Pressure</dt><dd>18 bar</dd></div>
+                <div><dt>Nozzle Bore</dt><dd>0.85 mm</dd></div>
+                <div><dt>Thermal Range</dt><dd>-15 to 55 °C</dd></div>
+              </dl>
+            </div>
+
+            <div class="dossier-panel" id="panel-matrix" role="tabpanel" aria-labelledby="tab-matrix" hidden>
+              <p class="dossier-lead">3D-knitted UHMWPE yarns reinforced with matte elastomeric ribs preserve full finger dexterity under high load.</p>
+              <dl class="dossier-metrics">
+                <div><dt>Glove Mass</dt><dd>118 g</dd></div>
+                <div><dt>Tensile Limit</dt><dd>2.4 kN</dd></div>
+                <div><dt>Airflow</dt><dd>62 CFM</dd></div>
+                <div><dt>Seam Profile</dt><dd>1.2 mm</dd></div>
+              </dl>
+            </div>
+
+            <div class="dossier-panel" id="panel-imu" role="tabpanel" aria-labelledby="tab-imu" hidden>
+              <p class="dossier-lead">Dual-tap palm pressure sensors distinguish deliberate wrist flexion from everyday grip to prevent misfires.</p>
+              <dl class="dossier-metrics">
+                <div><dt>Sample Rate</dt><dd>500 Hz</dd></div>
+                <div><dt>False Trigger</dt><dd>&lt; 0.01%</dd></div>
+                <div><dt>Battery Life</dt><dd>48 hr</dd></div>
+                <div><dt>Ingress Seal</dt><dd>IP68</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="dossier-diagram" aria-label="Subsystem cross-section diagram">
+            <div class="diagram-head">
+              <span class="diagram-label" id="diagram-stage-label">FIG. 01 — PIEZO NOZZLE ASSEMBLY</span>
+              <span class="diagram-code" id="diagram-stage-code">18 BAR · 4.2 MS</span>
+            </div>
+            <svg class="diagram-svg" viewBox="0 0 420 260" fill="none" aria-hidden="true">
+              <circle cx="210" cy="130" r="102" stroke="rgba(246, 229, 212, 0.14)" stroke-width="1"/>
+              <circle cx="210" cy="130" r="70" stroke="rgba(246, 229, 212, 0.25)" stroke-width="1" stroke-dasharray="4 4"/>
+              <rect x="112" y="96" width="132" height="68" rx="12" stroke="#F6E5D4" stroke-width="2"/>
+              <rect x="132" y="112" width="58" height="36" rx="6" fill="rgba(246, 229, 212, 0.08)" stroke="rgba(246, 229, 212, 0.45)" stroke-width="1.25"/>
+              <circle class="diagram-pulse" cx="214" cy="130" r="9" fill="#D61B24"/>
+              <path d="M244 121h124M244 130h140M244 139h118" stroke="#F6E5D4" stroke-width="1.75" stroke-linecap="round"/>
+              <path d="M88 130h24" stroke="#D61B24" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <p class="diagram-caption" id="diagram-caption">Concentric cuff geometry channels recoil along the forearm bones rather than straining the wrist joint.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Community Field Logs (Burgundy) -->
+    <section class="section section-burgundy" id="community" aria-labelledby="community-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker section-kicker--cream">03 / FIELD LOGS</p>
+            <h2 class="section-title section-title--cream" id="community-heading">Verified across 12,400 cycles</h2>
+          </div>
+        </div>
+
+        <div class="logs-grid">
+          <article class="log-cell">
+            <p class="log-index">LOG 01 · ALPINE RIGGING</p>
+            <h3 class="log-metric">+34% Grip Endurance</h3>
+            <p class="log-body">Elastomeric web ribs offload forearm tension during extended overhang climbs in wet conditions.</p>
+            <p class="log-meta">Sierra Granite Test · Unit #042</p>
+          </article>
+
+          <article class="log-cell">
+            <p class="log-index">LOG 02 · SPOOL EXCHANGE</p>
+            <h3 class="log-metric">1.8 s Cartridge Swap</h3>
+            <p class="log-body">Gloved thumb latch ejects spent bio-polymer drums and locks fresh spools with one audible click.</p>
+            <p class="log-meta">Pier 14 Track · Unit #109</p>
+          </article>
+
+          <article class="log-cell">
+            <p class="log-index">LOG 03 · THERMAL STABILITY</p>
+            <h3 class="log-metric">62 CFM Palm Airflow</h3>
+            <p class="log-body">Perforated scarlet weave dissipates actuator heat across eight-hour continuous wear sessions.</p>
+            <p class="log-meta">Endurance Bench · Unit #218</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Support & Custom Wrist Sizing (Warm Cream) -->
+    <section class="section section-cream" id="support" aria-labelledby="support-heading">
+      <div class="container">
+        <div class="support-grid">
+          <div class="support-info">
+            <p class="section-kicker">04 / CUSTOM SIZING &amp; SUPPORT</p>
+            <h2 class="section-title" id="support-heading">Calibrated to your palm</h2>
+            <p class="support-copy">Every STRAND unit ships fitted to your exact palm span and wrist taper. Select dimensions below to generate an engineering spec slip or schedule a bench calibration.</p>
+
+            <dl class="atelier-facts">
+              <div><dt>Lab Address</dt><dd>Hardware District, Pier 14</dd></div>
+              <div><dt>Bench Hours</dt><dd>Mon–Fri 09:00 – 18:00</dd></div>
+              <div><dt>Dispatch</dt><dd>5 Business Days</dd></div>
+              <div><dt>Support</dt><dd>lab@strandwearables.example</dd></div>
+            </dl>
+          </div>
+
+          <form class="sizing-form" id="sizing-form">
+            <div class="form-row">
+              <label class="form-label" for="sizing-module">Primary Hardware Module</label>
+              <select class="form-select" id="sizing-module" name="module">
+                <option value="290">STRAND MK-IV Glove ($290)</option>
+                <option value="420">VECTR Wrist Launcher ($420)</option>
+                <option value="650">MK-IV + VECTR Complete Bundle ($650)</option>
+              </select>
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend class="form-label">Palm Circumference</legend>
+              <div class="pill-radio-grid">
+                <label class="pill-radio"><input type="radio" name="palm" value="18 cm"><span>18 cm</span></label>
+                <label class="pill-radio"><input type="radio" name="palm" value="20 cm" checked><span>20 cm</span></label>
+                <label class="pill-radio"><input type="radio" name="palm" value="21.5 cm"><span>21.5 cm</span></label>
+                <label class="pill-radio"><input type="radio" name="palm" value="23 cm"><span>23 cm</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+              <legend class="form-label">Wrist Cuff Dominance</legend>
+              <div class="pill-radio-grid pill-radio-grid--2">
+                <label class="pill-radio"><input type="radio" name="hand" value="Right" checked><span>Right Hand</span></label>
+                <label class="pill-radio"><input type="radio" name="hand" value="Left"><span>Left Hand</span></label>
+              </div>
+            </fieldset>
+
+            <div class="form-row">
+              <label class="form-label" for="sizing-email">Calibration Email</label>
+              <input class="form-input" id="sizing-email" type="email" placeholder="alex@domain.example" required>
+            </div>
+
+            <div class="form-summary">
+              <div>
+                <span class="summary-label">Configured Allocation</span>
+                <strong class="summary-total" id="sizing-total">$290</strong>
+              </div>
+              <button type="submit" class="btn-scarlet">Reserve Calibration</button>
+            </div>
+
+            <div class="order-receipt" id="order-receipt" hidden>
+              <p class="receipt-title">ALLOCATION LOGGED</p>
+              <p class="receipt-copy" id="receipt-copy"></p>
+              <div class="receipt-actions">
+                <button type="button" class="print-receipt-btn" id="print-spec-btn">Print Spec Slip</button>
+                <button type="button" class="reset-receipt-btn" id="reset-form-btn">New Configuration</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-label">STRAND SYSTEMS</p>
+          <p class="footer-text">Kinetic wrist hardware and compression wearables engineered in small batches.</p>
+        </div>
+        <div>
+          <p class="footer-label">NAVIGATION</p>
+          <ul class="footer-links">
+            <li><a href="#products">Products</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#support">Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-label">HARDWARE LAB</p>
+          <p class="footer-text">Hardware District, Pier 14</p>
+          <p class="footer-text">lab@strandwearables.example</p>
+        </div>
+      </div>
+    </div>
+    <p class="footer-wordmark" aria-hidden="true">WEARABLES</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
