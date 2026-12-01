@@ -102,4 +102,74 @@ document.querySelectorAll('.pack-btn').forEach((btn) => {
   });
 });
 
+// Order Reservation Form Sync
+const orderForm = document.getElementById('order-form');
+const orderFlavor = document.getElementById('order-flavor');
+const orderPack = document.getElementById('order-pack');
+const orderQty = document.getElementById('order-qty');
+const orderTotal = document.getElementById('order-total');
+const orderError = document.getElementById('order-error');
+const orderDone = document.getElementById('order-done');
+const doneCode = document.getElementById('done-code');
+const doneSummary = document.getElementById('done-summary');
+
+function updateOrderTotal() {
+  const selectedOpt = orderPack.options[orderPack.selectedIndex];
+  const unitPrice = Number(selectedOpt.dataset.price || 18);
+  const qty = Number(orderQty.value || 1);
+  orderTotal.textContent = `$${unitPrice * qty}`;
+}
+
+document.getElementById('apply-to-order')?.addEventListener('click', () => {
+  orderFlavor.value = FLAVORS[activeFlavorKey].optionValue;
+  orderPack.value = activePack.name;
+  updateOrderTotal();
+  document.getElementById('shop').scrollIntoView({ behavior: 'smooth' });
+});
+
+orderPack?.addEventListener('change', updateOrderTotal);
+
+document.getElementById('qty-minus')?.addEventListener('click', () => {
+  const cur = Number(orderQty.value);
+  if (cur > 1) {
+    orderQty.value = String(cur - 1);
+    updateOrderTotal();
+  }
+});
+
+document.getElementById('qty-plus')?.addEventListener('click', () => {
+  const cur = Number(orderQty.value);
+  if (cur < 12) {
+    orderQty.value = String(cur + 1);
+    updateOrderTotal();
+  }
+});
+
+orderForm?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('order-name').value.trim();
+  const email = document.getElementById('order-email').value.trim();
+  if (!name || !email || !email.includes('@')) {
+    orderError.textContent = 'Enter your full name and a valid confirmation email.';
+    orderError.hidden = false;
+    return;
+  }
+  orderError.hidden = true;
+  const qty = Number(orderQty.value);
+  const unitPrice = Number(orderPack.options[orderPack.selectedIndex].dataset.price || 18);
+  doneCode.textContent = `YZU-${1500 + qty * 12}`;
+  doneSummary.textContent = `Reserved ${qty} × ${orderPack.value} of ${orderFlavor.value} ($${unitPrice * qty}) for ${name} (${email}).`;
+  orderForm.hidden = true;
+  orderDone.hidden = false;
+});
+
+document.getElementById('order-reset')?.addEventListener('click', () => {
+  orderForm.reset();
+  orderQty.value = '1';
+  updateOrderTotal();
+  orderDone.hidden = true;
+  orderForm.hidden = false;
+});
+
 syncConfigUI();
+updateOrderTotal();
