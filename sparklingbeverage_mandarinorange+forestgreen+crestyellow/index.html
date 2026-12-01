@@ -327,6 +327,114 @@
       </div>
     </section>
 
+    <!-- SECTION 4: ORDER RESERVATION FORM -->
+    <section class="section section--orange" id="shop" aria-labelledby="shop-heading">
+      <div class="wrap shop-grid">
+        <div class="shop-intro">
+          <p class="eyebrow eyebrow--crest">Direct cold-chain drop</p>
+          <h2 id="shop-heading">Reserve your chilled YUZU pack</h2>
+          <p class="shop-copy">
+            Lock your flavor and pack quantity for our next chilled batch release. No prepayment required at reservation.
+          </p>
+
+          <dl class="shop-facts">
+            <div>
+              <dt>Batch schedule</dt>
+              <dd class="num">Dispatched every Tuesday</dd>
+            </div>
+            <div>
+              <dt>Can format</dt>
+              <dd class="num">355 ml · Recyclable aluminum</dd>
+            </div>
+            <div>
+              <dt>Support desk</dt>
+              <dd>hello@yuzu-sparkling.example</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="shop-card">
+          <form id="order-form" class="order-form" novalidate>
+            <div class="field-group">
+              <label for="order-flavor">Flavor</label>
+              <select id="order-flavor">
+                <option value="Original Yuzu">Original Yuzu (Best Seller)</option>
+                <option value="Blood Orange Yuzu">Blood Orange Yuzu</option>
+                <option value="Ginger Yuzu">Ginger Yuzu</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label for="order-pack">Pack size</label>
+                <select id="order-pack">
+                  <option value="6-Pack" data-price="18">6-Pack ($18)</option>
+                  <option value="12-Pack" data-price="34">12-Pack ($34)</option>
+                  <option value="24-Case" data-price="64">24-Case ($64)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="order-qty">Quantity</label>
+                <div class="qty-control">
+                  <button type="button" class="qty-btn" id="qty-minus" aria-label="Decrease quantity">−</button>
+                  <input id="order-qty" type="number" min="1" max="12" value="1" readonly aria-live="polite" />
+                  <button type="button" class="qty-btn" id="qty-plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="order-name">Full name</label>
+              <input id="order-name" type="text" placeholder="Elena Sato" required />
+            </div>
+
+            <div class="field-group">
+              <label for="order-email">Confirmation email</label>
+              <input id="order-email" type="email" placeholder="elena@yuzu-sparkling.example" required />
+            </div>
+
+            <div class="total-bar">
+              <span>Reservation total</span>
+              <strong class="total-price num" id="order-total">$18</strong>
+            </div>
+
+            <p class="form-error" id="order-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn-submit btn-interactive">Confirm order reservation</button>
+          </form>
+
+          <div class="order-done" id="order-done" hidden aria-live="polite">
+            <p class="eyebrow">Reservation logged</p>
+            <h3 id="done-code" class="num">YZU-1504</h3>
+            <p id="done-summary" class="done-summary"></p>
+            <button type="button" class="btn-reset btn-interactive" id="order-reset">Reserve another pack</button>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-col">
+        <span class="footer-label">Harvest origin</span>
+        <span>Kochi Prefecture · Cold-Pressed Yuzu</span>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">Formula</span>
+        <span class="num">0g Sugar · 15 kcal · 355 ml</span>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">Contact</span>
+        <span>hello@yuzu-sparkling.example</span>
+      </div>
+      <a href="#hero" class="footer-top-link">Back to top</a>
+    </div>
+
+    <p class="footer-wordmark" aria-hidden="true">YUZU SPARKLING</p>
+  </footer>
+
+  <script src="./script.js"></script>
 </body>
 </html>
