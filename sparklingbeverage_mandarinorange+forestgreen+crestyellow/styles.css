@@ -242,3 +242,157 @@ img {
   font-size: 13px;
   color: var(--crest);
 }
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100dvh;
+  min-height: 720px;
+  max-height: 980px;
+  background: var(--mandarin);
+  overflow: hidden;
+}
+
+.hero-waves {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hero-waves--mobile { display: none; }
+
+/* Color-split monumental title */
+.hero-title {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  margin: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.title-layer {
+  position: absolute;
+  top: clamp(58px, 7.6dvh, 80px);
+  left: 0;
+  right: 0;
+  display: block;
+  padding: 0 1.4vw;
+  font-family: var(--font-display);
+  font-size: clamp(6.5rem, 22.5vw, 21rem);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.015em;
+  text-align: center;
+  white-space: nowrap;
+  transform: scaleX(1.06);
+  transform-origin: center top;
+}
+
+.title-layer--yellow {
+  color: var(--crest);
+}
+
+.title-clip {
+  position: absolute;
+  inset: 0;
+  -webkit-clip-path: url(#yuzu-wave-clip);
+  clip-path: url(#yuzu-wave-clip);
+}
+
+.title-layer--green {
+  color: var(--forest);
+}
+
+/* Centerpiece Portrait */
+.hero-model {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  z-index: 4;
+  transform: translateX(-50%);
+  height: min(88dvh, 795px);
+  aspect-ratio: 1 / 1;
+  pointer-events: none;
+}
+
+.hero-model img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* Corner Metadata Callouts */
+.hero-meta {
+  position: absolute;
+  z-index: 6;
+  display: grid;
+  gap: 2px;
+  color: var(--cream);
+  font-size: clamp(0.95rem, 1.18vw, 1.15rem);
+  font-weight: 600;
+  line-height: 1.24;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.hero-meta--bubbly {
+  left: 3.4%;
+  top: 46%;
+}
+
+.hero-meta--freshly {
+  left: 3.4%;
+  top: 66%;
+}
+
+.hero-meta--everyday {
+  right: 9.2%;
+  top: 48.5%;
+}
+
+/* Circular Crest Yellow CTA */
+.cta-circle {
+  position: absolute;
+  right: 3.6%;
+  bottom: 44px;
+  z-index: 8;
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  background: var(--crest);
+  color: var(--forest);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 27px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border: 2px solid transparent;
+}
+
+.btn-interactive {
+  transition: transform 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+.btn-interactive:hover { transform: translateY(-2px); }
+.btn-interactive:active { transform: scale(0.98); }
+.cta-circle:hover { border-color: var(--forest); }
+
+/* Bottom 16px Forest Green & Warm Cream Checkerboard */
+.hero-checker {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9;
+  height: 16px;
+  background-image: repeating-conic-gradient(var(--forest) 0% 25%, var(--cream) 0% 50%);
+  background-size: 16px 16px;
+  pointer-events: none;
+}
