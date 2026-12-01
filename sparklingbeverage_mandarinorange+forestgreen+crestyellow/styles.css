@@ -396,3 +396,355 @@ img {
   background-size: 16px 16px;
   pointer-events: none;
 }
+
+/* BELOW THE FOLD */
+.section {
+  padding: 96px 0;
+  scroll-margin-top: 58px;
+}
+
+.section--cream {
+  background: var(--cream);
+  color: var(--forest);
+}
+
+.section--forest {
+  background: var(--forest);
+  color: var(--cream);
+}
+
+.section--orange {
+  background: var(--mandarin);
+  color: var(--cream);
+}
+
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 36px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--forest);
+}
+
+.eyebrow--crest { color: var(--crest); }
+
+h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  max-width: 18ch;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.section-lead {
+  margin: 0;
+  max-width: 38ch;
+  color: var(--forest);
+  line-height: 1.55;
+}
+
+.section-lead--light {
+  color: rgba(237, 232, 216, 0.9);
+}
+
+/* 3-Column Hairline Flavor Matrix (single 1px borders without 2px seams) */
+.flavor-matrix {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--border-forest);
+  border-left: 1px solid var(--border-forest);
+  margin-bottom: 32px;
+}
+
+.flavor-cell {
+  border: 0;
+  border-right: 1px solid var(--border-forest);
+  border-bottom: 1px solid var(--border-forest);
+  background: var(--cream-soft);
+  color: var(--forest);
+  padding: 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.flavor-cell:hover {
+  background: #FFFFFF;
+}
+
+.flavor-cell.is-active {
+  background: var(--forest);
+  color: var(--cream);
+}
+
+.cell-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cell-idx {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.badge-loud {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--crest);
+  color: var(--forest);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.badge-tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.flavor-cell h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.flavor-cell p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.cell-spec {
+  margin-top: auto;
+  padding-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.flavor-cell.is-active .cell-spec { color: var(--crest); opacity: 1; }
+
+/* Interactive Pack Configurator */
+.config-panel {
+  background: #FFFFFF;
+  border: 1px solid var(--border-forest);
+  border-radius: 20px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.config-info h3 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.cfg-notes {
+  margin: 0 0 24px;
+  max-width: 44ch;
+  color: var(--forest);
+}
+
+.cfg-specs {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-forest);
+}
+
+.cfg-specs dt {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--forest);
+  opacity: 0.78;
+}
+
+.cfg-specs dd {
+  margin: 4px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.config-packs {
+  display: grid;
+  gap: 18px;
+}
+
+.pack-label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pack-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.pack-btn {
+  padding: 14px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-forest);
+  background: var(--cream-soft);
+  color: var(--forest);
+  display: grid;
+  gap: 4px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.pack-btn.is-selected {
+  background: var(--crest);
+  border-color: var(--forest);
+  color: var(--forest);
+}
+
+.pack-name { font-size: 13px; font-weight: 600; }
+.pack-price { font-family: var(--font-display); font-size: 24px; line-height: 1; }
+
+.config-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-forest);
+}
+
+.action-summary-label {
+  display: block;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  opacity: 0.8;
+}
+
+.action-summary {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.btn-reserve-link {
+  padding: 13px 24px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--forest);
+  color: var(--cream);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-reserve-link:hover {
+  background: var(--forest-deep);
+}
+
+/* Section 3: Nutrition & Reviews */
+.nutrition-bar {
+  margin: 0 0 36px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--border-cream);
+  border-left: 1px solid var(--border-cream);
+}
+
+.nutri-item {
+  padding: 28px;
+  border-right: 1px solid var(--border-cream);
+  border-bottom: 1px solid var(--border-cream);
+  background: var(--forest-deep);
+}
+
+.nutri-val {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4.2vw, 3.4rem);
+  line-height: 1;
+  color: var(--cream);
+}
+
+.nutri-val--loud { color: var(--crest); }
+
+.nutri-item dt {
+  font-size: 14px;
+  color: rgba(237, 232, 216, 0.88);
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.review-card {
+  padding: 28px;
+  border-radius: 16px;
+  background: var(--forest-deep);
+  border: 1px solid var(--border-cream);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.review-score { color: var(--crest); font-weight: 500; }
+.review-flavor { color: rgba(237, 232, 216, 0.78); }
+
+.review-card blockquote {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--cream);
+}
+
+.review-author {
+  margin: auto 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--crest);
+}
