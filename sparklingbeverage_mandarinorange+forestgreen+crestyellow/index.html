@@ -139,6 +139,129 @@
       <div class="hero-checker" aria-hidden="true"></div>
     </section>
 
+    <!-- SECTION 2: COLLECTION & INTERACTIVE FLAVOR / PACK SELECTOR -->
+    <section class="section section--cream" id="collection" aria-labelledby="collection-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Cold-pressed Japanese citrus</p>
+            <h2 id="collection-heading">Three bright cans built for daily pour</h2>
+          </div>
+          <p class="section-lead">
+            Whole Kochi-grown yuzu pressed with fine spring carbonation, botanical peel oil, and zero cane sugar.
+          </p>
+        </div>
+
+        <!-- 3-column hairline flavor matrix -->
+        <div class="flavor-matrix" id="bestseller" role="tablist" aria-label="Select YUZU flavor">
+          <button
+            type="button"
+            role="tab"
+            aria-selected="true"
+            class="flavor-cell is-active"
+            data-flavor="original"
+          >
+            <span class="cell-head">
+              <span class="cell-idx num">01</span>
+              <span class="badge-loud">Best Seller</span>
+            </span>
+            <h3>Original Yuzu</h3>
+            <p>Crisp yellow yuzu juice lifted with bright orchard peel mist and fine dry bubbles.</p>
+            <span class="cell-spec num">15 kcal · 0g sugar · Tart &amp; floral</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            class="flavor-cell"
+            data-flavor="bloodorange"
+          >
+            <span class="cell-head">
+              <span class="cell-idx num">02</span>
+              <span class="badge-tag">Seasonal</span>
+            </span>
+            <h3>Blood Orange Yuzu</h3>
+            <p>Sun-ripened Sicilian blood orange layered under sharp high-mountain yuzu zest.</p>
+            <span class="cell-spec num">18 kcal · 0g sugar · Ruby &amp; bright</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            class="flavor-cell"
+            data-flavor="ginger"
+          >
+            <span class="cell-head">
+              <span class="cell-idx num">03</span>
+              <span class="badge-tag">Spiced</span>
+            </span>
+            <h3>Ginger Yuzu</h3>
+            <p>Warm cold-pressed ginger root balanced by green yuzu rind and lively mineral fizz.</p>
+            <span class="cell-spec num">15 kcal · 0g sugar · Crisp &amp; warming</span>
+          </button>
+        </div>
+
+        <!-- Interactive Pack & Flavor Configurator Panel -->
+        <div class="config-panel">
+          <div class="config-info">
+            <span class="eyebrow" id="cfg-eyebrow">Selected · Best Seller</span>
+            <h3 id="cfg-title">Original Yuzu</h3>
+            <p id="cfg-notes" class="cfg-notes">
+              Cold-pressed aromatic yuzu juice from Kochi prefecture paired with lively sparkling spring water and zero sweeteners.
+            </p>
+            <dl class="cfg-specs">
+              <div>
+                <dt>Serving</dt>
+                <dd class="num" id="cfg-can">355 ml</dd>
+              </div>
+              <div>
+                <dt>Calories</dt>
+                <dd class="num" id="cfg-kcal">15 kcal</dd>
+              </div>
+              <div>
+                <dt>Sugar</dt>
+                <dd class="num">0g added</dd>
+              </div>
+              <div>
+                <dt>Per can</dt>
+                <dd class="num" id="cfg-percan">$3.00</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="config-packs">
+            <p class="pack-label">Choose pack size</p>
+            <div class="pack-buttons" role="radiogroup" aria-label="Select pack size">
+              <button type="button" role="radio" aria-checked="true" class="pack-btn is-selected" data-pack="6-Pack" data-price="18" data-cans="6">
+                <span class="pack-name">6-Pack</span>
+                <span class="pack-price num">$18</span>
+              </button>
+              <button type="button" role="radio" aria-checked="false" class="pack-btn" data-pack="12-Pack" data-price="34" data-cans="12">
+                <span class="pack-name">12-Pack</span>
+                <span class="pack-price num">$34</span>
+              </button>
+              <button type="button" role="radio" aria-checked="false" class="pack-btn" data-pack="24-Case" data-price="64" data-cans="24">
+                <span class="pack-name">24-Case</span>
+                <span class="pack-price num">$64</span>
+              </button>
+            </div>
+
+            <div class="config-action">
+              <div>
+                <span class="action-summary-label">Selected bundle</span>
+                <strong class="action-summary num" id="cfg-summary">Original Yuzu · 6-Pack · $18</strong>
+              </div>
+              <button type="button" class="btn-reserve-link btn-interactive" id="apply-to-order">
+                Reserve this pack
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 </body>
 </html>
