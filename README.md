@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 69 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 70 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Flagship Index (`main` branch)
 
@@ -77,6 +77,7 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 67 | **Vesper** Motion & Interaction Layer | Obsidian, Indigo, Mint | [motionlayer_obsidian+indigo+mint](./motionlayer_obsidian+indigo+mint/README.md) |
 | 68 | **Relay** Autonomous Workflow Handoffs | Obsidian, Smoke Glass, Electric Lime | [workflowautomation_obsidian+smokeglass+electriclime](./workflowautomation_obsidian+smokeglass+electriclime/README.md) |
 | 69 | **FROMZER(O)** Interactive Web Studio | Obsidian, Warm Gold, Crimson Red | [webstudio_obsidian+warmgold+crimsonred](./webstudio_obsidian+warmgold+crimsonred/README.md) |
+| 70 | **YUZU** Sparkling Citrus | Mandarin Orange, Forest Green, Crest Yellow | [sparklingbeverage_mandarinorange+forestgreen+crestyellow](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/README.md) |
 
 ---
 
@@ -1048,6 +1049,20 @@ Obsidian `#070506` · Warm Gold `#F2D27A` · Crimson Red `#E33339` · [Open desi
 
 </details>
 
+### 70. YUZU — Sparkling Citrus
+Mandarin Orange `#FD550A` · Forest Green `#015D47` · Warm Cream `#EDE8D8` · Crest Yellow `#E0F354` · [Open design folder](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/hero-desktop.png" width="560" alt="YUZU Sparkling Citrus desktop hero" /> | <img src="./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/hero-mobile.png" width="165" alt="YUZU Sparkling Citrus mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![YUZU Sparkling Citrus full desktop](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/full-desktop.png)
+
+</details>
+
 ---
 
 ## Local Preview
@@ -1066,7 +1081,6 @@ Template-twin and alternate-palette recreations live on the `similar-designs` br
 | :--- | :--- | :--- |
 | `creatoragency_lagoonblue+cloudwhite+bubblegumpink` | UPFLUENCE (`creatoragency_skyblue+cloudywhite+amberred`) | Lagoon Blue, Cloud White, Bubblegum Pink |
 | `motionstudio_verminred+snowywhite+citrusyellow` | Kinetic (`motionstudio_tangerineorange+white+acidlime`) | Vermin Red, Snowy White, Citrus Yellow |
-| `sparklingbeverage_mandarinorange+forestgreen+crestyellow` | Poster wave template (`skiresort_babyblue+indigonavy+bumblebeeyellow`) | Mandarin Orange, Forest Green, Crest Yellow |
 
 ## Rules and Conventions
 
