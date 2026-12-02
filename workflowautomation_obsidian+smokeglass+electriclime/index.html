@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090C08">
+  <meta name="description" content="Relay routes automated handoffs between 240 apps and requests human approval only when thresholds trigger.">
+  <title>Relay — The handoffs run themselves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Relay home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3.5 4.5L7 8L3.5 11.5" stroke="#090C08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9 4.5L12.5 8L9 11.5" stroke="#090C08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">Relay</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#product">Product</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#customers">Customers</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-chip" aria-label="System status: all systems normal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>all systems normal</span>
+        </div>
+        <a class="btn btn-lime btn-sm" href="#sandbox">Start free</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas id="hero-ribbon" class="hero-ribbon" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-copy" id="product">
+          <div class="beta-chip">
+            <span class="beta-dot" aria-hidden="true"></span>
+            <span>open beta / 240 apps connected</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            The handoffs run<br><em>themselves.</em>
+          </h1>
+
+          <p class="hero-subhead">
+            Relay runs the steps between your apps and only pings a person when it matters.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-lime" href="#sandbox">Start free</a>
+            <button type="button" class="btn btn-glass" id="open-walkthrough-btn">
+              <span class="play-tri" aria-hidden="true">
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                  <path d="M2.2 1.6L8.2 5L2.2 8.4V1.6Z" fill="currentColor"/>
+                </svg>
+              </span>
+              <span>Watch a build, 2 minutes</span>
+            </button>
+          </div>
+
+          <p class="hero-micro">free for 14 days / no card / no call with sales</p>
+        </div>
+
+        <div class="hero-stage">
+          <div class="dag-card" aria-label="Live workflow preview: Refunds over 5000">
+            <div class="dag-card-header">
+              <span class="dag-title">Refunds over 5000</span>
+              <span class="dag-meta">3 steps / 1 branch</span>
+              <span class="dag-state" id="dag-run-state">running</span>
+            </div>
+
+            <div class="dag-workspace">
+              <div class="dag-toolbar" role="group" aria-label="Canvas controls">
+                <button type="button" class="tool-btn is-active" data-zoom="100" aria-label="Pointer tool and default view" title="Default view">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                    <path d="M2.5 2L9.5 5.4L6.2 6.5L5 9.8L2.5 2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button type="button" class="tool-btn" data-zoom="108" aria-label="Zoom in workflow canvas" title="Zoom in">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                    <path d="M6 2.5V9.5M2.5 6H9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </button>
+                <button type="button" class="tool-btn" data-zoom="94" aria-label="Fit workflow canvas" title="Fit view">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                    <path d="M9.5 6A3.5 3.5 0 1 1 6 2.5M6 2.5L7.6 4.1M6 2.5L4.4 4.1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="dag-zoom-badge" id="dag-zoom-badge">100%</div>
+
+              <div class="dag-canvas" id="dag-canvas">
+                <svg class="dag-wires" viewBox="0 0 540 250" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                  <!-- Refund created (left straddle) -> split point (140, 125) -->
+                  <path id="wire-in" class="dag-wire" d="M 84 125 L 140 125" />
+                  <!-- Upper branch: split -> Amount over 5000 -->
+                  <path id="wire-true" class="dag-wire" d="M 140 125 C 156 125, 152 64, 202 64" />
+                  <!-- Lower branch: split -> Log to warehouse -->
+                  <path id="wire-else" class="dag-wire" d="M 140 125 C 156 125, 152 186, 202 186" />
+                  <!-- Amount over 5000 -> merge circle (392, 125) -->
+                  <path id="wire-cond-out" class="dag-wire" d="M 322 64 C 368 64, 370 125, 392 125" />
+                  <!-- Log to warehouse -> merge circle (392, 125) -->
+                  <path id="wire-log-out" class="dag-wire" d="M 322 186 C 368 186, 370 125, 392 125" />
+                  <!-- Merge circle -> Ask finance -->
+                  <path id="wire-ask-in" class="dag-wire" d="M 399 125 L 432 125" />
+                  <circle cx="140" cy="125" r="2.5" fill="rgba(242, 245, 238, 0.45)" />
+                  <circle cx="392" cy="125" r="7" fill="#121810" stroke="rgba(242, 245, 238, 0.36)" stroke-width="1.25" />
+                </svg>
+
+                <div class="dag-node dag-node--trigger" id="node-trigger" data-step="0">
+                  <span class="dag-node-title">Refund created</span>
+                  <span class="dag-node-sub">stripe</span>
+                </div>
+
+                <span class="dag-branch dag-branch--true" id="branch-true">true</span>
+                <span class="dag-branch dag-branch--else" id="branch-else">else</span>
+
+                <div class="dag-node dag-node--cond" id="node-cond" data-step="1">
+                  <span class="dag-node-title">Amount over 5000</span>
+                  <span class="dag-node-sub">condition</span>
+                  <span class="dag-node-dot" aria-hidden="true"></span>
+                </div>
+
+                <div class="dag-node dag-node--log" id="node-log" data-step="2">
+                  <span class="dag-node-title">Log to warehouse</span>
+                  <span class="dag-node-sub">postgres</span>
+                </div>
+
+                <div class="dag-node dag-node--ask" id="node-ask" data-step="3">
+                  <span class="dag-node-title">Ask finance</span>
+                  <span class="dag-node-sub">waiting on a yes</span>
+                </div>
+
+                <div class="dag-wait-chip" id="dag-wait-chip">+ 26 min</div>
+              </div>
+            </div>
+
+            <div class="dag-runs">
+              <div class="dag-runs-head">
+                <span class="dag-runs-label">last runs</span>
+                <button type="button" class="btn-run-test" id="run-test-btn">
+                  <span class="run-test-dot" aria-hidden="true"></span>
+                  <span>Run test</span>
+                </button>
+              </div>
+              <ul class="dag-runs-list" id="dag-runs-list" aria-live="polite">
+                <li>
+                  <span class="run-dot" aria-hidden="true"></span>
+                  <span class="run-time">00:41:02</span>
+                  <span class="run-name">refunds over 5000</span>
+                  <span class="run-dur">129 ms</span>
+                </li>
+                <li>
+                  <span class="run-dot" aria-hidden="true"></span>
+                  <span class="run-time">00:38:57</span>
+                  <span class="run-name">weekly export</span>
+                  <span class="run-dur">2.1 s</span>
+                </li>
+                <li>
+                  <span class="run-dot" aria-hidden="true"></span>
+                  <span class="run-time">00:31:14</span>
+                  <span class="run-name">invoice reminder</span>
+                  <span class="run-dur">410 ms</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--routes" id="how-it-works" aria-labelledby="routes-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / How Relay Routes Work</span>
+          <h2 id="routes-heading" class="section-title">Deterministic routing with human gates only at the edge</h2>
+          <p class="section-lead">Every webhook event enters a typed graph. Branches evaluate in milliseconds, database writes stay idempotent, and approvals pause execution until a real decision arrives.</p>
+        </div>
+
+        <div class="routes-layout reveal">
+          <div class="routes-blueprints" role="tablist" aria-label="Workflow routing blueprints">
+            <button type="button" class="blueprint-tab is-active" role="tab" aria-selected="true" aria-controls="route-preview-panel" data-template="refunds">
+              <span class="bp-code">01</span>
+              <span class="bp-body">
+                <span class="bp-title">Refund escalation</span>
+                <span class="bp-desc">Logs every Stripe refund to Postgres and halts payouts above 5000 for Slack sign-off.</span>
+              </span>
+              <span class="bp-meta">129 ms avg</span>
+            </button>
+
+            <button type="button" class="blueprint-tab" role="tab" aria-selected="false" aria-controls="route-preview-panel" data-template="onboarding">
+              <span class="bp-code">02</span>
+              <span class="bp-body">
+                <span class="bp-title">Customer onboarding</span>
+                <span class="bp-desc">Provisions Linear workspace, syncs HubSpot owner, and flags enterprise domains for review.</span>
+              </span>
+              <span class="bp-meta">310 ms avg</span>
+            </button>
+
+            <button type="button" class="blueprint-tab" role="tab" aria-selected="false" aria-controls="route-preview-panel" data-template="payout">
+              <span class="bp-code">03</span>
+              <span class="bp-body">
+                <span class="bp-title">Failed payout recovery</span>
+                <span class="bp-desc">Retries transient bank codes twice before opening a PagerDuty ticket with full payload context.</span>
+              </span>
+              <span class="bp-meta">84 ms avg</span>
+            </button>
+          </div>
+
+          <div class="route-preview glass-panel" id="route-preview-panel" role="tabpanel" aria-live="polite">
+            <div class="preview-bar">
+              <span class="preview-name" id="preview-title">Refund escalation</span>
+              <span class="preview-badge" id="preview-trigger-source">stripe.charge.refunded</span>
+            </div>
+
+            <div class="preview-graph">
+              <div class="preview-step">
+                <span class="step-tag">trigger</span>
+                <strong id="preview-step-1-title">Refund created</strong>
+                <span class="step-sub" id="preview-step-1-sub">stripe webhook · verified signature</span>
+              </div>
+              <div class="preview-connector" aria-hidden="true"></div>
+              <div class="preview-branch-grid">
+                <div class="preview-step preview-step--accent">
+                  <span class="step-tag" id="preview-branch-a-tag">if true</span>
+                  <strong id="preview-step-2-title">Amount over 5000</strong>
+                  <span class="step-sub" id="preview-step-2-sub">pause &amp; ping #finance-ops</span>
+                </div>
+                <div class="preview-step">
+                  <span class="step-tag" id="preview-branch-b-tag">else</span>
+                  <strong id="preview-step-3-title">Log to warehouse</strong>
+                  <span class="step-sub" id="preview-step-3-sub">postgres.audit_refunds</span>
+                </div>
+              </div>
+              <div class="preview-connector" aria-hidden="true"></div>
+              <div class="preview-step preview-step--output">
+                <span class="step-tag">outcome</span>
+                <strong id="preview-step-4-title">Ask finance</strong>
+                <span class="step-sub" id="preview-step-4-sub">thread locked · 26 min median SLA</span>
+              </div>
+            </div>
+
+            <div class="preview-foot">
+              <span class="preview-metric" id="preview-sla">Idempotency key: event_id + step_hash</span>
+              <a class="preview-link" href="#sandbox">Load in sandbox</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--telemetry" id="customers" aria-labelledby="telemetry-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / Production Telemetry</span>
+          <h2 id="telemetry-heading" class="section-title">Measured across 48 million weekly handoffs</h2>
+          <p class="section-lead">Numbers recorded from production worker clusters over the trailing 90-day window. Every retry uses exponential backoff with dead-letter replay.</p>
+        </div>
+
+        <dl class="metrics-ledger reveal">
+          <div class="metric-cell">
+            <dt>Median branch hop</dt>
+            <dd class="metric-val metric-val--lime">129 ms</dd>
+            <dd class="metric-note">p95 under 340 ms across regions</dd>
+          </div>
+          <div class="metric-cell">
+            <dt>Webhook delivery SLA</dt>
+            <dd class="metric-val">99.98%</dd>
+            <dd class="metric-note">at-least-once with dedup keys</dd>
+          </div>
+          <div class="metric-cell">
+            <dt>Connected apps</dt>
+            <dd class="metric-val">240</dd>
+            <dd class="metric-note">typed schemas and OAuth refresh</dd>
+          </div>
+          <div class="metric-cell">
+            <dt>Silent drops on retry</dt>
+            <dd class="metric-val">0</dd>
+            <dd class="metric-note">full JSON trace kept 30 days</dd>
+          </div>
+        </dl>
+
+        <div class="cases-grid reveal">
+          <article class="case-card glass-panel">
+            <div class="case-top">
+              <span class="case-company">Northstar Freight</span>
+              <span class="case-tag">logistics</span>
+            </div>
+            <h3 class="case-headline">Cut customs exception triage from 42 minutes to 4 minutes</h3>
+            <p class="case-copy">Bills of lading from NetSuite route through OCR verification and only alert brokers when HS codes fail checksum validation.</p>
+            <div class="case-stat">
+              <span>18,400 routes / week</span>
+              <span>94% auto-cleared</span>
+            </div>
+          </article>
+
+          <article class="case-card glass-panel">
+            <div class="case-top">
+              <span class="case-company">Kestrel Billing</span>
+              <span class="case-tag">fintech</span>
+            </div>
+            <h3 class="case-headline">Replaced 1,200 lines of brittle cron glue with 6 Relay graphs</h3>
+            <p class="case-copy">High-value Stripe refunds pause automatically until a finance lead replies inside Slack, then write the signed receipt to Postgres.</p>
+            <div class="case-stat">
+              <span>129 ms median hop</span>
+              <span>0 missed approvals</span>
+            </div>
+          </article>
+
+          <article class="case-card glass-panel">
+            <div class="case-top">
+              <span class="case-company">Verve Health</span>
+              <span class="case-tag">operations</span>
+            </div>
+            <h3 class="case-headline">Unified clinician credential checks across 14 state registries</h3>
+            <p class="case-copy">Expiring licenses open Linear tasks 30 days ahead and freeze shift scheduling only when renewal proof stays missing at day 7.</p>
+            <div class="case-stat">
+              <span>3,900 clinicians</span>
+              <span>100% audit trail</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="pricing-header reveal">
+          <div class="section-head">
+            <span class="section-index">03 / Transparent Pricing &amp; Sandbox</span>
+            <h2 id="pricing-heading" class="section-title">Start in minutes. Scale by execution volume</h2>
+            <p class="section-lead">Every plan includes all 240 connectors, conditional branching, human-in-the-loop pause gates, and 30-day execution traces.</p>
+          </div>
+
+          <div class="billing-toggle" role="group" aria-label="Billing interval">
+            <button type="button" class="toggle-btn is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" class="toggle-btn" data-billing="annual" aria-pressed="false">Annual <span class="save-badge">save 20%</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <article class="plan-card glass-panel">
+            <div class="plan-head">
+              <span class="plan-name">Starter</span>
+              <span class="plan-badge">14-day trial</span>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="0" data-annual="0">$0</span>
+              <span class="price-unit">/ month</span>
+            </div>
+            <p class="plan-summary">For solo builders testing webhook chains and approval steps.</p>
+            <ul class="plan-list">
+              <li>5,000 steps / month</li>
+              <li>5 active workflows</li>
+              <li>7-day trace retention</li>
+            </ul>
+            <a class="btn btn-glass btn-full" href="#sandbox" data-select-plan="Starter">Select Starter</a>
+          </article>
+
+          <article class="plan-card plan-card--featured glass-panel">
+            <div class="plan-head">
+              <span class="plan-name">Team</span>
+              <span class="plan-badge plan-badge--lime">most deployed</span>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="49" data-annual="39">$49</span>
+              <span class="price-unit">/ month</span>
+            </div>
+            <p class="plan-summary">For product and finance teams running daily production handoffs.</p>
+            <ul class="plan-list">
+              <li>100,000 steps / month</li>
+              <li>Unlimited branches &amp; Slack gates</li>
+              <li>30-day trace retention</li>
+            </ul>
+            <a class="btn btn-lime btn-full" href="#sandbox" data-select-plan="Team">Start free with Team</a>
+          </article>
+
+          <article class="plan-card glass-panel">
+            <div class="plan-head">
+              <span class="plan-name">Scale</span>
+              <span class="plan-badge">dedicated worker</span>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="189" data-annual="149">$189</span>
+              <span class="price-unit">/ month</span>
+            </div>
+            <p class="plan-summary">For high-throughput pipelines requiring SOC2 logs and custom SLAs.</p>
+            <ul class="plan-list">
+              <li>1,000,000 steps / month</li>
+              <li>SAML SSO &amp; role permissions</li>
+              <li>90-day audit stream export</li>
+            </ul>
+            <a class="btn btn-glass btn-full" href="#sandbox" data-select-plan="Scale">Select Scale</a>
+          </article>
+        </div>
+
+        <div class="sandbox-panel glass-panel reveal" id="sandbox">
+          <div class="sandbox-copy">
+            <span class="section-index">Instant Sandbox</span>
+            <h3 class="sandbox-title">Provision an isolated Relay workspace</h3>
+            <p class="sandbox-desc">Pre-loaded with the Refunds over 5000 blueprint and mock Stripe + Postgres fixtures. No credit card required.</p>
+            <dl class="sandbox-specs">
+              <div>
+                <dt>Region</dt>
+                <dd>us-east-1 / eu-central-1</dd>
+              </div>
+              <div>
+                <dt>Runtime</dt>
+                <dd>isolated V8 worker</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="sandbox-form-wrap">
+            <form id="sandbox-form" class="sandbox-form" novalidate>
+              <div class="field">
+                <label for="work-email">Work email</label>
+                <input id="work-email" name="email" type="email" autocomplete="email" placeholder="alex@company.com" required>
+                <span class="field-error" id="email-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="workspace-name">Workspace slug</label>
+                  <input id="workspace-name" name="workspace" type="text" placeholder="kestrel-ops" required>
+                  <span class="field-error" id="workspace-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="primary-source">First trigger source</label>
+                  <select id="primary-source" name="source">
+                    <option value="stripe">Stripe webhooks</option>
+                    <option value="postgres">Postgres row events</option>
+                    <option value="linear">Linear issue updates</option>
+                    <option value="slack">Slack slash commands</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <span class="form-note" id="selected-plan-note">Plan: Team (14-day free trial)</span>
+                <button type="submit" class="btn btn-lime">Create workspace</button>
+              </div>
+            </form>
+
+            <div class="sandbox-confirmation" id="sandbox-confirmation" hidden aria-live="polite">
+              <div class="confirm-head">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>sandbox provisioned</span>
+              </div>
+              <h4 class="confirm-title" id="confirm-title">Workspace ready</h4>
+              <p class="confirm-body" id="confirm-body"></p>
+              <div class="confirm-actions">
+                <button type="button" class="btn btn-glass btn-sm" id="reset-sandbox-btn">Configure another workspace</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-meta">
+        <div class="footer-col">
+          <span class="footer-label">Relay Inc.</span>
+          <span class="footer-copy">Deterministic app routing and human approval gates.</span>
+        </div>
+        <div class="footer-links">
+          <a href="#product">Product</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#customers">Customers</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div class="footer-status">
+          <span>status: 99.98% uptime</span>
+          <span>docs / v2.4</span>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">Relay</div>
+    </div>
+  </footer>
+
+  <!-- 2-minute build walkthrough modal -->
+  <div class="modal-backdrop" id="build-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog glass-panel">
+      <div class="modal-head">
+        <div>
+          <span class="section-index">2-minute build walkthrough</span>
+          <h2 id="modal-title" class="modal-title">Building Refunds over 5000 from scratch</h2>
+        </div>
+        <button type="button" class="modal-close" id="close-modal-btn" aria-label="Close walkthrough modal">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-player">
+        <div class="player-screen">
+          <div class="player-hud">
+            <span class="player-tag" id="player-chapter-tag">00:00 · Stripe trigger</span>
+            <span class="player-clock" id="player-clock">00:00 / 02:00</span>
+          </div>
+          <p class="player-caption" id="player-caption">Connect a signed Stripe webhook listener and inspect the live JSON payload schema in 18 seconds.</p>
+          <div class="player-progress-track">
+            <div class="player-progress-fill" id="player-progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="player-controls">
+          <button type="button" class="btn btn-lime btn-sm" id="player-toggle-btn">Play preview</button>
+          <div class="chapter-pills" role="group" aria-label="Walkthrough chapters">
+            <button type="button" class="chapter-btn is-active" data-chapter="0">00:00 Trigger</button>
+            <button type="button" class="chapter-btn" data-chapter="1">00:34 Condition</button>
+            <button type="button" class="chapter-btn" data-chapter="2">01:12 Slack gate</button>
+            <button type="button" class="chapter-btn" data-chapter="3">01:48 Deploy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./ribbon.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
