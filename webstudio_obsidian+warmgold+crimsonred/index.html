@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FROMZER(O) — Identity, Art Direction, and Interactive Web</title>
+    <meta
+      name="description"
+      content="FROMZER(O) is a design and interactive web studio crafting brand identities, spatial systems, and bespoke digital experiences."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a class="brand-mark" href="#hero" aria-label="FROMZER(O) home">FROMZER(O)</a>
+
+        <div class="topbar-actions">
+          <nav class="topbar-nav" aria-label="Primary navigation">
+            <a class="nav-link" href="#work">Work</a>
+            <a class="nav-link" href="#exhibitions">Exhibitions</a>
+            <a class="nav-link" href="#exhibitions">Stories</a>
+          </nav>
+          <a class="topbar-cta" href="#brief">Start a project</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="hero" aria-labelledby="hero-heading">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img
+            class="hero-valley"
+            src="./assets/fromzero-valley.jpg"
+            alt=""
+            width="1600"
+            height="900"
+            decoding="sync"
+            fetchpriority="high"
+          />
+          <div class="hero-scrim"></div>
+          <div class="hero-storm-glow"></div>
+
+          <div class="hero-logs">
+            <pre class="build-log build-log--tl"><code>$ npm run build
+&gt; main build
+linting and checking types
+<span class="log-highlight">✓ compiled successfully</span>
+✓ 11 pages generated
+ready in 3.1s</code></pre>
+
+            <pre class="build-log build-log--tc"><code>const iris = createShader({
+  refraction: 1.42,
+  rainDensity: 0.24,
+  damping: 0.08
+});</code></pre>
+
+            <pre class="build-log build-log--tr"><code>$ vite build
+vite v5.3.0 building for prod...
+transforming modules...
+<span class="log-highlight">✓ 630 modules transformed</span>
+dist/index.html   1.2 kB
+dist/assets/app.js 42.6 kB
+✓ built in 2.43s</code></pre>
+
+            <pre class="build-log build-log--bl"><code>const viewport = document.querySelector(".eye-frame");
+viewport.setAttribute("data-state", "watching");</code></pre>
+          </div>
+        </div>
+
+        <div class="hero-shell">
+          <div class="hero-centerpiece">
+            <div class="eye-frame" id="eye-frame">
+              <img
+                class="eye-photo"
+                id="eye-photo"
+                src="./assets/fromzero-eye.jpg"
+                alt="Close-up human eye inside a glowing crimson rain-streaked frame"
+                width="800"
+                height="800"
+                decoding="sync"
+                fetchpriority="high"
+              />
+              <canvas
+                class="rain-canvas"
+                id="rain-canvas"
+                width="240"
+                height="240"
+                aria-hidden="true"
+              ></canvas>
+            </div>
+          </div>
+
+          <div class="hero-bottom">
+            <div class="hero-left">
+              <p class="hero-eyebrow">A STUDIO FOR BRANDS THAT MOVE</p>
+              <div class="hero-rule" aria-hidden="true"></div>
+              <h1 class="hero-title" id="hero-heading">
+                <span>WE MAKE THE WEB</span>
+                <span>LOOK BACK</span>
+              </h1>
+            </div>
+
+            <div class="hero-right">
+              <div class="hero-rule" aria-hidden="true"></div>
+              <p class="hero-lead">
+                Identity, art direction, and interactive web.<br />
+                AI is the brush — the vision stays human.
+              </p>
+              <a class="hero-cta" href="#brief">
+                <span class="hero-cta-label">Start a project</span>
+                <span class="hero-cta-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none">
+                    <path
+                      d="M5.5 3.5L10.5 8L5.5 12.5"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter chapter--works" id="work" aria-labelledby="works-heading">
+        <div class="section-shell">
+          <div class="section-head reveal">
+            <div class="section-head-copy">
+              <p class="section-kicker">01 / Selected Works</p>
+              <h2 class="section-title" id="works-heading">
+                Systems built to hold attention
+              </h2>
+            </div>
+
+            <div class="work-filters" role="tablist" aria-label="Filter selected works">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-filter="all"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="Identity"
+              >
+                Identity
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="Interactive"
+              >
+                Interactive
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="Exhibition"
+              >
+                Exhibition
+              </button>
+            </div>
+          </div>
+
+          <div class="works-grid" id="works-grid">
+            <article class="work-card reveal delay-1" data-category="Identity">
+              <div class="work-card-meta">
+                <span class="work-index">01</span>
+                <span class="work-tag">Identity</span>
+                <span class="work-year">2025</span>
+              </div>
+              <h3 class="work-name">Monolith Press</h3>
+              <p class="work-summary">
+                Editorial identity, specimen typography, and archival print catalog for an
+                independent architectural publisher in Zurich.
+              </p>
+              <dl class="work-specs">
+                <div class="spec-pair">
+                  <dt>Scope</dt>
+                  <dd>Type + Print + Web</dd>
+                </div>
+                <div class="spec-pair">
+                  <dt>Result</dt>
+                  <dd>+64% edition pre-orders</dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                class="work-open"
+                data-project="monolith-press"
+                aria-label="Inspect Monolith Press case study"
+              >
+                <span>Read notes</span>
+                <span class="work-open-arrow" aria-hidden="true">-&gt;</span>
+              </button>
+            </article>
+
+            <article class="work-card reveal delay-2" data-category="Interactive">
+              <div class="work-card-meta">
+                <span class="work-index">02</span>
+                <span class="work-tag">Interactive</span>
+                <span class="work-year">2025</span>
+              </div>
+              <h3 class="work-name">Kuroda Sound</h3>
+              <p class="work-summary">
+                Spatial WebAudio instrument archive and real-time acoustic field map for
+                Tokyo sound designer Kenji Kuroda.
+              </p>
+              <dl class="work-specs">
+                <div class="spec-pair">
+                  <dt>Scope</dt>
+                  <dd>WebAudio + GLSL + UI</dd>
+                </div>
+                <div class="spec-pair">
+                  <dt>Result</dt>
+                  <dd>60fps mobile synthesis</dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                class="work-open"
+                data-project="kuroda-sound"
+                aria-label="Inspect Kuroda Sound case study"
+              >
+                <span>Read notes</span>
+                <span class="work-open-arrow" aria-hidden="true">-&gt;</span>
+              </button>
+            </article>
+
+            <article class="work-card reveal delay-3" data-category="Exhibition">
+              <div class="work-card-meta">
+                <span class="work-index">03</span>
+                <span class="work-tag">Exhibition</span>
+                <span class="work-year">2024</span>
+              </div>
+              <h3 class="work-name">Nocturne Pavilion</h3>
+              <p class="work-summary">
+                Motion-tracked entrance facade and bilingual digital companion for a late-night
+                light architecture residency.
+              </p>
+              <dl class="work-specs">
+                <div class="spec-pair">
+                  <dt>Scope</dt>
+                  <dd>Installation + Companion</dd>
+                </div>
+                <div class="spec-pair">
+                  <dt>Result</dt>
+                  <dd>18,400 gallery visitors</dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                class="work-open"
+                data-project="nocturne-pavilion"
+                aria-label="Inspect Nocturne Pavilion case study"
+              >
+                <span>Read notes</span>
+                <span class="work-open-arrow" aria-hidden="true">-&gt;</span>
+              </button>
+            </article>
+
+            <article class="work-card reveal delay-4" data-category="Interactive">
+              <div class="work-card-meta">
+                <span class="work-index">04</span>
+                <span class="work-tag">Interactive</span>
+                <span class="work-year">2024</span>
+              </div>
+              <h3 class="work-name">Vesper Labs</h3>
+              <p class="work-summary">
+                Browser-native shader workbench and product launch site built around live
+                frame-time telemetry rather than static renders.
+              </p>
+              <dl class="work-specs">
+                <div class="spec-pair">
+                  <dt>Scope</dt>
+                  <dd>Product UI + Shaders</dd>
+                </div>
+                <div class="spec-pair">
+                  <dt>Result</dt>
+                  <dd>4.8 min median session</dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                class="work-open"
+                data-project="vesper-labs"
+                aria-label="Inspect Vesper Labs case study"
+              >
+                <span>Read notes</span>
+                <span class="work-open-arrow" aria-hidden="true">-&gt;</span>
+              </button>
+            </article>
+          </div>
+
+          <div class="works-empty" id="works-empty" hidden>
+            <p class="works-empty-code">00</p>
+            <p class="works-empty-text">No works match that discipline filter.</p>
+            <button type="button" class="filter-reset" id="works-reset">Show all works</button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="chapter chapter--exhibitions"
+        id="exhibitions"
+        aria-labelledby="exhibitions-heading"
+      >
+        <div class="section-shell">
+          <div class="section-head reveal">
+            <div class="section-head-copy">
+              <p class="section-kicker section-kicker--paper">02 / Exhibitions &amp; Stories</p>
+              <h2 class="section-title section-title--paper" id="exhibitions-heading">
+                Installed rooms and field essays
+              </h2>
+            </div>
+            <p class="section-intro section-intro--paper">
+              Four physical commissions and studio dispatches examining reactive typography,
+              camera-tracked optics, and human direction alongside generative tools.
+            </p>
+          </div>
+
+          <div class="ledger" role="list">
+            <article class="ledger-row reveal delay-1" role="listitem">
+              <div class="ledger-year">
+                <span class="ledger-num">01</span>
+                <time datetime="2026">2026</time>
+              </div>
+              <div class="ledger-title-col">
+                <h3 class="ledger-title">After the Prompt: Why Restraint Wins</h3>
+                <p class="ledger-note">
+                  Essay on keeping editorial pacing and negative space when generative tools
+                  flood teams with variations.
+                </p>
+              </div>
+              <div class="ledger-venue">
+                <span class="ledger-label">Venue</span>
+                <span>Kunsthalle Basel · Basel</span>
+              </div>
+              <div class="ledger-spec">
+                <span class="ledger-label">Format</span>
+                <span>Print monograph, 48 pp.</span>
+              </div>
+            </article>
+
+            <article class="ledger-row reveal delay-2" role="listitem">
+              <div class="ledger-year">
+                <span class="ledger-num">02</span>
+                <time datetime="2025">2025</time>
+              </div>
+              <div class="ledger-title-col">
+                <h3 class="ledger-title">Glass That Remembers Rain</h3>
+                <p class="ledger-note">
+                  Real-time rain refraction study translating street humidity sensors into
+                  60fps WebGL lens distortion.
+                </p>
+              </div>
+              <div class="ledger-venue">
+                <span class="ledger-label">Venue</span>
+                <span>NTT ICC · Tokyo</span>
+              </div>
+              <div class="ledger-spec">
+                <span class="ledger-label">Format</span>
+                <span>6-channel LED monolith</span>
+              </div>
+            </article>
+
+            <article class="ledger-row reveal delay-3" role="listitem">
+              <div class="ledger-year">
+                <span class="ledger-num">03</span>
+                <time datetime="2025">2025</time>
+              </div>
+              <div class="ledger-title-col">
+                <h3 class="ledger-title">Gaze Tracking Without Surveillance</h3>
+                <p class="ledger-note">
+                  Local pointer and camera-free parallax patterns for expressive hero frames
+                  with zero biometric storage.
+                </p>
+              </div>
+              <div class="ledger-venue">
+                <span class="ledger-label">Venue</span>
+                <span>Barbican Curve · London</span>
+              </div>
+              <div class="ledger-spec">
+                <span class="ledger-label">Format</span>
+                <span>Interactive installation</span>
+              </div>
+            </article>
+
+            <article class="ledger-row reveal delay-4" role="listitem">
+              <div class="ledger-year">
+                <span class="ledger-num">04</span>
+                <time datetime="2024">2024</time>
+              </div>
+              <div class="ledger-title-col">
+                <h3 class="ledger-title">Obsidian Signal</h3>
+                <p class="ledger-note">
+                  Retrospective pairing archival Swiss grotesks with live terminal build logs
+                  across three gallery walls.
+                </p>
+              </div>
+              <div class="ledger-venue">
+                <span class="ledger-label">Venue</span>
+                <span>Ars Electronica · Linz</span>
+              </div>
+              <div class="ledger-spec">
+                <span class="ledger-label">Format</span>
+                <span>3200px projection array</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter chapter--brief" id="brief" aria-labelledby="brief-heading">
+        <div class="section-shell">
+          <div class="brief-layout">
+            <div class="brief-intro reveal">
+              <p class="section-kicker">03 / Start a Project</p>
+              <h2 class="section-title" id="brief-heading">
+                Bring us a brief worth staring at
+              </h2>
+              <p class="brief-copy">
+                We take four commissions per quarter across brand identity, art direction, and
+                bespoke interactive web engineering. Drafts persist locally in your browser
+                while you scope the work.
+              </p>
+
+              <dl class="brief-telemetry">
+                <div class="telemetry-item">
+                  <dt>Response window</dt>
+                  <dd>48 hours</dd>
+                </div>
+                <div class="telemetry-item">
+                  <dt>Next open slot</dt>
+                  <dd>Q1 2027</dd>
+                </div>
+                <div class="telemetry-item">
+                  <dt>Studios</dt>
+                  <dd>Zurich · Tokyo</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="brief-panel reveal delay-2">
+              <form class="brief-form" id="brief-form" novalidate>
+                <div class="form-group">
+                  <span class="form-label" id="disciplines-label">01 · Select disciplines</span>
+                  <div
+                    class="chip-group"
+                    role="group"
+                    aria-labelledby="disciplines-label"
+                  >
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      data-discipline="Brand Identity"
+                      aria-pressed="false"
+                    >
+                      Brand Identity
+                    </button>
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      data-discipline="Art Direction"
+                      aria-pressed="false"
+                    >
+                      Art Direction
+                    </button>
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      data-discipline="Interactive Web"
+                      aria-pressed="false"
+                    >
+                      Interactive Web
+                    </button>
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      data-discipline="Exhibition System"
+                      aria-pressed="false"
+                    >
+                      Exhibition System
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <span class="form-label" id="budget-label">02 · Budget scope</span>
+                  <div class="budget-group" role="radiogroup" aria-labelledby="budget-label">
+                    <button
+                      type="button"
+                      class="budget-btn"
+                      role="radio"
+                      aria-checked="false"
+                      data-budget="$25k – $45k"
+                    >
+                      $25k – $45k
+                    </button>
+                    <button
+                      type="button"
+                      class="budget-btn"
+                      role="radio"
+                      aria-checked="false"
+                      data-budget="$45k – $80k"
+                    >
+                      $45k – $80k
+                    </button>
+                    <button
+                      type="button"
+                      class="budget-btn"
+                      role="radio"
+                      aria-checked="false"
+                      data-budget="$80k+"
+                    >
+                      $80k+
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="brief-email">03 · Work email</label>
+                    <input
+                      class="form-input"
+                      id="brief-email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="name@company.example"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="brief-timeline">04 · Target launch</label>
+                    <input
+                      class="form-input"
+                      id="brief-timeline"
+                      name="timeline"
+                      type="text"
+                      placeholder="e.g. March 2027 (8 weeks)"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="brief-notes">05 · Project context</label>
+                  <textarea
+                    class="form-textarea"
+                    id="brief-notes"
+                    name="notes"
+                    rows="3"
+                    placeholder="What are we making, and what must it achieve?"
+                  ></textarea>
+                </div>
+
+                <p class="form-error" id="form-error" role="alert" aria-live="polite" hidden></p>
+
+                <div class="form-actions">
+                  <button type="submit" class="submit-btn">
+                    <span>Transmit brief</span>
+                    <span class="submit-arrow" aria-hidden="true">&gt;</span>
+                  </button>
+                  <span class="draft-status" id="draft-status" aria-live="polite">
+                    Draft saved locally
+                  </span>
+                </div>
+              </form>
+
+              <div class="brief-confirmation" id="brief-confirmation" hidden>
+                <p class="confirm-kicker">Transmission logged</p>
+                <h3 class="confirm-title">We received your project brief</h3>
+                <p class="confirm-summary" id="confirm-summary"></p>
+                <button type="button" class="reset-brief-btn" id="reset-brief-btn">
+                  Start another brief
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell">
+        <div class="footer-meta">
+          <div class="footer-col">
+            <span class="footer-label">Studio</span>
+            <a class="footer-link" href="mailto:studio@fromzero.example">studio@fromzero.example</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-label">Chapters</span>
+            <div class="footer-links">
+              <a class="footer-link" href="#work">Work</a>
+              <a class="footer-link" href="#exhibitions">Exhibitions</a>
+              <a class="footer-link" href="#brief">Start a project</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <span class="footer-label">Presence</span>
+            <span class="footer-text">Zurich · Tokyo · Remote</span>
+          </div>
+          <div class="footer-col footer-col--right">
+            <span class="footer-label">Edition</span>
+            <span class="footer-text">FROMZER(O) © 2026</span>
+          </div>
+        </div>
+
+        <div class="footer-wordmark-wrap" aria-hidden="true">
+          <p class="footer-wordmark">FROMZER(O)</p>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <span class="modal-kicker" id="modal-kicker">01 / Identity</span>
+          <button
+            type="button"
+            class="modal-close"
+            id="modal-close"
+            aria-label="Close case study notes"
+          >
+            Close
+          </button>
+        </div>
+
+        <h3 class="modal-title" id="modal-title">Monolith Press</h3>
+        <p class="modal-overview" id="modal-overview"></p>
+
+        <div class="modal-section">
+          <h4 class="modal-subhead">Art direction notes</h4>
+          <p class="modal-body" id="modal-direction"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4 class="modal-subhead">Technical stack</h4>
+          <ul class="modal-stack" id="modal-stack"></ul>
+        </div>
+
+        <dl class="modal-metrics" id="modal-metrics"></dl>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
