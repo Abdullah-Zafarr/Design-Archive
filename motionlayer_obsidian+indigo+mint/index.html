@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vesper — Motion Layer &amp; Optical Interface</title>
+  <meta
+    name="description"
+    content="Vesper is a rendering and interaction layer that reads pointer, scroll, and dwell presence to drive responsive 60 fps motion."
+  />
+  <meta name="theme-color" content="#030508" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23030508'/%3E%3Cg stroke='%2352F2C8' stroke-width='2.2' stroke-linecap='round'%3E%3Cline x1='16' y1='6' x2='16' y2='26'/%3E%3Cline x1='6' y1='16' x2='26' y2='16'/%3E%3Cline x1='9' y1='9' x2='23' y2='23'/%3E%3Cline x1='23' y1='9' x2='9' y2='23'/%3E%3C/g%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-pill">
+      <a href="#hero" class="brand" aria-label="Vesper home">
+        <svg class="brand-star" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2.5V21.5M2.5 12H21.5M5.28 5.28L18.72 18.72M18.72 5.28L5.28 18.72" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <span class="brand-name">Vesper</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#works" class="nav-link">Works</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-contact btn-interactive">
+          <span>Contact Us</span>
+          <span class="nav-dot" aria-hidden="true"></span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="drawer-nav" aria-label="Mobile navigation">
+        <a href="#hero" class="drawer-link">Home</a>
+        <a href="#services" class="drawer-link">Services</a>
+        <a href="#works" class="drawer-link">Works</a>
+        <a href="#about" class="drawer-link">About</a>
+        <a href="#contact" class="drawer-cta">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO STAGE -->
+    <section class="hero" id="hero" aria-label="Vesper hero stage">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="glow-top-left"></div>
+        <div class="glow-center-indigo"></div>
+        <div class="glow-bottom-cyan"></div>
+      </div>
+
+      <canvas id="vesper-torus" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <div class="hero-top">
+          <h1 class="hero-title">Motion instead<br />of chrome</h1>
+        </div>
+
+        <div class="hero-lower">
+          <div class="hero-hairline">
+            <p class="hero-mono-copy">
+              IT READS YOUR PRESENCE — POINTER, SCROLL,<br />
+              DWELL — AND IT ANSWERS IN MOTION.
+            </p>
+            <p class="hero-body-copy">
+              A rendering and interaction layer that turns your presence into motion, tuned to feel alive under every pointer.
+            </p>
+          </div>
+
+          <div class="hero-bottom-bar">
+            <ul class="hero-tags" aria-label="System pillars">
+              <li>[ LIVING INTERFACE ]</li>
+              <li aria-hidden="true" class="tag-sep">&middot;</li>
+              <li>[ MOTION LAYER ]</li>
+              <li aria-hidden="true" class="tag-sep">&middot;</li>
+              <li>[ OPTICAL FIELD ]</li>
+            </ul>
+
+            <a href="#contact" class="hero-cta-split btn-interactive">
+              <span class="cta-label">Send Request</span>
+              <span class="cta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2.5V21.5M2.5 12H21.5M5.28 5.28L18.72 18.72M18.72 5.28L5.28 18.72" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / INTERACTIVE PRESENCE BENCH -->
+    <section class="section section--slab" id="services" aria-labelledby="bench-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-index">01 / Interactive Presence Bench</p>
+          <div class="section-title-row">
+            <h2 class="section-title" id="bench-heading">Tune the optical field in real time</h2>
+            <p class="section-lead">
+              Adjust harmonic turbulence, spring damping, and particle density directly on the live torus engine.
+            </p>
+          </div>
+        </div>
+
+        <div class="bench-grid reveal">
+          <div class="bench-panel">
+            <div class="panel-header">
+              <h3 class="panel-title">Field Parameters</h3>
+              <button type="button" class="btn-reset" id="bench-reset">Reset Field</button>
+            </div>
+
+            <div class="control-stack">
+              <div class="control-item">
+                <div class="control-meta">
+                  <label for="ctrl-turbulence" class="control-label">Wave Turbulence</label>
+                  <output for="ctrl-turbulence" id="out-turbulence" class="control-val">1.00</output>
+                </div>
+                <input
+                  type="range"
+                  id="ctrl-turbulence"
+                  class="range-input"
+                  min="0"
+                  max="2"
+                  step="0.05"
+                  value="1.00"
+                />
+              </div>
+
+              <div class="control-item">
+                <div class="control-meta">
+                  <label for="ctrl-damping" class="control-label">Motion Damping</label>
+                  <output for="ctrl-damping" id="out-damping" class="control-val">0.08</output>
+                </div>
+                <input
+                  type="range"
+                  id="ctrl-damping"
+                  class="range-input"
+                  min="0.02"
+                  max="0.25"
+                  step="0.01"
+                  value="0.08"
+                />
+              </div>
+
+              <div class="control-item">
+                <div class="control-meta">
+                  <label for="ctrl-density" class="control-label">Point Density</label>
+                  <output for="ctrl-density" id="out-density" class="control-val">5,000 pts</output>
+                </div>
+                <input
+                  type="range"
+                  id="ctrl-density"
+                  class="range-input"
+                  min="1500"
+                  max="7000"
+                  step="250"
+                  value="5000"
+                />
+              </div>
+
+              <div class="control-item">
+                <span class="control-label" id="palette-group-label">Spectrum Preset</span>
+                <div class="palette-group" role="group" aria-labelledby="palette-group-label">
+                  <button type="button" class="preset-btn is-active" data-palette="mint-indigo" aria-pressed="true">
+                    Mint &rarr; Indigo
+                  </button>
+                  <button type="button" class="preset-btn" data-palette="cyan-cobalt" aria-pressed="false">
+                    Cyan &rarr; Cobalt
+                  </button>
+                  <button type="button" class="preset-btn" data-palette="glacier-violet" aria-pressed="false">
+                    Glacier &rarr; Violet
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bench-panel">
+            <div class="panel-header">
+              <h3 class="panel-title">Presence Telemetry</h3>
+              <span class="telemetry-mode" id="telemetry-mode">60 fps canvas</span>
+            </div>
+
+            <dl class="telemetry-dl">
+              <div class="telemetry-row">
+                <dt>Pointer Vector</dt>
+                <dd id="tel-pointer">+0.000, +0.000</dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Pointer Velocity</dt>
+                <dd id="tel-velocity">0 px/s</dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Scroll Depth</dt>
+                <dd id="tel-scroll">0.0%</dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Dwell Duration</dt>
+                <dd id="tel-dwell">0.0 s</dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Active Particles</dt>
+                <dd id="tel-particles" class="val-accent">5,000 pts</dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Frame Cadence</dt>
+                <dd id="tel-fps">60 fps</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / SELECTED MOTION SYSTEMS -->
+    <section class="section section--void" id="works" aria-labelledby="works-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-index">02 / Selected Motion Systems</p>
+          <div class="section-title-row">
+            <h2 class="section-title" id="works-heading">Four production motion layers</h2>
+            <div class="filter-tabs" role="tablist" aria-label="Filter motion systems">
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="optical">Optical Field</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="hud">Spatial HUD</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="shader">Shader Core</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ledger" id="systems-ledger" role="tabpanel">
+          <article class="ledger-item" data-category="optical">
+            <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="spec-01">
+              <span class="ledger-num">01</span>
+              <span class="ledger-name">Helios Optical Shell</span>
+              <span class="ledger-cat">Optical Field</span>
+              <span class="ledger-metric">1.8 ms/frame</span>
+              <span class="ledger-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="ledger-panel" id="spec-01" hidden>
+              <p class="ledger-summary">
+                Harmonic 5,000-node particle manifold driven by damped pointer proximity and viewport scroll cadence.
+              </p>
+              <dl class="spec-dl">
+                <div>
+                  <dt>Architecture</dt>
+                  <dd>TypedArray 2D perspective projection</dd>
+                </div>
+                <div>
+                  <dt>Input Signals</dt>
+                  <dd>Pointer vector, scroll ratio, dwell</dd>
+                </div>
+                <div>
+                  <dt>Render Budget</dt>
+                  <dd>1.8 ms median on 4K DPR 2</dd>
+                </div>
+                <div>
+                  <dt>Target Stack</dt>
+                  <dd>Zero-dependency HTML5 Canvas</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="ledger-item" data-category="hud">
+            <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="spec-02">
+              <span class="ledger-num">02</span>
+              <span class="ledger-name">Kestrel Pointer Loom</span>
+              <span class="ledger-cat">Spatial HUD</span>
+              <span class="ledger-metric">0.9 ms/frame</span>
+              <span class="ledger-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="ledger-panel" id="spec-02" hidden>
+              <p class="ledger-summary">
+                Critically damped reticle layer coupling 120 Hz cursor telemetry to subtle hairline instrumentation.
+              </p>
+              <dl class="spec-dl">
+                <div>
+                  <dt>Architecture</dt>
+                  <dd>Sub-pixel transform compositor</dd>
+                </div>
+                <div>
+                  <dt>Input Signals</dt>
+                  <dd>Raw pointer events, velocity decay</dd>
+                </div>
+                <div>
+                  <dt>Render Budget</dt>
+                  <dd>0.9 ms on mobile &amp; desktop</dd>
+                </div>
+                <div>
+                  <dt>Target Stack</dt>
+                  <dd>SVG + CSS custom properties</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="ledger-item" data-category="shader">
+            <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="spec-03">
+              <span class="ledger-num">03</span>
+              <span class="ledger-name">Nori Acoustic Torus</span>
+              <span class="ledger-cat">Shader Core</span>
+              <span class="ledger-metric">2.4 ms/frame</span>
+              <span class="ledger-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="ledger-panel" id="spec-03" hidden>
+              <p class="ledger-summary">
+                Multi-harmonic torus geometry modulated by low-band spectral envelopes with depth-sorted luminance falloff.
+              </p>
+              <dl class="spec-dl">
+                <div>
+                  <dt>Architecture</dt>
+                  <dd>4-harmonic parametric surface</dd>
+                </div>
+                <div>
+                  <dt>Input Signals</dt>
+                  <dd>Audio FFT bins, pointer tilt</dd>
+                </div>
+                <div>
+                  <dt>Render Budget</dt>
+                  <dd>2.4 ms sustained at 60 fps</dd>
+                </div>
+                <div>
+                  <dt>Target Stack</dt>
+                  <dd>Canvas 2D / WebAudio bridge</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="ledger-item" data-category="hud">
+            <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="spec-04">
+              <span class="ledger-num">04</span>
+              <span class="ledger-name">Tactile Scroll Ledger</span>
+              <span class="ledger-cat">Spatial HUD</span>
+              <span class="ledger-metric">1.1 ms/frame</span>
+              <span class="ledger-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="ledger-panel" id="spec-04" hidden>
+              <p class="ledger-summary">
+                High-density architectural index preserving strict 60 fps scroll responsiveness without layout thrashing.
+              </p>
+              <dl class="spec-dl">
+                <div>
+                  <dt>Architecture</dt>
+                  <dd>IntersectionObserver + GPU layers</dd>
+                </div>
+                <div>
+                  <dt>Input Signals</dt>
+                  <dd>Scroll velocity, keyboard focus</dd>
+                </div>
+                <div>
+                  <dt>Render Budget</dt>
+                  <dd>1.1 ms across 1,200 DOM nodes</dd>
+                </div>
+                <div>
+                  <dt>Target Stack</dt>
+                  <dd>Vanilla DOM &amp; CSS Grid</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <div class="ledger-empty" id="ledger-empty" hidden>
+          <p>00 matching systems in this view.</p>
+          <button type="button" class="btn-reset" id="ledger-clear-filter">Show all systems</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / ARCHITECTURE SPEC STRIP -->
+    <section class="about-band" id="about" aria-labelledby="about-heading">
+      <div class="wrap about-inner reveal">
+        <div class="about-copy">
+          <p class="section-index">Architecture &amp; Craft</p>
+          <h2 class="about-title" id="about-heading">Physics over decoration</h2>
+          <p class="about-desc">
+            Vesper replaces static chrome with deterministic field math, minimal dependencies, and explicit reduced-motion fallbacks.
+          </p>
+        </div>
+
+        <dl class="about-dl">
+          <div class="about-stat">
+            <dt>Render Core</dt>
+            <dd>HTML5 2D Canvas</dd>
+          </div>
+          <div class="about-stat">
+            <dt>Damping Curve</dt>
+            <dd>Crit-Damped Lerp</dd>
+          </div>
+          <div class="about-stat">
+            <dt>Frame Budget</dt>
+            <dd>&lt; 2.5 ms/frame</dd>
+          </div>
+          <div class="about-stat">
+            <dt>Reduced Motion</dt>
+            <dd>Static Crisp Frame</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 03 / COMMISSION A MOTION LAYER -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-haze" aria-hidden="true"></div>
+      <div class="wrap contact-grid">
+        <div class="contact-intro reveal">
+          <p class="section-index">03 / Commission a Motion Layer</p>
+          <h2 class="section-title" id="contact-heading">Request a custom motion build</h2>
+          <p class="section-lead">
+            Send your target surface, frame budget, and timeline. Drafts save automatically in your browser.
+          </p>
+
+          <ul class="contact-specs">
+            <li>48-hour interactive prototype delivery</li>
+            <li>Zero external 3D runtime bloat</li>
+            <li>WCAG AA contrast and reduced-motion compliant</li>
+          </ul>
+        </div>
+
+        <div class="contact-panel reveal">
+          <form id="commission-form" class="commission-form" novalidate>
+            <div class="form-row">
+              <div class="field-group">
+                <label for="client-name" class="field-label">Full Name</label>
+                <input
+                  type="text"
+                  id="client-name"
+                  name="name"
+                  class="field-input"
+                  placeholder="Jordan Vance"
+                  autocomplete="name"
+                  required
+                  aria-describedby="err-name"
+                />
+                <span class="field-error" id="err-name" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <label for="client-email" class="field-label">Work Email</label>
+                <input
+                  type="email"
+                  id="client-email"
+                  name="email"
+                  class="field-input"
+                  placeholder="jordan@studio.example"
+                  autocomplete="email"
+                  required
+                  aria-describedby="err-email"
+                />
+                <span class="field-error" id="err-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label for="layer-scope" class="field-label">Layer Scope</label>
+                <select id="layer-scope" name="scope" class="field-input field-select">
+                  <option value="Hero Particle Field">Hero Particle Field</option>
+                  <option value="Interactive Product Bench">Interactive Product Bench</option>
+                  <option value="Full Motion System">Full Motion System</option>
+                  <option value="Performance Audit">Performance Audit</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="target-stack" class="field-label">Target Surface</label>
+                <select id="target-stack" name="stack" class="field-input field-select">
+                  <option value="60 fps Canvas 2D">60 fps Canvas 2D</option>
+                  <option value="120 Hz WebGL">120 Hz WebGL</option>
+                  <option value="SVG + CSS Motion">SVG + CSS Motion</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="project-brief" class="field-label">Project Brief</label>
+              <textarea
+                id="project-brief"
+                name="brief"
+                class="field-input field-textarea"
+                rows="4"
+                placeholder="Describe the focal interaction, viewport constraints, and launch window."
+                required
+                aria-describedby="err-brief"
+              ></textarea>
+              <span class="field-error" id="err-brief" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="hero-cta-split btn-interactive">
+                <span class="cta-label">Send Request</span>
+                <span class="cta-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2.5V21.5M2.5 12H21.5M5.28 5.28L18.72 18.72M18.72 5.28L5.28 18.72" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </button>
+
+              <button type="button" class="btn-reset" id="form-clear-draft">Clear Draft</button>
+              <span class="draft-status" id="draft-status" aria-live="polite"></span>
+            </div>
+          </form>
+
+          <div class="form-confirmation" id="form-confirmation" hidden>
+            <p class="confirm-index">REQUEST LOGGED</p>
+            <h3 class="confirm-title">Motion brief queued for review</h3>
+            <p class="confirm-copy" id="confirm-summary"></p>
+            <dl class="confirm-dl" id="confirm-details"></dl>
+            <button type="button" class="btn-reset" id="form-reset">Submit Another Request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <div class="footer-brand-note">
+          <span>Vesper Motion Layer</span>
+          <span class="footer-sep">&middot;</span>
+          <span>&copy; 2026 Vesper</span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#hero">Home</a>
+          <a href="#services">Services</a>
+          <a href="#works">Works</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <span class="footer-tag">[ LIVING INTERFACE ]</span>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <div class="footer-wordmark">Vesper</div>
+    </div>
+  </footer>
+
+  <script src="./particles.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
