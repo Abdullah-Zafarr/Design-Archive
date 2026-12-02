@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24497C">
+  <meta name="description" content="KUURA is a wood-fired lake sauna and carved ice hole on the shore of Lake Inari, open daily from 16:00 to 23:00.">
+  <title>KUURA — Lake sauna and ice hole, Inari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#protocol">Skip to thermal protocol</a>
+  <div class="sr-only" id="live-announcer" aria-live="polite" aria-atomic="true"></div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-label="KUURA Lake Sauna">
+      <img
+        src="./assets/kuura-hero.jpg"
+        alt="Timber lake sauna glowing with warm amber stove light beside a carved ice hole and wooden ladder under a twilight blue arctic sky"
+        class="hero-media"
+        width="1600"
+        height="900"
+        decoding="sync"
+        fetchpriority="high"
+      >
+      <div class="hero-scrim-top" aria-hidden="true"></div>
+      <div class="hero-scrim-bottom" aria-hidden="true"></div>
+
+      <div class="hero-frame">
+        <header class="hero-topbar">
+          <a href="#top" class="hero-brand" aria-label="KUURA home">KUURA</a>
+          <p class="hero-location">Lake sauna and ice hole, Inari</p>
+        </header>
+
+        <div class="hero-title-band">
+          <h1 class="hero-headline">
+            <span class="heat">HEAT,</span> <span class="ice">THEN ICE.</span>
+          </h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-hours">
+            <p>Sessions daily 16:00 to 23:00</p>
+            <p>From €45 a person</p>
+          </div>
+          <a href="#reserve" class="hero-cta">Book a session</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 01: Frost White Paper -->
+    <section class="chapter chapter--frost" id="protocol" aria-labelledby="heading-protocol">
+      <div class="wrap">
+        <header class="chapter-head" data-reveal>
+          <p class="chapter-index">01 / The Thermal Protocol</p>
+          <div class="chapter-head-split">
+            <h2 class="chapter-title" id="heading-protocol">Three deliberate cycles between stove and lake</h2>
+            <p class="chapter-lead">
+              Every 90-minute turn follows the same Lapland contrast sequence: slow birch heat, brief immersion through cut shore ice, and quiet hearth recovery.
+            </p>
+          </div>
+        </header>
+
+        <div class="protocol-layout">
+          <ol class="ritual-grid" aria-label="Three-stage contrast ritual">
+            <li class="ritual-card" data-reveal>
+              <div class="ritual-top">
+                <span class="ritual-step">Stage 01</span>
+                <span class="ritual-metric">88°C</span>
+              </div>
+              <h3 class="ritual-name">88°C Timber Smoke</h3>
+              <p class="ritual-copy">
+                Split birch and alder warm 240 kg of olivine lake stone. Ladle soft löyly steam for 12 to 15 minutes until skin warms evenly.
+              </p>
+            </li>
+
+            <li class="ritual-card" data-reveal>
+              <div class="ritual-top">
+                <span class="ritual-step">Stage 02</span>
+                <span class="ritual-metric">1°C</span>
+              </div>
+              <h3 class="ritual-name">1°C Ice Plunge</h3>
+              <p class="ritual-copy">
+                Walk twelve paces from the cedar porch down the heated pine ladder. Submerge to the collarbone and steady three slow exhales.
+              </p>
+            </li>
+
+            <li class="ritual-card" data-reveal>
+              <div class="ritual-top">
+                <span class="ritual-step">Stage 03</span>
+                <span class="ritual-metric">10m</span>
+              </div>
+              <h3 class="ritual-name">Birch Hearth Rest</h3>
+              <p class="ritual-copy">
+                Wrap in heavyweight linen on the sheltered deck with warm lingonberry infusion before returning to the stove room.
+              </p>
+            </li>
+          </ol>
+
+          <!-- Wall-Clock Contrast Timer -->
+          <div class="timer-console" id="contrast-timer" data-reveal aria-labelledby="timer-heading">
+            <div class="timer-header">
+              <div>
+                <p class="timer-eyebrow">Wall-Clock Contrast Timer</p>
+                <h3 class="timer-title" id="timer-heading">Track sauna, plunge, and rest intervals</h3>
+              </div>
+              <div class="timer-presets" role="tablist" aria-label="Timer interval presets">
+                <button
+                  type="button"
+                  class="preset-btn is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-preset="sauna"
+                  data-seconds="900"
+                  data-label="15m Sauna"
+                >15m Sauna</button>
+                <button
+                  type="button"
+                  class="preset-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-preset="plunge"
+                  data-seconds="90"
+                  data-label="90s Ice Plunge"
+                >90s Ice Plunge</button>
+                <button
+                  type="button"
+                  class="preset-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-preset="rest"
+                  data-seconds="600"
+                  data-label="10m Rest"
+                >10m Rest</button>
+              </div>
+            </div>
+
+            <div class="timer-body">
+              <div class="timer-readout-wrap">
+                <span class="timer-stage-label" id="timer-stage-label">15m Sauna</span>
+                <output class="timer-readout" id="timer-display" aria-live="off">15:00</output>
+                <p class="timer-status" id="timer-status">Ready · Anchored to system clock</p>
+              </div>
+
+              <div class="timer-actions">
+                <button type="button" class="timer-btn timer-btn--primary" id="timer-toggle">Start</button>
+                <button type="button" class="timer-btn timer-btn--secondary" id="timer-reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="timer-progress-track" aria-hidden="true">
+              <div class="timer-progress-fill" id="timer-progress"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Deep Snow-Blue Slab -->
+    <section class="chapter chapter--slab" id="conditions" aria-labelledby="heading-conditions">
+      <div class="wrap">
+        <header class="chapter-head" data-reveal>
+          <p class="chapter-index">02 / Lake Inari Conditions</p>
+          <div class="chapter-head-split">
+            <h2 class="chapter-title" id="heading-conditions">Shore telemetry and evening passes</h2>
+            <p class="chapter-lead">
+              Ice is cut clear before 15:30 each afternoon. Readings are logged at the ladder pier before doors open.
+            </p>
+          </div>
+        </header>
+
+        <dl class="telemetry-grid" data-reveal aria-label="Lake Inari winter telemetry">
+          <div class="telemetry-cell">
+            <dt class="telemetry-label">Water Temp</dt>
+            <dd class="telemetry-value telemetry-value--amber">1.2°C</dd>
+          </div>
+          <div class="telemetry-cell">
+            <dt class="telemetry-label">Ice Thickness</dt>
+            <dd class="telemetry-value">48 cm</dd>
+          </div>
+          <div class="telemetry-cell">
+            <dt class="telemetry-label">Stove Fuel</dt>
+            <dd class="telemetry-value">Birch &amp; Alder</dd>
+          </div>
+          <div class="telemetry-cell">
+            <dt class="telemetry-label">Wind</dt>
+            <dd class="telemetry-value">NNE 4 m/s</dd>
+          </div>
+        </dl>
+
+        <div class="tiers-toolbar" data-reveal>
+          <h3 class="tiers-subheading">Session Tiers</h3>
+          <div class="tier-filters" role="tablist" aria-label="Filter session tiers">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All tiers</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="shared">Shared</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="private">Private</button>
+          </div>
+        </div>
+
+        <div class="tiers-grid" id="tiers-grid">
+          <article class="tier-card is-selected" data-category="shared" data-tier="shared" data-reveal>
+            <div class="tier-head">
+              <span class="tier-badge">Shared access · 90 min</span>
+              <h4 class="tier-name">Shared Evening</h4>
+            </div>
+            <p class="tier-price">
+              <span class="tier-amount">€45</span>
+              <span class="tier-unit">per guest</span>
+            </p>
+            <p class="tier-desc">
+              Open evening turn capped at 8 bathers. Includes linen towel, birch seat cover, and warm lingonberry tea.
+            </p>
+            <button type="button" class="tier-select-btn" data-select-tier="shared" aria-pressed="true">
+              Selected tier
+            </button>
+          </article>
+
+          <article class="tier-card" data-category="private" data-tier="twilight" data-reveal>
+            <div class="tier-head">
+              <span class="tier-badge">Private cabin · 120 min</span>
+              <h4 class="tier-name">Twilight Private</h4>
+            </div>
+            <p class="tier-price">
+              <span class="tier-amount">€180</span>
+              <span class="tier-unit">up to 8 guests</span>
+            </p>
+            <p class="tier-desc">
+              Sole use of the sauna room, porch hearth, and shore ice hole during blue-hour sessions with fresh firewood stacked.
+            </p>
+            <button type="button" class="tier-select-btn" data-select-tier="twilight" aria-pressed="false">
+              Select tier
+            </button>
+          </article>
+
+          <article class="tier-card" data-category="private" data-tier="solstice" data-reveal>
+            <div class="tier-head">
+              <span class="tier-badge">Late private · 150 min</span>
+              <h4 class="tier-name">Solstice Midnight</h4>
+            </div>
+            <p class="tier-price">
+              <span class="tier-amount">€240</span>
+              <span class="tier-unit">up to 8 guests</span>
+            </p>
+            <p class="tier-desc">
+              Late-evening private booking with cured birch vihta whisks, wool sauna hats, and double-stoked stove bed.
+            </p>
+            <button type="button" class="tier-select-btn" data-select-tier="solstice" aria-pressed="false">
+              Select tier
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Amber Light Reservation -->
+    <section class="chapter chapter--amber" id="reserve" aria-labelledby="heading-reserve">
+      <div class="wrap">
+        <header class="chapter-head" data-reveal>
+          <p class="chapter-index">03 / Reserve Your Slot</p>
+          <div class="chapter-head-split">
+            <h2 class="chapter-title" id="heading-reserve">Lock your evening turn on the shore</h2>
+            <p class="chapter-lead">
+              Stoves are lit two hours ahead of the first session. Confirmed turns hold your locker, towel set, and ice-hole access.
+            </p>
+          </div>
+        </header>
+
+        <div class="reserve-panel" data-reveal>
+          <form class="booking-form" id="booking-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label class="field-label" for="booking-tier">Session tier</label>
+                <select class="field-input" id="booking-tier" name="tier" required>
+                  <option value="shared">Shared Evening — €45 / guest</option>
+                  <option value="twilight">Twilight Private — €180 flat</option>
+                  <option value="solstice">Solstice Midnight — €240 flat</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="booking-date">Session date</label>
+                <input class="field-input" type="date" id="booking-date" name="date" required>
+                <p class="field-error" id="error-date" role="alert"></p>
+              </div>
+
+              <div class="field field--full">
+                <span class="field-label" id="slot-group-label">Time slot</span>
+                <div class="slot-group" role="radiogroup" aria-labelledby="slot-group-label">
+                  <button type="button" class="slot-btn is-selected" role="radio" aria-checked="true" data-slot="16:00">16:00</button>
+                  <button type="button" class="slot-btn" role="radio" aria-checked="false" data-slot="18:00">18:00</button>
+                  <button type="button" class="slot-btn" role="radio" aria-checked="false" data-slot="20:00">20:00</button>
+                  <button type="button" class="slot-btn" role="radio" aria-checked="false" data-slot="22:00">22:00</button>
+                </div>
+                <input type="hidden" id="booking-slot" name="slot" value="16:00">
+              </div>
+
+              <div class="field">
+                <span class="field-label" id="guests-label">Guests (1–8)</span>
+                <div class="stepper" role="group" aria-labelledby="guests-label">
+                  <button type="button" class="stepper-btn" id="guests-dec" aria-label="Decrease guests">−</button>
+                  <output class="stepper-value" id="guests-value" aria-live="polite">2</output>
+                  <button type="button" class="stepper-btn" id="guests-inc" aria-label="Increase guests">+</button>
+                </div>
+                <input type="hidden" id="booking-guests" name="guests" value="2">
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="booking-name">Guest name</label>
+                <input
+                  class="field-input"
+                  type="text"
+                  id="booking-name"
+                  name="name"
+                  placeholder="Aino Korhonen"
+                  autocomplete="name"
+                  required
+                >
+                <p class="field-error" id="error-name" role="alert"></p>
+              </div>
+
+              <div class="field field--full">
+                <label class="field-label" for="booking-email">Confirmation email</label>
+                <input
+                  class="field-input"
+                  type="email"
+                  id="booking-email"
+                  name="email"
+                  placeholder="aino@inari.example"
+                  autocomplete="email"
+                  required
+                >
+                <p class="field-error" id="error-email" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="booking-summary">
+              <div class="summary-breakdown">
+                <span class="summary-caption" id="summary-breakdown">Shared Evening · 2 guests × €45</span>
+                <strong class="summary-total" id="summary-total">€90</strong>
+              </div>
+              <button type="submit" class="submit-btn">Confirm reservation</button>
+            </div>
+          </form>
+
+          <div class="confirmation-card" id="confirmation-card" hidden>
+            <div class="confirmation-top">
+              <span class="confirmation-tag">Reservation saved</span>
+              <span class="confirmation-ref" id="confirm-ref">KUU-0000</span>
+            </div>
+            <h3 class="confirmation-heading">Your turn at Lake Inari is held</h3>
+            <dl class="confirmation-details">
+              <div>
+                <dt>Tier</dt>
+                <dd id="confirm-tier">Shared Evening</dd>
+              </div>
+              <div>
+                <dt>Date &amp; Slot</dt>
+                <dd id="confirm-datetime">2026-12-03 · 16:00</dd>
+              </div>
+              <div>
+                <dt>Guests</dt>
+                <dd id="confirm-guests">2 guests</dd>
+              </div>
+              <div>
+                <dt>Total Due</dt>
+                <dd id="confirm-total">€90</dd>
+              </div>
+              <div>
+                <dt>Guest</dt>
+                <dd id="confirm-guest-info">Aino Korhonen</dd>
+              </div>
+            </dl>
+            <button type="button" class="reset-booking-btn" id="reset-booking">Change or new reservation</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <div class="footer-col">
+          <p class="footer-label">Location</p>
+          <p class="footer-text">Inarijärvi Shore, Lapland</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Daily Hours</p>
+          <p class="footer-text">16:00 to 23:00 · Winter Season</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Contact</p>
+          <p class="footer-text">saunamaster@kuura.example</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#protocol">Protocol</a>
+          <a href="#conditions">Conditions</a>
+          <a href="#reserve">Reserve</a>
+        </nav>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">KUURA</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
