@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 63 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 69 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Flagship Index (`main` branch)
 
@@ -71,6 +71,12 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 61 | **Atelier 964** Air-Cooled Restomod Studio | Obsidian Black, Off-White, Mint Green | [sportscarstudio_obsidianblack+offwhite+mintgreen](./sportscarstudio_obsidianblack+offwhite+mintgreen/README.md) |
 | 62 | **STRAND** Next-Gen Wearables | Deep Burgundy, Warm Cream, Scarlet Red | [wearabletech_burgundy+warmcream+scarlet](./wearabletech_burgundy+warmcream+scarlet/README.md) |
 | 63 | **NOCTURNE** After Dark Cultural Journal | Obsidian Black, Cobalt Blue, Vermilion Red | [culturaljournal_obsidianblack+cobaltblue+vermilionred](./culturaljournal_obsidianblack+cobaltblue+vermilionred/README.md) |
+| 64 | **OLTREMARE** Hand-Ground Pigments | Peach Plaster, Terracotta, Ultramarine | [pigmentshop_peachplaster+terracotta+ultramarine](./pigmentshop_peachplaster+terracotta+ultramarine/README.md) |
+| 65 | **KUURA** Lake Sauna & Ice Hole | Blue Snow, Frost White, Amber Light | [lakesauna_bluesnow+frostwhite+amberlight](./lakesauna_bluesnow+frostwhite+amberlight/README.md) |
+| 66 | **SANGUINA** Tarocco Blood Orange Soda | Blood Orange, Cream, Aqua | [sodabrand_bloodorange+cream+aqua](./sodabrand_bloodorange+cream+aqua/README.md) |
+| 67 | **Vesper** Motion & Interaction Layer | Obsidian, Indigo, Mint | [motionlayer_obsidian+indigo+mint](./motionlayer_obsidian+indigo+mint/README.md) |
+| 68 | **Relay** Autonomous Workflow Handoffs | Obsidian, Smoke Glass, Electric Lime | [workflowautomation_obsidian+smokeglass+electriclime](./workflowautomation_obsidian+smokeglass+electriclime/README.md) |
+| 69 | **FROMZER(O)** Interactive Web Studio | Obsidian, Warm Gold, Crimson Red | [webstudio_obsidian+warmgold+crimsonred](./webstudio_obsidian+warmgold+crimsonred/README.md) |
 
 ---
 
@@ -955,6 +961,90 @@ Obsidian Black `#06090C` · Cobalt Blue `#0B0A3D` · Vermilion Red `#F32629` · 
 <summary>View full-page desktop capture</summary>
 
 ![NOCTURNE After Dark Cultural Journal full desktop](./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/full-desktop.png)
+
+</details>
+
+### 64. OLTREMARE — Hand-Ground Pigments
+Peach Plaster `#E2C3B0` · Terracotta `#712F16` · Ultramarine `#303EE0` · [Open design folder](./pigmentshop_peachplaster+terracotta+ultramarine/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/hero-desktop.png" width="560" alt="OLTREMARE Hand-Ground Pigments desktop hero" /> | <img src="./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/hero-mobile.png" width="165" alt="OLTREMARE Hand-Ground Pigments mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![OLTREMARE Hand-Ground Pigments full desktop](./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/full-desktop.png)
+
+</details>
+
+### 65. KUURA — Lake Sauna & Ice Hole
+Blue Snow `#24497C` · Frost White `#DCE6F1` · Amber Light `#FAA944` · [Open design folder](./lakesauna_bluesnow+frostwhite+amberlight/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./lakesauna_bluesnow+frostwhite+amberlight/screenshots/hero-desktop.png" width="560" alt="KUURA Lake Sauna and Ice Hole desktop hero" /> | <img src="./lakesauna_bluesnow+frostwhite+amberlight/screenshots/hero-mobile.png" width="165" alt="KUURA Lake Sauna and Ice Hole mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![KUURA Lake Sauna and Ice Hole full desktop](./lakesauna_bluesnow+frostwhite+amberlight/screenshots/full-desktop.png)
+
+</details>
+
+### 66. SANGUINA — Tarocco Blood Orange Soda
+Blood Orange `#C62402` · Cream `#F8EEDB` · Aqua `#1EF2F5` · [Open design folder](./sodabrand_bloodorange+cream+aqua/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./sodabrand_bloodorange+cream+aqua/screenshots/hero-desktop.png" width="560" alt="SANGUINA Tarocco Blood Orange Soda desktop hero" /> | <img src="./sodabrand_bloodorange+cream+aqua/screenshots/hero-mobile.png" width="165" alt="SANGUINA Tarocco Blood Orange Soda mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![SANGUINA Tarocco Blood Orange Soda full desktop](./sodabrand_bloodorange+cream+aqua/screenshots/full-desktop.png)
+
+</details>
+
+### 67. Vesper — Motion & Interaction Layer
+Obsidian `#030508` · Indigo `#5558E8` · Mint `#52F2C8` · [Open design folder](./motionlayer_obsidian+indigo+mint/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./motionlayer_obsidian+indigo+mint/screenshots/hero-desktop.png" width="560" alt="Vesper Motion and Interaction Layer desktop hero" /> | <img src="./motionlayer_obsidian+indigo+mint/screenshots/hero-mobile.png" width="165" alt="Vesper Motion and Interaction Layer mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Vesper Motion and Interaction Layer full desktop](./motionlayer_obsidian+indigo+mint/screenshots/full-desktop.png)
+
+</details>
+
+### 68. Relay — Autonomous Workflow Handoffs
+Obsidian `#090C08` · Smoke Glass `#121810` · Electric Lime `#CCF646` · [Open design folder](./workflowautomation_obsidian+smokeglass+electriclime/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./workflowautomation_obsidian+smokeglass+electriclime/screenshots/hero-desktop.png" width="560" alt="Relay Autonomous Workflow Handoffs desktop hero" /> | <img src="./workflowautomation_obsidian+smokeglass+electriclime/screenshots/hero-mobile.png" width="165" alt="Relay Autonomous Workflow Handoffs mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Relay Autonomous Workflow Handoffs full desktop](./workflowautomation_obsidian+smokeglass+electriclime/screenshots/full-desktop.png)
+
+</details>
+
+### 69. FROMZER(O) — Interactive Web Studio
+Obsidian `#070506` · Warm Gold `#F2D27A` · Crimson Red `#E33339` · [Open design folder](./webstudio_obsidian+warmgold+crimsonred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./webstudio_obsidian+warmgold+crimsonred/screenshots/hero-desktop.png" width="560" alt="FROMZER(O) Interactive Web Studio desktop hero" /> | <img src="./webstudio_obsidian+warmgold+crimsonred/screenshots/hero-mobile.png" width="165" alt="FROMZER(O) Interactive Web Studio mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![FROMZER(O) Interactive Web Studio full desktop](./webstudio_obsidian+warmgold+crimsonred/screenshots/full-desktop.png)
 
 </details>
 
