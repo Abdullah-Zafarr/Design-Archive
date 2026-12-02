@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OLTREMARE — Pure Pigments, Ground by Hand in Florence</title>
+  <meta
+    name="description"
+    content="OLTREMARE mills raw mineral, earth, and lake pigments by hand on Via dei Serragli, Florence, weighed to order from 10 g."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#ledger">Skip to pigment ledger</a>
+
+  <main id="top">
+    <!-- Hero Poster -->
+    <section class="hero" aria-label="OLTREMARE Florence pigment workshop">
+      <img
+        class="hero-bg"
+        src="./assets/oltremare-hero.jpg"
+        alt="A mound of pure ultramarine pigment powder with a brass scoop resting against a warm peach plaster wall"
+        width="1600"
+        height="900"
+        decoding="sync"
+      />
+      <div class="hero-veil" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <header class="hero-header">
+          <div class="brand-lockup">
+            <span class="brand-wordmark">OLTREMARE</span>
+            <span class="brand-place">Via dei Serragli, Florence</span>
+          </div>
+
+          <nav class="hero-nav" aria-label="Primary navigation">
+            <a class="hero-nav-link" href="#ledger">Ledger</a>
+            <a class="hero-nav-link" href="#process">Process</a>
+            <a class="hero-nav-link" href="#visit">Visit</a>
+          </nav>
+
+          <div class="hero-header-right">
+            <p class="hero-manifesto">
+              Pure pigments,<br />
+              ground in the shop,<br />
+              sold by the gram
+            </p>
+            <div class="hero-actions">
+              <button
+                type="button"
+                class="parcel-trigger"
+                id="open-parcel-btn"
+                aria-haspopup="dialog"
+                aria-controls="parcel-drawer"
+                aria-expanded="false"
+              >
+                <span>Parcel</span>
+                <span class="parcel-count" id="header-parcel-count">0</span>
+              </button>
+              <button
+                type="button"
+                class="menu-trigger"
+                id="open-menu-btn"
+                aria-haspopup="dialog"
+                aria-controls="mobile-nav-drawer"
+                aria-expanded="false"
+              >
+                Menu
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <div class="hero-center">
+          <h1 class="hero-title">Ground by hand</h1>
+        </div>
+
+        <div class="hero-footer-bar">
+          <p class="hero-price">From €6 for 10 g</p>
+          <a class="hero-shop-link" href="#ledger">
+            <span>Shop pigments</span>
+            <span class="hero-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 01: The Mineral Ledger -->
+    <section class="chapter chapter--cream" id="ledger" aria-labelledby="ledger-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-title-group">
+            <span class="chapter-index">01 /</span>
+            <div>
+              <h2 class="chapter-title" id="ledger-heading">The Mineral Ledger</h2>
+              <p class="chapter-lead">
+                Six dry pigments levigated in small batches and weighed into waxed paper parcels.
+              </p>
+            </div>
+          </div>
+
+          <div class="ledger-controls">
+            <div class="filter-tablist" role="tablist" aria-label="Pigment categories">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-filter="all"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="earth"
+              >
+                Earth &amp; Ochre
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="blue"
+              >
+                Mineral Blues
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="red"
+              >
+                Reds &amp; Lakes
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="ledger-parcel-btn"
+              id="ledger-parcel-btn"
+              aria-haspopup="dialog"
+              aria-controls="parcel-drawer"
+            >
+              <span>Open parcel</span>
+              <span class="parcel-count" id="ledger-parcel-count">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pigment-grid" id="pigment-grid">
+          <!-- Card 1: Ultramarine No. 4 -->
+          <article
+            class="pigment-card reveal"
+            data-id="ultramarine-4"
+            data-name="Ultramarine No. 4"
+            data-category="blue"
+            data-swatch="#303EE0"
+          >
+            <div class="pigment-swatch" style="--swatch: #303EE0;">
+              <span class="pigment-code">PB29 · No. 04</span>
+            </div>
+            <div class="pigment-body">
+              <div class="pigment-meta-row">
+                <h3 class="pigment-name">Ultramarine No. 4</h3>
+                <span class="pigment-price" data-price-display>€24</span>
+              </div>
+              <p class="pigment-spec">Na₈Al₆Si₆O₂₄S₂ · Badakhshan Lapis</p>
+              <p class="pigment-note">
+                First-wash lazurite extracted with pine resin, mastic, and beeswax pastille.
+              </p>
+
+              <div class="weight-group" role="group" aria-label="Weight options for Ultramarine No. 4">
+                <button type="button" class="weight-btn is-selected" data-weight="10" data-price="24" aria-pressed="true">10 g</button>
+                <button type="button" class="weight-btn" data-weight="25" data-price="54" aria-pressed="false">25 g</button>
+                <button type="button" class="weight-btn" data-weight="100" data-price="195" aria-pressed="false">100 g</button>
+              </div>
+
+              <button type="button" class="add-parcel-btn">Add to parcel</button>
+            </div>
+          </article>
+
+          <!-- Card 2: Sienna Terra Bruciata -->
+          <article
+            class="pigment-card reveal"
+            data-id="sienna-bruciata"
+            data-name="Sienna Terra Bruciata"
+            data-category="earth"
+            data-swatch="#712F16"
+          >
+            <div class="pigment-swatch" style="--swatch: #712F16;">
+              <span class="pigment-code">PBr7 · Siena</span>
+            </div>
+            <div class="pigment-body">
+              <div class="pigment-meta-row">
+                <h3 class="pigment-name">Sienna Terra Bruciata</h3>
+                <span class="pigment-price" data-price-display>€7</span>
+              </div>
+              <p class="pigment-spec">Fe₂O₃ · Al₂O₃ · Monte Amiata</p>
+              <p class="pigment-note">
+                Calcined Tuscan iron oxide earth yielding translucent rust-amber glazes.
+              </p>
+
+              <div class="weight-group" role="group" aria-label="Weight options for Sienna Terra Bruciata">
+                <button type="button" class="weight-btn is-selected" data-weight="10" data-price="7" aria-pressed="true">10 g</button>
+                <button type="button" class="weight-btn" data-weight="25" data-price="16" aria-pressed="false">25 g</button>
+                <button type="button" class="weight-btn" data-weight="100" data-price="56" aria-pressed="false">100 g</button>
+              </div>
+
+              <button type="button" class="add-parcel-btn">Add to parcel</button>
+            </div>
+          </article>
+
+          <!-- Card 3: Malachite Verde -->
+          <article
+            class="pigment-card reveal"
+            data-id="malachite-verde"
+            data-name="Malachite Verde"
+            data-category="earth"
+            data-swatch="#286B4E"
+          >
+            <div class="pigment-swatch" style="--swatch: #286B4E;">
+              <span class="pigment-code">PG39 · Copper</span>
+            </div>
+            <div class="pigment-body">
+              <div class="pigment-meta-row">
+                <h3 class="pigment-name">Malachite Verde</h3>
+                <span class="pigment-price" data-price-display>€16</span>
+              </div>
+              <p class="pigment-spec">Cu₂CO₃(OH)₂ · Katanga Vein</p>
+              <p class="pigment-note">
+                Hand-crushed copper carbonate washed through silk mesh for high-chroma leaf greens.
+              </p>
+
+              <div class="weight-group" role="group" aria-label="Weight options for Malachite Verde">
+                <button type="button" class="weight-btn is-selected" data-weight="10" data-price="16" aria-pressed="true">10 g</button>
+                <button type="button" class="weight-btn" data-weight="25" data-price="36" aria-pressed="false">25 g</button>
+                <button type="button" class="weight-btn" data-weight="100" data-price="128" aria-pressed="false">100 g</button>
+              </div>
+
+              <button type="button" class="add-parcel-btn">Add to parcel</button>
+            </div>
+          </article>
+
+          <!-- Card 4: Vermilion Cinnabar -->
+          <article
+            class="pigment-card reveal"
+            data-id="vermilion-cinnabar"
+            data-name="Vermilion Cinnabar"
+            data-category="red"
+            data-swatch="#B6301C"
+          >
+            <div class="pigment-swatch" style="--swatch: #B6301C;">
+              <span class="pigment-code">PR106 · HgS</span>
+            </div>
+            <div class="pigment-body">
+              <div class="pigment-meta-row">
+                <h3 class="pigment-name">Vermilion Cinnabar</h3>
+                <span class="pigment-price" data-price-display>€19</span>
+              </div>
+              <p class="pigment-spec">HgS · Almadén Mineral</p>
+              <p class="pigment-note">
+                Dense scarlet sulfide ground wet on porphyry to preserve crystalline warmth.
+              </p>
+
+              <div class="weight-group" role="group" aria-label="Weight options for Vermilion Cinnabar">
+                <button type="button" class="weight-btn is-selected" data-weight="10" data-price="19" aria-pressed="true">10 g</button>
+                <button type="button" class="weight-btn" data-weight="25" data-price="44" aria-pressed="false">25 g</button>
+                <button type="button" class="weight-btn" data-weight="100" data-price="155" aria-pressed="false">100 g</button>
+              </div>
+
+              <button type="button" class="add-parcel-btn">Add to parcel</button>
+            </div>
+          </article>
+
+          <!-- Card 5: Yellow Naples Ochre -->
+          <article
+            class="pigment-card reveal"
+            data-id="naples-ochre"
+            data-name="Yellow Naples Ochre"
+            data-category="earth"
+            data-swatch="#C88B2B"
+          >
+            <div class="pigment-swatch" style="--swatch: #C88B2B;">
+              <span class="pigment-code">PY41 · Giallo</span>
+            </div>
+            <div class="pigment-body">
+              <div class="pigment-meta-row">
+                <h3 class="pigment-name">Yellow Naples Ochre</h3>
+                <span class="pigment-price" data-price-display>€8</span>
+              </div>
+              <p class="pigment-spec">Pb₂Sb₂O₇ · Verona Quarry</p>
+              <p class="pigment-note">
+                Dense opaque butter-ochre with soft chalky body suited to fresco and oil priming.
+              </p>
+
+              <div class="weight-group" role="group" aria-label="Weight options for Yellow Naples Ochre">
+                <button type="button" class="weight-btn is-selected" data-weight="10" data-price="8" aria-pressed="true">10 g</button>
+                <button type="button" class="weight-btn" data-weight="25" data-price="18" aria-pressed="false">25 g</button>
+                <button type="button" class="weight-btn" data-weight="100" data-price="64" aria-pressed="false">100 g</button>
+              </div>
+
+              <button type="button" class="add-parcel-btn">Add to parcel</button>
+            </div>
+          </article>
+
+          <!-- Card 6: Umber Cypro -->
+          <article
+            class="pigment-card reveal"
+            data-id="umber-cypro"
+            data-name="Umber Cypro"
+            data-category="earth"
+            data-swatch="#4E3524"
+          >
+            <div class="pigment-swatch" style="--swatch: #4E3524;">
+              <span class="pigment-code">PBr7 · Raw</span>
+            </div>
+            <div class="pigment-body">
+              <div class="pigment-meta-row">
+                <h3 class="pigment-name">Umber Cypro</h3>
+                <span class="pigment-price" data-price-display>€6</span>
+              </div>
+              <p class="pigment-spec">Fe₂O₃ · MnO₂ · Limassol</p>
+              <p class="pigment-note">
+                Raw manganese earth prized for crisp underpaintings and fast oil drying.
+              </p>
+
+              <div class="weight-group" role="group" aria-label="Weight options for Umber Cypro">
+                <button type="button" class="weight-btn is-selected" data-weight="10" data-price="6" aria-pressed="true">10 g</button>
+                <button type="button" class="weight-btn" data-weight="25" data-price="14" aria-pressed="false">25 g</button>
+                <button type="button" class="weight-btn" data-weight="100" data-price="48" aria-pressed="false">100 g</button>
+              </div>
+
+              <button type="button" class="add-parcel-btn">Add to parcel</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="ledger-empty" hidden>
+          <span class="empty-badge">00</span>
+          <p class="empty-copy">No pigments match this mineral family.</p>
+          <button type="button" class="reset-filter-btn" id="reset-filter-btn">Show all six pigments</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Stone & Muller Process -->
+    <section class="chapter chapter--slab" id="process" aria-labelledby="process-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-title-group">
+            <span class="chapter-index">02 /</span>
+            <div>
+              <h2 class="chapter-title" id="process-heading">Stone &amp; Muller Process</h2>
+              <p class="chapter-lead">
+                Every batch is worked on frosted porphyry stone before entering the glass jars.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="steps-matrix reveal">
+          <article class="step-cell">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Crush &amp; Levigate</h3>
+            <p class="step-copy">
+              Raw mineral stone is cracked in bronze mortars and floated in clear water to shed quartz and mica grit.
+            </p>
+            <dl class="step-spec">
+              <dt>Sieve grade</dt>
+              <dd>150 mesh silk</dd>
+            </dl>
+          </article>
+
+          <article class="step-cell">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Porphyry Mulling</h3>
+            <p class="step-copy">
+              Paste is worked in figure-eights under a 4.2 kg porphyry stone muller until oil or water wets each facet.
+            </p>
+            <dl class="step-spec">
+              <dt>Bench cycle</dt>
+              <dd>18 – 45 min</dd>
+            </dl>
+          </article>
+
+          <article class="step-cell">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Dry &amp; Parcel</h3>
+            <p class="step-copy">
+              Washed pigment dries on unglazed terracotta tiles, is brushed through fine brass wire, and folded to weight.
+            </p>
+            <dl class="step-spec">
+              <dt>Scale tolerance</dt>
+              <dd>±0.05 g</dd>
+            </dl>
+          </article>
+        </div>
+
+        <!-- Binder Ratio Calculator -->
+        <div class="calculator-slab reveal" aria-labelledby="calc-heading">
+          <div class="calc-controls">
+            <div>
+              <span class="calc-eyebrow">Workshop Bench Tool</span>
+              <h3 class="calc-title" id="calc-heading">Binder Ratio Calculator</h3>
+              <p class="calc-desc">
+                Select a medium and dry pigment weight to calculate binder volume and stone mulling duration.
+              </p>
+            </div>
+
+            <div class="calc-field">
+              <span class="calc-label">Binder medium</span>
+              <div class="binder-tabs" role="tablist" aria-label="Binder medium">
+                <button type="button" class="binder-tab is-active" role="tab" aria-selected="true" data-binder="tempera">
+                  Egg Tempera
+                </button>
+                <button type="button" class="binder-tab" role="tab" aria-selected="false" data-binder="linseed">
+                  Linseed Oil
+                </button>
+                <button type="button" class="binder-tab" role="tab" aria-selected="false" data-binder="gum">
+                  Gum Arabic
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-field">
+              <div class="calc-range-head">
+                <label class="calc-label" for="pigment-grams-range">Dry pigment mass</label>
+                <span class="calc-grams-value" id="calc-grams-display">25 g</span>
+              </div>
+              <input
+                type="range"
+                id="pigment-grams-range"
+                class="calc-range"
+                min="5"
+                max="100"
+                step="5"
+                value="25"
+              />
+              <div class="calc-presets" role="group" aria-label="Preset pigment weights">
+                <button type="button" class="preset-btn" data-grams="10">10 g</button>
+                <button type="button" class="preset-btn is-active" data-grams="25">25 g</button>
+                <button type="button" class="preset-btn" data-grams="50">50 g</button>
+                <button type="button" class="preset-btn" data-grams="100">100 g</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-readout" aria-live="polite">
+            <dl class="calc-dl">
+              <div class="calc-dl-row">
+                <dt>Dry pigment</dt>
+                <dd class="calc-val-primary" id="out-pigment">25.0 g</dd>
+              </div>
+              <div class="calc-dl-row">
+                <dt id="out-binder-label">Fresh hen egg yolk</dt>
+                <dd id="out-binder">25.0 g</dd>
+              </div>
+              <div class="calc-dl-row">
+                <dt id="out-diluent-label">Distilled spring water</dt>
+                <dd id="out-diluent">8.8 ml</dd>
+              </div>
+              <div class="calc-dl-row">
+                <dt>Mulling duration</dt>
+                <dd id="out-time">22 min</dd>
+              </div>
+            </dl>
+            <p class="calc-note" id="out-instruction">
+              Rub dry pigment with water to a stiff paste before folding in strained egg yolk.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Visit Via dei Serragli -->
+    <section class="chapter chapter--ultramarine" id="visit" aria-labelledby="visit-heading">
+      <div class="wrap">
+        <div class="visit-grid">
+          <div class="visit-info reveal">
+            <span class="chapter-index">03 /</span>
+            <h2 class="chapter-title" id="visit-heading">Visit Via dei Serragli</h2>
+            <p class="chapter-lead">
+              The Florence bottega opens onto the stone courtyard behind the San Frediano wall. Bring glass vials for refills or commission a custom mill run.
+            </p>
+
+            <dl class="visit-dl">
+              <div class="visit-dl-row">
+                <dt>Street &amp; quarter</dt>
+                <dd>Via dei Serragli, Oltrarno, Florence</dd>
+              </div>
+              <div class="visit-dl-row">
+                <dt>Coordinates</dt>
+                <dd class="tabular">43.7669° N, 11.2458° E</dd>
+              </div>
+              <div class="visit-dl-row">
+                <dt>Counter hours</dt>
+                <dd class="tabular">Tue – Sat · 09:30 – 18:30</dd>
+              </div>
+              <div class="visit-dl-row">
+                <dt>Bench washing</dt>
+                <dd>Sun – Mon · Closed to walk-ins</dd>
+              </div>
+              <div class="visit-dl-row">
+                <dt>Correspondence</dt>
+                <dd>bottega@oltremare.example</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="commission-card reveal">
+            <h3 class="commission-heading">Custom Grind Commission</h3>
+            <p class="commission-sub">
+              Reserve an unwashed mineral cut, specific mesh grade, or pre-mulled oil tube batch.
+            </p>
+
+            <form id="commission-form" class="commission-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-field">
+                  <label class="form-label" for="comm-pigment">Pigment or mineral</label>
+                  <select class="form-control" id="comm-pigment" name="pigment" required>
+                    <option value="">Select pigment</option>
+                    <option value="Ultramarine No. 4 (First Wash)">Ultramarine No. 4 (First Wash)</option>
+                    <option value="Ultramarine Ash (Pale Grey-Blue)">Ultramarine Ash (Pale Grey-Blue)</option>
+                    <option value="Sienna Terra Bruciata">Sienna Terra Bruciata</option>
+                    <option value="Malachite Verde">Malachite Verde</option>
+                    <option value="Vermilion Cinnabar">Vermilion Cinnabar</option>
+                    <option value="Yellow Naples Ochre">Yellow Naples Ochre</option>
+                    <option value="Umber Cypro">Umber Cypro</option>
+                  </select>
+                  <span class="field-error" id="err-pigment" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="comm-weight">Batch weight (grams)</label>
+                  <input
+                    class="form-control tabular"
+                    id="comm-weight"
+                    name="weight"
+                    type="number"
+                    min="10"
+                    max="500"
+                    step="5"
+                    value="50"
+                    required
+                  />
+                  <span class="field-error" id="err-weight" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-field">
+                  <label class="form-label" for="comm-binder">Finish or binder</label>
+                  <select class="form-control" id="comm-binder" name="binder" required>
+                    <option value="Dry sieved powder">Dry sieved powder</option>
+                    <option value="Pre-mulled walnut oil">Pre-mulled walnut oil</option>
+                    <option value="Pre-mulled linseed oil">Pre-mulled linseed oil</option>
+                    <option value="Gum arabic pan">Gum arabic pan</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="comm-name">Your name</label>
+                  <input
+                    class="form-control"
+                    id="comm-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Lorenzo Bellini"
+                    required
+                  />
+                  <span class="field-error" id="err-name" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="comm-email">Studio email</label>
+                <input
+                  class="form-control"
+                  id="comm-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="studio@painter.example"
+                  required
+                />
+                <span class="field-error" id="err-email" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="comm-notes">Mesh or surface notes (optional)</label>
+                <textarea
+                  class="form-control form-textarea"
+                  id="comm-notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Fine 15-micron pass for lime plaster fresco or coarse shimmer for panel glazing."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="commission-submit">Request bench grind</button>
+            </form>
+
+            <div class="commission-confirmation" id="commission-confirmation" hidden>
+              <span class="confirm-badge">Bench ticket logged</span>
+              <h4 class="confirm-title" id="confirm-ticket-id">Commission #OLT-408</h4>
+              <p class="confirm-summary" id="confirm-summary"></p>
+              <button type="button" class="confirm-reset-btn" id="commission-reset-btn">
+                New commission request
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta-bar">
+        <p class="footer-meta-item">Via dei Serragli, Oltrarno, Florence</p>
+        <p class="footer-meta-item">Pure pigments, ground in the shop, sold by the gram</p>
+        <a class="footer-top-link" href="#top">Back to top ↑</a>
+      </div>
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <span class="footer-wordmark">OLTREMARE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Parcel Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="parcel-drawer"
+    id="parcel-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="parcel-title"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-eyebrow">Waxed Paper Parcel</span>
+        <h2 class="drawer-title" id="parcel-title">Your Selection</h2>
+      </div>
+      <button type="button" class="drawer-close" id="close-parcel-btn" aria-label="Close parcel drawer">
+        Close
+      </button>
+    </div>
+
+    <div class="drawer-body" id="parcel-items-wrap"></div>
+
+    <div class="drawer-footer" id="parcel-footer">
+      <dl class="drawer-totals">
+        <div class="drawer-total-row">
+          <dt>Total weight</dt>
+          <dd id="parcel-total-grams" class="tabular">0 g</dd>
+        </div>
+        <div class="drawer-total-row">
+          <dt>Estimated total</dt>
+          <dd id="parcel-subtotal" class="tabular">€0</dd>
+        </div>
+      </dl>
+
+      <div class="drawer-actions">
+        <button type="button" class="drawer-reserve-btn" id="parcel-reserve-btn">
+          Hold parcel for pickup
+        </button>
+        <button type="button" class="drawer-clear-btn" id="parcel-clear-btn">
+          Clear parcel
+        </button>
+      </div>
+      <p class="drawer-status" id="parcel-status" aria-live="polite" hidden></p>
+    </div>
+  </aside>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside
+    class="mobile-nav-drawer"
+    id="mobile-nav-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="mobile-nav-title"
+    hidden
+  >
+    <div class="drawer-header">
+      <span class="drawer-title" id="mobile-nav-title">OLTREMARE</span>
+      <button type="button" class="drawer-close" id="close-menu-btn" aria-label="Close menu">
+        Close
+      </button>
+    </div>
+    <nav class="mobile-nav-list" aria-label="Mobile navigation">
+      <a class="mobile-nav-link" href="#ledger">01 · The Mineral Ledger</a>
+      <a class="mobile-nav-link" href="#process">02 · Stone &amp; Muller Process</a>
+      <a class="mobile-nav-link" href="#visit">03 · Visit Via dei Serragli</a>
+    </nav>
+    <p class="mobile-nav-note">
+      Pure pigments, ground in the shop, sold by the gram.
+    </p>
+  </aside>
+
+  <script src="./script.js"></script>
+</body>
+</html>
