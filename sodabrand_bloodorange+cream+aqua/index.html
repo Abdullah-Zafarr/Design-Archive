@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#C62402">
+  <meta name="description" content="SANGUINA — Sicilian Tarocco blood orange soda with zero added sugar in 330 ml recyclable cans. Pressed on the slopes of Mount Etna.">
+  <title>SANGUINA — Tarocco Sicilian Blood Orange Soda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#flavours">Skip to flavours</a>
+
+  <main id="main-content">
+    <!-- Hero Poster -->
+    <section id="home" class="hero" aria-label="SANGUINA Tarocco Blood Orange Soda">
+      <!-- Organic Cream Vector Backdrop -->
+      <svg class="hero-organic-bg" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+        <!-- Top-right sweeping diagonal ribbon passing behind CCO -->
+        <path
+          fill="#F8EEDB"
+          d="M1332,0 L1440,0 L1440,218 C1312,356 1086,442 842,438 C806,437 796,412 824,386 C978,248 1212,116 1332,0 Z"
+        />
+        <!-- Bottom-left soft cream cloud swell -->
+        <path
+          fill="#F8EEDB"
+          d="M0,718 C32,714 58,726 76,742 C108,686 168,660 226,678 C264,690 288,726 296,762 C344,752 396,772 426,812 C448,842 462,874 472,900 L0,900 Z"
+        />
+      </svg>
+
+      <header class="topbar">
+        <a href="#home" class="brand-wordmark" aria-label="SANGUINA Home">SANGUINA</a>
+
+        <div class="topbar-right">
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="#flavours">Flavours</a>
+            <a href="#stockists">Stockists</a>
+          </nav>
+
+          <button
+            type="button"
+            class="bag-trigger"
+            id="open-bag-btn"
+            aria-label="Open crate bag, 0 items"
+            aria-controls="crate-drawer"
+            aria-expanded="false"
+          >
+            <svg class="bag-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 8h12l1 12H5L6 8z" />
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+            </svg>
+            <span class="bag-count" id="header-bag-count">0</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="hero-stage">
+        <h1 class="hero-display" aria-label="TAROCCO">
+          <span class="taro">TARO</span><span class="cco">CCO</span>
+        </h1>
+
+        <img
+          src="./assets/sanguina-can.png"
+          alt="SANGUINA Tarocco 330 ml aqua aluminum can bursting from a blood orange splash with fresh sliced blood oranges"
+          class="hero-can"
+          width="1100"
+          height="747"
+        >
+
+        <div class="hero-meta-left">
+          <p class="hero-micro">
+            <span>SICILIAN</span>
+            <span>BLOOD ORANGE</span>
+          </p>
+          <p class="hero-micro">
+            <span>330 ML</span>
+            <span>CANS</span>
+          </p>
+        </div>
+
+        <div class="hero-meta-right">
+          <p class="hero-micro">
+            <span>NO ADDED</span>
+            <span>SUGAR</span>
+          </p>
+        </div>
+
+        <a href="#flavours" class="shop-badge">
+          <span>SHOP</span>
+          <span>NOW</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Chapter 01: Three Sicilian Presses -->
+    <section id="flavours" class="chapter chapter-cream" aria-labelledby="heading-flavours">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <p class="chapter-kicker">01 / Three Sicilian Presses</p>
+          <h2 id="heading-flavours" class="chapter-title">Cold-pressed 330 ml cans</h2>
+        </div>
+
+        <div class="flavour-layout reveal">
+          <div class="flavour-controls">
+            <div class="flavour-tabs" role="tablist" aria-label="Choose Sicilian press">
+              <button
+                type="button"
+                class="flavour-tab is-active"
+                role="tab"
+                id="tab-tarocco"
+                data-flavour="tarocco"
+                aria-selected="true"
+                aria-controls="flavour-panel"
+                tabindex="0"
+              >
+                <span class="tab-code">01</span>
+                <span class="tab-name">Tarocco Blood Orange</span>
+              </button>
+              <button
+                type="button"
+                class="flavour-tab"
+                role="tab"
+                id="tab-moro"
+                data-flavour="moro"
+                aria-selected="false"
+                aria-controls="flavour-panel"
+                tabindex="-1"
+              >
+                <span class="tab-code">02</span>
+                <span class="tab-name">Moro &amp; Bergamot</span>
+              </button>
+              <button
+                type="button"
+                class="flavour-tab"
+                role="tab"
+                id="tab-mandarino"
+                data-flavour="mandarino"
+                aria-selected="false"
+                aria-controls="flavour-panel"
+                tabindex="-1"
+              >
+                <span class="tab-code">03</span>
+                <span class="tab-name">Etna Mandarino</span>
+              </button>
+            </div>
+
+            <div class="flavour-pack-note">
+              <p class="pack-note-label">CRATE FORMAT</p>
+              <p class="pack-note-value">12 × 330 ml chilled aluminum cans, pasteurised lightly at 74 °C to lock volatile peel aromatics without added sweeteners.</p>
+            </div>
+          </div>
+
+          <article
+            class="flavour-panel"
+            id="flavour-panel"
+            role="tabpanel"
+            aria-labelledby="tab-tarocco"
+            aria-live="polite"
+          >
+            <div class="panel-top">
+              <div class="panel-identity">
+                <span class="panel-sku" id="panel-sku">SNG-01 · ETNA EAST SLOPE</span>
+                <h3 class="panel-title" id="panel-title">Tarocco Blood Orange</h3>
+              </div>
+              <span class="panel-swatch" id="panel-swatch" data-tone="tarocco" aria-hidden="true">330 ML</span>
+            </div>
+
+            <p class="panel-notes" id="panel-notes">
+              Ruby-fleshed Tarocco Nocellara juice pressed whole with cold-macerated rind oil and crisp spring carbonation. Bright raspberry-citrus finish with clean bitterness.
+            </p>
+
+            <dl class="spec-ledger">
+              <div class="spec-cell">
+                <dt>Brix</dt>
+                <dd id="spec-brix">10.4 °Bx</dd>
+              </div>
+              <div class="spec-cell">
+                <dt>Acidity</dt>
+                <dd id="spec-acidity">3.15 pH</dd>
+              </div>
+              <div class="spec-cell">
+                <dt>Juice Content</dt>
+                <dd id="spec-juice">18% Pressed</dd>
+              </div>
+              <div class="spec-cell">
+                <dt>Added Sugar</dt>
+                <dd id="spec-sugar">0.0 g</dd>
+              </div>
+            </dl>
+
+            <div class="panel-actions">
+              <div class="panel-price-block">
+                <span class="price-meta">12-PACK CRATE</span>
+                <span class="price-value" id="panel-price">€32.00</span>
+              </div>
+
+              <div class="panel-buttons">
+                <button type="button" class="btn-primary" id="add-crate-btn" data-sku="tarocco">
+                  Add 12-pack €32
+                </button>
+                <button type="button" class="btn-secondary" id="view-crate-btn">
+                  Open Crate (<span id="inline-bag-count">0</span>)
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Pressed Under Etna -->
+    <section id="origin" class="chapter chapter-deep" aria-labelledby="heading-origin">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <p class="chapter-kicker">02 / Pressed Under Etna</p>
+          <h2 id="heading-origin" class="chapter-title">Volcanic soil harvest ledger</h2>
+        </div>
+
+        <dl class="harvest-ledger reveal">
+          <div class="harvest-cell">
+            <dt>Orchard Elevation</dt>
+            <dd class="harvest-metric harvest-metric--aqua">420 m</dd>
+            <dd class="harvest-sub">Eastern basalt terraces above Catania</dd>
+          </div>
+          <div class="harvest-cell">
+            <dt>Frost Harvest Window</dt>
+            <dd class="harvest-metric">Jan – Mar</dd>
+            <dd class="harvest-sub">Night drops trigger anthocyanin pigment</dd>
+          </div>
+          <div class="harvest-cell">
+            <dt>Cold Press Temp</dt>
+            <dd class="harvest-metric">14 °C</dd>
+            <dd class="harvest-sub">Whole fruit milled within 18 hours</dd>
+          </div>
+          <div class="harvest-cell">
+            <dt>Added Sweetener</dt>
+            <dd class="harvest-metric">0.0 g</dd>
+            <dd class="harvest-sub">Natural fruit Brix balanced with Etna water</dd>
+          </div>
+        </dl>
+
+        <div class="cadence-grid reveal">
+          <article class="cadence-item">
+            <span class="cadence-index">01</span>
+            <h3 class="cadence-title">Winter diurnal swing</h3>
+            <p class="cadence-copy">Cold mountain nights and midday Mediterranean sun build deep crimson flesh and crisp natural malic-citric balance across every Tarocco grove.</p>
+          </article>
+          <article class="cadence-item">
+            <span class="cadence-index">02</span>
+            <h3 class="cadence-title">Overnight peel infusion</h3>
+            <p class="cadence-copy">Unwaxed zest strips steep for 14 hours in chilled spring water before blending, capturing volatile limonene without synthetic flavouring.</p>
+          </article>
+          <article class="cadence-item">
+            <span class="cadence-index">03</span>
+            <h3 class="cadence-title">High-pressure micro-fizz</h3>
+            <p class="cadence-copy">Carbonated at 5.4 g/L CO₂ inside light-shielded 330 ml aluminum cans so colour, aroma, and snap hold steady to the final pour.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Find a Cold Can -->
+    <section id="stockists" class="chapter chapter-espresso" aria-labelledby="heading-stockists">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <p class="chapter-kicker">03 / Find a Cold Can</p>
+          <h2 id="heading-stockists" class="chapter-title">Chilled stockists &amp; trade</h2>
+        </div>
+
+        <div class="stockist-grid reveal">
+          <div class="stockist-directory">
+            <div class="city-tabs" role="tablist" aria-label="Filter stockists by city">
+              <button type="button" class="city-tab is-active" role="tab" data-city="all" aria-selected="true" aria-controls="stockist-list" tabindex="0">All Cities</button>
+              <button type="button" class="city-tab" role="tab" data-city="catania" aria-selected="false" aria-controls="stockist-list" tabindex="-1">Catania</button>
+              <button type="button" class="city-tab" role="tab" data-city="milan" aria-selected="false" aria-controls="stockist-list" tabindex="-1">Milan</button>
+              <button type="button" class="city-tab" role="tab" data-city="london" aria-selected="false" aria-controls="stockist-list" tabindex="-1">London</button>
+              <button type="button" class="city-tab" role="tab" data-city="berlin" aria-selected="false" aria-controls="stockist-list" tabindex="-1">Berlin</button>
+            </div>
+
+            <p class="sr-only" id="stockist-status" aria-live="polite" aria-atomic="true">Showing 8 stockists across 4 cities.</p>
+
+            <ul class="stockist-list" id="stockist-list">
+              <li class="stockist-row" data-city="catania">
+                <div>
+                  <span class="stockist-city">Catania</span>
+                  <h3 class="stockist-name">Bottega Etnea</h3>
+                  <p class="stockist-street">Via Crociferi, Centro Storico</p>
+                </div>
+                <span class="stockist-format">330 ml · 12-packs</span>
+              </li>
+              <li class="stockist-row" data-city="catania">
+                <div>
+                  <span class="stockist-city">Catania</span>
+                  <h3 class="stockist-name">Bar Piscaria</h3>
+                  <p class="stockist-street">Piazza Duomo, Mercato</p>
+                </div>
+                <span class="stockist-format">Chilled single cans</span>
+              </li>
+              <li class="stockist-row" data-city="milan">
+                <div>
+                  <span class="stockist-city">Milan</span>
+                  <h3 class="stockist-name">Alimentari Isola</h3>
+                  <p class="stockist-street">Via Borsieri, Isola</p>
+                </div>
+                <span class="stockist-format">330 ml · 12-packs</span>
+              </li>
+              <li class="stockist-row" data-city="milan">
+                <div>
+                  <span class="stockist-city">Milan</span>
+                  <h3 class="stockist-name">Vini &amp; Agrumi Porta Romana</h3>
+                  <p class="stockist-street">Corso Lodi, Porta Romana</p>
+                </div>
+                <span class="stockist-format">Chilled fridge</span>
+              </li>
+              <li class="stockist-row" data-city="london">
+                <div>
+                  <span class="stockist-city">London</span>
+                  <h3 class="stockist-name">Shacklewell Pantry</h3>
+                  <p class="stockist-street">Kingsland High Street, Hackney</p>
+                </div>
+                <span class="stockist-format">330 ml · 12-packs</span>
+              </li>
+              <li class="stockist-row" data-city="london">
+                <div>
+                  <span class="stockist-city">London</span>
+                  <h3 class="stockist-name">Borough Citrus Bar</h3>
+                  <p class="stockist-street">Stoney Street, Southwark</p>
+                </div>
+                <span class="stockist-format">Chilled single cans</span>
+              </li>
+              <li class="stockist-row" data-city="berlin">
+                <div>
+                  <span class="stockist-city">Berlin</span>
+                  <h3 class="stockist-name">Späti Oranien</h3>
+                  <p class="stockist-street">Oranienstraße, Kreuzberg</p>
+                </div>
+                <span class="stockist-format">Chilled fridge</span>
+              </li>
+              <li class="stockist-row" data-city="berlin">
+                <div>
+                  <span class="stockist-city">Berlin</span>
+                  <h3 class="stockist-name">Mitte Bottleshop</h3>
+                  <p class="stockist-street">Torstraße, Mitte</p>
+                </div>
+                <span class="stockist-format">330 ml · 12-packs</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="trade-card">
+            <p class="trade-kicker">HOSPITALITY &amp; RETAIL</p>
+            <h3 class="trade-title">Request a 6-can trade sample box</h3>
+            <p class="trade-copy">Includes two cans of each Sicilian press shipped chilled for menu tastings and fridge trials.</p>
+
+            <form id="trade-form" class="trade-form" novalidate>
+              <div class="field-group">
+                <label for="trade-venue">Venue or shop name</label>
+                <input id="trade-venue" name="venue" type="text" autocomplete="organization" placeholder="e.g. Bar Centrale" required>
+              </div>
+
+              <div class="field-group">
+                <label for="trade-email">Work email</label>
+                <input id="trade-email" name="email" type="email" autocomplete="email" placeholder="buyer@venue.example" required>
+              </div>
+
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="trade-city">City</label>
+                  <select id="trade-city" name="city" required>
+                    <option value="">Select city</option>
+                    <option value="Catania">Catania</option>
+                    <option value="Milan">Milan</option>
+                    <option value="London">London</option>
+                    <option value="Berlin">Berlin</option>
+                    <option value="Other EU / UK">Other EU / UK</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label for="trade-volume">Monthly crates</label>
+                  <select id="trade-volume" name="volume" required>
+                    <option value="4-12">4–12 crates</option>
+                    <option value="13-40">13–40 crates</option>
+                    <option value="40+">40+ crates</option>
+                  </select>
+                </div>
+              </div>
+
+              <p class="form-error" id="trade-error" role="alert" hidden></p>
+
+              <button type="submit" class="btn-aqua-block">Request Sample Box</button>
+            </form>
+
+            <div class="trade-confirmation" id="trade-confirmation" hidden>
+              <p class="confirm-badge">SAMPLE BOX REGISTERED</p>
+              <h4 class="confirm-heading">Cold dispatch queued</h4>
+              <p class="confirm-summary" id="trade-confirm-summary"></p>
+              <button type="button" class="btn-reset" id="trade-reset-btn">Send another request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <p class="footer-origin">SANGUINA BEVERAGES · PRESSED IN CATANIA, SICILY · 330 ML RECYCLABLE ALUMINUM</p>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#home">Top</a>
+          <a href="#flavours">Flavours</a>
+          <a href="#origin">Etna Harvest</a>
+          <a href="#stockists">Stockists</a>
+          <a href="mailto:trade@sanguina.example">trade@sanguina.example</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <p class="footer-wordmark">SANGUINA</p>
+    </div>
+  </footer>
+
+  <!-- Crate Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="crate-drawer"
+    id="crate-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <p class="drawer-kicker">CHILLED DISPATCH</p>
+        <h2 id="drawer-title" class="drawer-title">Your 12-Pack Crate</h2>
+      </div>
+      <button type="button" class="drawer-close" id="close-bag-btn" aria-label="Close crate bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-empty" id="drawer-empty">
+        <p class="empty-code">00 CRATES</p>
+        <p class="empty-copy">Your chilled crate is empty. Pick a Sicilian press to add a 12-can pack.</p>
+        <button type="button" class="btn-primary" id="empty-add-tarocco">Add Tarocco 12-pack €32</button>
+      </div>
+
+      <ul class="crate-items" id="crate-items" hidden></ul>
+    </div>
+
+    <div class="drawer-footer" id="drawer-footer" hidden>
+      <dl class="checkout-summary">
+        <div class="summary-row">
+          <dt>Total Cans</dt>
+          <dd id="summary-cans">0 cans</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Chilled Courier</dt>
+          <dd id="summary-shipping">€6.00</dd>
+        </div>
+        <div class="summary-row summary-total">
+          <dt>Crate Total</dt>
+          <dd id="summary-total">€0.00</dd>
+        </div>
+      </dl>
+
+      <button type="button" class="btn-aqua-block" id="checkout-btn">Confirm Crate Order</button>
+      <p class="checkout-note" id="checkout-status" role="status" aria-live="polite" hidden></p>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
