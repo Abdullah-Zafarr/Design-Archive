@@ -2,87 +2,6 @@
 
 A curated archive of 73 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
-## Flagship Index (`main` branch)
-
-Only structurally distinct flagship designs live on `main`. Color swaps and template-twin variants live on `similar-designs`.
-
-| # | Brand / Utility | Palette | Folder |
-| :---: | :--- | :--- | :--- |
-| 01 | **SANGUINA** Tarocco Blood Orange Soda | Blood Orange, Cream, Aqua | [sodabrand_bloodorange+cream+aqua](./sodabrand_bloodorange+cream+aqua/README.md) |
-| 02 | **Atelier 964** Air-Cooled Restomod Studio | Obsidian Black, Off-White, Mint Green | [sportscarstudio_obsidianblack+offwhite+mintgreen](./sportscarstudio_obsidianblack+offwhite+mintgreen/README.md) |
-| 03 | **VOGUE** Monochrome Editorial | Skeleton Cream, Deep Black, Pine Green | [fashioneditorial_skeletoncream+deepblack+pinegreen](./fashioneditorial_skeletoncream+deepblack+pinegreen/README.md) |
-| 04 | **BRAVEHOUSE** Creative Studio | Tangerine, Black, Cobalt Blue | [creativeagency_tangerine+black+cobaltblue](./creativeagency_tangerine+black+cobaltblue/README.md) |
-| 05 | **STRATA** Running Shoes | Deep Violet, Off-White, Electric Lime | [runningshoes_deepviolet+white+electriclime](./runningshoes_deepviolet+white+electriclime/README.md) |
-| 06 | **OLTREMARE** Hand-Ground Pigments | Peach Plaster, Terracotta, Ultramarine | [pigmentshop_peachplaster+terracotta+ultramarine](./pigmentshop_peachplaster+terracotta+ultramarine/README.md) |
-| 07 | **ALTAVAL** Ski Resort | Baby Blue, Indigo Navy, Bumblebee Yellow | [skiresort_babyblue+indigonavy+bumblebeeyellow](./skiresort_babyblue+indigonavy+bumblebeeyellow/README.md) |
-| 08 | **KOICHA** Uji Matcha | Deep Plum, Rice White, Matcha Green | [tearoom_deepplum+ricewhite+matchagreen](./tearoom_deepplum+ricewhite+matchagreen/README.md) |
-| 09 | **CAPELINA** Positano Millinery | Butter Yellow, Chocolate, Cobalt | [hatbrand_butteryellow+chocolate+cobalt](./hatbrand_butteryellow+chocolate+cobalt/README.md) |
-| 10 | **FORME** Architecture Studio | Persian Blue, Cream, Amber | [architecturestudio_persianblue+cream+amber](./architecturestudio_persianblue+cream+amber/README.md) |
-| 11 | **Aspro Hotel** Kimolos | Whitewash, Olive Green, Bougainvillea Pink | [boutiquehotel_whitewash+olivegreen+bougainvilleapink](./boutiquehotel_whitewash+olivegreen+bougainvilleapink/README.md) |
-| 12 | **YUZU** Sparkling Citrus | Mandarin Orange, Forest Green, Crest Yellow | [sparklingbeverage_mandarinorange+forestgreen+crestyellow](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/README.md) |
-| 13 | **KUURA** Lake Sauna & Ice Hole | Blue Snow, Frost White, Amber Light | [lakesauna_bluesnow+frostwhite+amberlight](./lakesauna_bluesnow+frostwhite+amberlight/README.md) |
-| 14 | **LINNAEA** Butterfly House | Old Paper, Deep Umber, Morpho Blue | [butterflyhouse_oldpaper+deepumber+morphoblue](./butterflyhouse_oldpaper+deepumber+morphoblue/README.md) |
-| 15 | **HACKLE SUPPLY CO.** Fly Tying | Damson, Vellum, Chartreuse | [flytying_damson+vellum+chartreuse](./flytying_damson+vellum+chartreuse/README.md) |
-| 16 | **HANARE** Kyoto Ryokan | Stone Grey, Deep Indigo, Vermilion | [ryokanhotel_stonegrey+deepindigo+vermilion](./ryokanhotel_stonegrey+deepindigo+vermilion/README.md) |
-| 17 | **VELOUR** Wireless Earbuds | Black, Off-White, Hot Pink | [earbuds_black+white+hotpink](./earbuds_black+white+hotpink/README.md) |
-| 18 | **ATELIER RUO** Ceramics Studio | Raw Clay, Iron Brown, Turquoise | [ceramicsstudio_rawclay+ironbrown+turquoise](./ceramicsstudio_rawclay+ironbrown+turquoise/README.md) |
-| 19 | **Enormous Tunes** Nora En Pure | Cobalt Blue, Snow White, Signal Red | [musiclabel_cobaltblue+snowwhite+signalred](./musiclabel_cobaltblue+snowwhite+signalred/README.md) |
-| 20 | **Designova** Agency | Obsidian Black, Blaze Orange, Glacier Blue | [designagency_obsidianblack+blazeorange+glacierblue](./designagency_obsidianblack+blazeorange+glacierblue/README.md) |
-| 21 | **BASEMENT SEVEN** Jazz Cellar | Cream Paper, Riso Teal, Fluorescent Pink | [jazzclub_creampaper+risoteal+fluorescentpink](./jazzclub_creampaper+risoteal+fluorescentpink/README.md) |
-| 22 | **Fold** Dance House | Deep Teal, Ice White, Magenta Pink | [dancehouse_deepteal+icewhite+magentapink](./dancehouse_deepteal+icewhite+magentapink/README.md) |
-| 23 | **AMARENA** Torino Gelateria | Butter, Roast, Morello | [gelateria_butter+roast+morello](./gelateria_butter+roast+morello/README.md) |
-| 24 | **Kinetic** Motion Studio | Tangerine Orange, White, Acid Lime | [motionstudio_tangerineorange+white+acidlime](./motionstudio_tangerineorange+white+acidlime/README.md) |
-| 25 | **FluxEdit** AI Video Editor | Midnight Black, Electric Blue, Cantaloupe Orange | [videoeditor_midnightblack+electricblue+cantaloupeorange](./videoeditor_midnightblack+electricblue+cantaloupeorange/README.md) |
-| 26 | **OFFSET OFFICE** Guilloché Press | Newsprint, Ultramarine, Geranium | [printpress_newsprint+ultramarine+geranium](./printpress_newsprint+ultramarine+geranium/README.md) |
-| 27 | **KALDA** Glacier Expeditions | Black Basalt, Bone, Glacier Blue | [glaciertours_blackbasalt+bone+glacierblue](./glaciertours_blackbasalt+bone+glacierblue/README.md) |
-| 28 | **Yankee** Streetwear Capsule | Warm Paper, Cobalt Blue, Hot Pink | [streetwear_warmpaper+cobaltblue+hotpink](./streetwear_warmpaper+cobaltblue+hotpink/README.md) |
-| 29 | **NOCTURNE** After Dark Cultural Journal | Obsidian Black, Cobalt Blue, Vermilion Red | [culturaljournal_obsidianblack+cobaltblue+vermilionred](./culturaljournal_obsidianblack+cobaltblue+vermilionred/README.md) |
-| 30 | **VELLUTO** Made-to-Order Sofas | Lilac, Deep Plum, Velvet Green | [furnitureshop_lilac+deepplum+velvetgreen](./furnitureshop_lilac+deepplum+velvetgreen/README.md) |
-| 31 | **ORA GARDA** Sailing School | Lake Blue, Navy, Sun Yellow | [sailingschool_lakeblue+navy+sunyellow](./sailingschool_lakeblue+navy+sunyellow/README.md) |
-| 32 | **SOMA®** Digital Studio | Deep Plum, Electric Violet, Acid Lime | [creativeagency_deepplum+electricviolet+acidlime](./creativeagency_deepplum+electricviolet+acidlime/README.md) |
-| 33 | **MindVision** Neural Telemetry | Cloudy White, Galactic Violet, Bubblegum Pink | [neurotech_cloudywhite+galacticviolet+bubblegumpink](./neurotech_cloudywhite+galacticviolet+bubblegumpink/README.md) |
-| 34 | **RITMO LISBOA** Ribbon Finals | Petrol Blue, Ivory, Saffron Gold | [rhythmicgymnastics_petrolblue+ivory+saffrongold](./rhythmicgymnastics_petrolblue+ivory+saffrongold/README.md) |
-| 35 | **Citra** Sparkling Lemonade | Lemon Yellow, Charcoal, Electric Lavender | [lemonade_lemonyellow+charcoal+electriclavender](./lemonade_lemonyellow+charcoal+electriclavender/README.md) |
-| 36 | **CRUX** Climbing Rope | Midnight Blue, Moonlight White, Leafy Lemon | [climbingrope_midnightblue+moonlightwhite+leafylemon](./climbingrope_midnightblue+moonlightwhite+leafylemon/README.md) |
-| 37 | **VETRERIA BRINA** Murano Glassworks | Rose Marble, Oxblood, Jade Green | [glassworks_rosemarble+oxblood+jadegreen](./glassworks_rosemarble+oxblood+jadegreen/README.md) |
-| 38 | **STRAND** Next-Gen Wearables | Deep Burgundy, Warm Cream, Scarlet Red | [wearabletech_burgundy+warmcream+scarlet](./wearabletech_burgundy+warmcream+scarlet/README.md) |
-| 39 | **Visionary Intelligence** AI Consulting | Seal Blue, Navy Blue, Crimson Pink | [aiconsulting_sealblue+navyblue+crimsonpink](./aiconsulting_sealblue+navyblue+crimsonpink/README.md) |
-| 40 | **VERDANÉ** Living Terrarium Studio | Sage Green, Concrete Grey, Burnt Amber | [terrariumstudio_sagegreen+concretegrey+burntamber](./terrariumstudio_sagegreen+concretegrey+burntamber/README.md) |
-| 41 | **Big Leaf Energy** Plant Shop | Forest, Cream, Coral | [plantshop_forest+cream+coral](./plantshop_forest+cream+coral/README.md) |
-| 42 | **LUMEN AQUARIUM** Biolume Marine | Deep Sea Blue, Foam White, Sunset Orange | [aquarium_deepseablue+foamwhite+sunsetorange](./aquarium_deepseablue+foamwhite+sunsetorange/README.md) |
-| 43 | **Modern Heritage** Autumn Collection | Cerulean Blue, Warm Ivory, Vintage Crimson | [heritagefashion_ceruleanblue+warmivory+crimsonred](./heritagefashion_ceruleanblue+warmivory+crimsonred/README.md) |
-| 44 | **Triana Flamenco Festival** | Deep Teal, Bone, Magenta | [flamencofestival_deepteal+bone+magenta](./flamencofestival_deepteal+bone+magenta/README.md) |
-| 45 | **Flowform** Performance Marketing | Linen Cream, Deep Black, Psychedelic Blue | [marketingagency_linencream+deepblack+psychedelicblue](./marketingagency_linencream+deepblack+psychedelicblue/README.md) |
-| 46 | **BASE CLUB** SocialFi | Red Orange, Snowy White, Yellow Punk | [socialclub_redorange+snowywhite+yellowpunk](./socialclub_redorange+snowywhite+yellowpunk/README.md) |
-| 47 | **Rawables.** Graphics Vault | Onyx Black, Electric Indigo, Tropical Mint | [graphicassets_onyxblack+electricindigo+tropicalmint](./graphicassets_onyxblack+electricindigo+tropicalmint/README.md) |
-| 48 | **ARC** Global Finance | Flamingo Pink, Plum Pink, Electric Blue | [fintech_flamingopink+plumpink+electricblue](./fintech_flamingopink+plumpink+electricblue/README.md) |
-| 49 | **Vesper** Motion & Interaction Layer | Obsidian, Indigo, Mint | [motionlayer_obsidian+indigo+mint](./motionlayer_obsidian+indigo+mint/README.md) |
-| 50 | **SWEET TAPE** Masking Tape Brand | Fiery Orange, Sunshine Yellow, Neon Lime Green | [stationerybrand_fieryorange+sunshineyellow+neonlime](./stationerybrand_fieryorange+sunshineyellow+neonlime/README.md) |
-| 51 | **Lunar Oasis** Desert Residences | Powder Blue, Soft Lavender White, Warm Sunset Peach | [realestate_powderblue+lavenderwhite+sunsetpeach](./realestate_powderblue+lavenderwhite+sunsetpeach/README.md) |
-| 52 | **Crestline Golf** Sanctuary Club | Deep Midnight Teal, Soft Pearl, Vibrant Neon Lime | [golfclub_midnightteal+softpearl+neonlime](./golfclub_midnightteal+softpearl+neonlime/README.md) |
-| 53 | **Yankees** Atelier Lookbook | Soft Sand, Mocha Green, Watermelon Pink | [fashionlookbook_softsand+mochagreen+watermelonpink](./fashionlookbook_softsand+mochagreen+watermelonpink/README.md) |
-| 54 | **Relay** Autonomous Workflow Handoffs | Obsidian, Smoke Glass, Electric Lime | [workflowautomation_obsidian+smokeglass+electriclime](./workflowautomation_obsidian+smokeglass+electriclime/README.md) |
-| 55 | **UPFLUENCE** Creator Growth | Sky Blue, Cloudy White, Amber Red | [creatoragency_skyblue+cloudywhite+amberred](./creatoragency_skyblue+cloudywhite+amberred/README.md) |
-| 56 | **Monolith Studio** Featured Work | Mint Green, Pure Black, Vivid Red | [brandstudio_mintgreen+pureblack+vividred](./brandstudio_mintgreen+pureblack+vividred/README.md) |
-| 57 | **Pelmatech Tactile** Health Companion | Pearl White, Deep Plum, Berry Pink | [healthcompanion_pearlwhite+deepplum+berrypink](./healthcompanion_pearlwhite+deepplum+berrypink/README.md) |
-| 58 | **Recognito.** Web3 Security | Obsidian Black, White, Flame Orange | [web3security_obsidianblack+white+flameorange](./web3security_obsidianblack+white+flameorange/README.md) |
-| 59 | **BAREFOOT** Surf Sandals | Navy, Sand, Tangerine | [sandalbrand_navy+sand+tangerine](./sandalbrand_navy+sand+tangerine/README.md) |
-| 60 | **LUMORA** Illustration Studio | Ink Black, Warm Ivory, Electric Teal | [illustrationstudio_inkblack+warmivory+electricteal](./illustrationstudio_inkblack+warmivory+electricteal/README.md) |
-| 61 | **BLUE BLOOM** Botanical Study | Midnight Navy, Cobalt Blue, Bright Red | [botanicalstudio_midnightnavy+cobaltblue+brightred](./botanicalstudio_midnightnavy+cobaltblue+brightred/README.md) |
-| 62 | **IMPACT** Strategy Studio | Deep Graphite, Soft Cloud White, Sunshine Yellow | [creativestudio_deepgraphite+cloudwhite+sunshineyellow](./creativestudio_deepgraphite+cloudwhite+sunshineyellow/README.md) |
-| 63 | **Transform9+** Voice AI | Sapphire Blue, Ocean Blue, Neon Jade | [voiceai_sapphireblue+oceanblue+neonjade](./voiceai_sapphireblue+oceanblue+neonjade/README.md) |
-| 64 | **Fernhill** Garden Architecture | Forest Green, Warm Sand, Clay | [landscaping_forestgreen+warmsand+clay](./landscaping_forestgreen+warmsand+clay/README.md) |
-| 65 | **SILENT POWER** Eyewear | Egyptian Blue, Stone Blue, Scarlet Red | [eyewearbrand_egyptianblue+stoneblue+scarletred](./eyewearbrand_egyptianblue+stoneblue+scarletred/README.md) |
-| 66 | **FIELD / FORM** Landscape Studio | Charcoal, Earth Brown, Burnt Amber | [landscapefilm_charcoal+earthbrown+burntamber](./landscapefilm_charcoal+earthbrown+burntamber/README.md) |
-| 67 | **Pelmatech** Health Companion | Royal Purple, White, Sunglow Gold | [healthcompanion_royalpurple+white+sunglowgold](./healthcompanion_royalpurple+white+sunglowgold/README.md) |
-| 68 | **Ridgeline** Architectural Roofing | Slate Charcoal, Off-White, Safety Orange | [roofing_slatecharcoal+offwhite+safetyorange](./roofing_slatecharcoal+offwhite+safetyorange/README.md) |
-| 69 | **.31 FOR 31** Horror Tape Archive | Jet Black, Muted Moss Green, Neon Emerald Green | [horrorarchive_jetblack+mossgreen+neonemerald](./horrorarchive_jetblack+mossgreen+neonemerald/README.md) |
-| 70 | **Northgate** Heating Engineering | Deep Navy, White, Clay | [heatingservice_deepnavy+white+clay](./heatingservice_deepnavy+white+clay/README.md) |
-| 71 | **Ventura** Strategy Firm | Void Black, Crisp White, Chromatic Spectrum | [strategyfirm_voidblack+white+chromaticspectrum](./strategyfirm_voidblack+white+chromaticspectrum/README.md) |
-| 72 | **SIDE A SOCIETY** Vinyl Club | Dusty Purple, Charcoal, Gold | [vinylclub_dustypurple+charcoal+gold](./vinylclub_dustypurple+charcoal+gold/README.md) |
-| 73 | **FROMZER(O)** Interactive Web Studio | Obsidian, Warm Gold, Crimson Red | [webstudio_obsidian+warmgold+crimsonred](./webstudio_obsidian+warmgold+crimsonred/README.md) |
----
-
 ## Visual Showcase
 
 ### 01. SANGUINA — Tarocco Blood Orange Soda
@@ -1177,6 +1096,88 @@ Obsidian `#070506` · Warm Gold `#F2D27A` · Crimson Red `#E33339` · [Open desi
 ![FROMZER(O) Interactive Web Studio full desktop](./webstudio_obsidian+warmgold+crimsonred/screenshots/full-desktop.webp)
 
 </details>
+
+---
+
+## Flagship Index (`main` branch)
+
+Only structurally distinct flagship designs live on `main`. Color swaps and template-twin variants live on `similar-designs`.
+
+| # | Brand / Utility | Palette | Folder |
+| :---: | :--- | :--- | :--- |
+| 01 | **SANGUINA** Tarocco Blood Orange Soda | Blood Orange, Cream, Aqua | [sodabrand_bloodorange+cream+aqua](./sodabrand_bloodorange+cream+aqua/README.md) |
+| 02 | **Atelier 964** Air-Cooled Restomod Studio | Obsidian Black, Off-White, Mint Green | [sportscarstudio_obsidianblack+offwhite+mintgreen](./sportscarstudio_obsidianblack+offwhite+mintgreen/README.md) |
+| 03 | **VOGUE** Monochrome Editorial | Skeleton Cream, Deep Black, Pine Green | [fashioneditorial_skeletoncream+deepblack+pinegreen](./fashioneditorial_skeletoncream+deepblack+pinegreen/README.md) |
+| 04 | **BRAVEHOUSE** Creative Studio | Tangerine, Black, Cobalt Blue | [creativeagency_tangerine+black+cobaltblue](./creativeagency_tangerine+black+cobaltblue/README.md) |
+| 05 | **STRATA** Running Shoes | Deep Violet, Off-White, Electric Lime | [runningshoes_deepviolet+white+electriclime](./runningshoes_deepviolet+white+electriclime/README.md) |
+| 06 | **OLTREMARE** Hand-Ground Pigments | Peach Plaster, Terracotta, Ultramarine | [pigmentshop_peachplaster+terracotta+ultramarine](./pigmentshop_peachplaster+terracotta+ultramarine/README.md) |
+| 07 | **ALTAVAL** Ski Resort | Baby Blue, Indigo Navy, Bumblebee Yellow | [skiresort_babyblue+indigonavy+bumblebeeyellow](./skiresort_babyblue+indigonavy+bumblebeeyellow/README.md) |
+| 08 | **KOICHA** Uji Matcha | Deep Plum, Rice White, Matcha Green | [tearoom_deepplum+ricewhite+matchagreen](./tearoom_deepplum+ricewhite+matchagreen/README.md) |
+| 09 | **CAPELINA** Positano Millinery | Butter Yellow, Chocolate, Cobalt | [hatbrand_butteryellow+chocolate+cobalt](./hatbrand_butteryellow+chocolate+cobalt/README.md) |
+| 10 | **FORME** Architecture Studio | Persian Blue, Cream, Amber | [architecturestudio_persianblue+cream+amber](./architecturestudio_persianblue+cream+amber/README.md) |
+| 11 | **Aspro Hotel** Kimolos | Whitewash, Olive Green, Bougainvillea Pink | [boutiquehotel_whitewash+olivegreen+bougainvilleapink](./boutiquehotel_whitewash+olivegreen+bougainvilleapink/README.md) |
+| 12 | **YUZU** Sparkling Citrus | Mandarin Orange, Forest Green, Crest Yellow | [sparklingbeverage_mandarinorange+forestgreen+crestyellow](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/README.md) |
+| 13 | **KUURA** Lake Sauna & Ice Hole | Blue Snow, Frost White, Amber Light | [lakesauna_bluesnow+frostwhite+amberlight](./lakesauna_bluesnow+frostwhite+amberlight/README.md) |
+| 14 | **LINNAEA** Butterfly House | Old Paper, Deep Umber, Morpho Blue | [butterflyhouse_oldpaper+deepumber+morphoblue](./butterflyhouse_oldpaper+deepumber+morphoblue/README.md) |
+| 15 | **HACKLE SUPPLY CO.** Fly Tying | Damson, Vellum, Chartreuse | [flytying_damson+vellum+chartreuse](./flytying_damson+vellum+chartreuse/README.md) |
+| 16 | **HANARE** Kyoto Ryokan | Stone Grey, Deep Indigo, Vermilion | [ryokanhotel_stonegrey+deepindigo+vermilion](./ryokanhotel_stonegrey+deepindigo+vermilion/README.md) |
+| 17 | **VELOUR** Wireless Earbuds | Black, Off-White, Hot Pink | [earbuds_black+white+hotpink](./earbuds_black+white+hotpink/README.md) |
+| 18 | **ATELIER RUO** Ceramics Studio | Raw Clay, Iron Brown, Turquoise | [ceramicsstudio_rawclay+ironbrown+turquoise](./ceramicsstudio_rawclay+ironbrown+turquoise/README.md) |
+| 19 | **Enormous Tunes** Nora En Pure | Cobalt Blue, Snow White, Signal Red | [musiclabel_cobaltblue+snowwhite+signalred](./musiclabel_cobaltblue+snowwhite+signalred/README.md) |
+| 20 | **Designova** Agency | Obsidian Black, Blaze Orange, Glacier Blue | [designagency_obsidianblack+blazeorange+glacierblue](./designagency_obsidianblack+blazeorange+glacierblue/README.md) |
+| 21 | **BASEMENT SEVEN** Jazz Cellar | Cream Paper, Riso Teal, Fluorescent Pink | [jazzclub_creampaper+risoteal+fluorescentpink](./jazzclub_creampaper+risoteal+fluorescentpink/README.md) |
+| 22 | **Fold** Dance House | Deep Teal, Ice White, Magenta Pink | [dancehouse_deepteal+icewhite+magentapink](./dancehouse_deepteal+icewhite+magentapink/README.md) |
+| 23 | **AMARENA** Torino Gelateria | Butter, Roast, Morello | [gelateria_butter+roast+morello](./gelateria_butter+roast+morello/README.md) |
+| 24 | **Kinetic** Motion Studio | Tangerine Orange, White, Acid Lime | [motionstudio_tangerineorange+white+acidlime](./motionstudio_tangerineorange+white+acidlime/README.md) |
+| 25 | **FluxEdit** AI Video Editor | Midnight Black, Electric Blue, Cantaloupe Orange | [videoeditor_midnightblack+electricblue+cantaloupeorange](./videoeditor_midnightblack+electricblue+cantaloupeorange/README.md) |
+| 26 | **OFFSET OFFICE** Guilloché Press | Newsprint, Ultramarine, Geranium | [printpress_newsprint+ultramarine+geranium](./printpress_newsprint+ultramarine+geranium/README.md) |
+| 27 | **KALDA** Glacier Expeditions | Black Basalt, Bone, Glacier Blue | [glaciertours_blackbasalt+bone+glacierblue](./glaciertours_blackbasalt+bone+glacierblue/README.md) |
+| 28 | **Yankee** Streetwear Capsule | Warm Paper, Cobalt Blue, Hot Pink | [streetwear_warmpaper+cobaltblue+hotpink](./streetwear_warmpaper+cobaltblue+hotpink/README.md) |
+| 29 | **NOCTURNE** After Dark Cultural Journal | Obsidian Black, Cobalt Blue, Vermilion Red | [culturaljournal_obsidianblack+cobaltblue+vermilionred](./culturaljournal_obsidianblack+cobaltblue+vermilionred/README.md) |
+| 30 | **VELLUTO** Made-to-Order Sofas | Lilac, Deep Plum, Velvet Green | [furnitureshop_lilac+deepplum+velvetgreen](./furnitureshop_lilac+deepplum+velvetgreen/README.md) |
+| 31 | **ORA GARDA** Sailing School | Lake Blue, Navy, Sun Yellow | [sailingschool_lakeblue+navy+sunyellow](./sailingschool_lakeblue+navy+sunyellow/README.md) |
+| 32 | **SOMA®** Digital Studio | Deep Plum, Electric Violet, Acid Lime | [creativeagency_deepplum+electricviolet+acidlime](./creativeagency_deepplum+electricviolet+acidlime/README.md) |
+| 33 | **MindVision** Neural Telemetry | Cloudy White, Galactic Violet, Bubblegum Pink | [neurotech_cloudywhite+galacticviolet+bubblegumpink](./neurotech_cloudywhite+galacticviolet+bubblegumpink/README.md) |
+| 34 | **RITMO LISBOA** Ribbon Finals | Petrol Blue, Ivory, Saffron Gold | [rhythmicgymnastics_petrolblue+ivory+saffrongold](./rhythmicgymnastics_petrolblue+ivory+saffrongold/README.md) |
+| 35 | **Citra** Sparkling Lemonade | Lemon Yellow, Charcoal, Electric Lavender | [lemonade_lemonyellow+charcoal+electriclavender](./lemonade_lemonyellow+charcoal+electriclavender/README.md) |
+| 36 | **CRUX** Climbing Rope | Midnight Blue, Moonlight White, Leafy Lemon | [climbingrope_midnightblue+moonlightwhite+leafylemon](./climbingrope_midnightblue+moonlightwhite+leafylemon/README.md) |
+| 37 | **VETRERIA BRINA** Murano Glassworks | Rose Marble, Oxblood, Jade Green | [glassworks_rosemarble+oxblood+jadegreen](./glassworks_rosemarble+oxblood+jadegreen/README.md) |
+| 38 | **STRAND** Next-Gen Wearables | Deep Burgundy, Warm Cream, Scarlet Red | [wearabletech_burgundy+warmcream+scarlet](./wearabletech_burgundy+warmcream+scarlet/README.md) |
+| 39 | **Visionary Intelligence** AI Consulting | Seal Blue, Navy Blue, Crimson Pink | [aiconsulting_sealblue+navyblue+crimsonpink](./aiconsulting_sealblue+navyblue+crimsonpink/README.md) |
+| 40 | **VERDANÉ** Living Terrarium Studio | Sage Green, Concrete Grey, Burnt Amber | [terrariumstudio_sagegreen+concretegrey+burntamber](./terrariumstudio_sagegreen+concretegrey+burntamber/README.md) |
+| 41 | **Big Leaf Energy** Plant Shop | Forest, Cream, Coral | [plantshop_forest+cream+coral](./plantshop_forest+cream+coral/README.md) |
+| 42 | **LUMEN AQUARIUM** Biolume Marine | Deep Sea Blue, Foam White, Sunset Orange | [aquarium_deepseablue+foamwhite+sunsetorange](./aquarium_deepseablue+foamwhite+sunsetorange/README.md) |
+| 43 | **Modern Heritage** Autumn Collection | Cerulean Blue, Warm Ivory, Vintage Crimson | [heritagefashion_ceruleanblue+warmivory+crimsonred](./heritagefashion_ceruleanblue+warmivory+crimsonred/README.md) |
+| 44 | **Triana Flamenco Festival** | Deep Teal, Bone, Magenta | [flamencofestival_deepteal+bone+magenta](./flamencofestival_deepteal+bone+magenta/README.md) |
+| 45 | **Flowform** Performance Marketing | Linen Cream, Deep Black, Psychedelic Blue | [marketingagency_linencream+deepblack+psychedelicblue](./marketingagency_linencream+deepblack+psychedelicblue/README.md) |
+| 46 | **BASE CLUB** SocialFi | Red Orange, Snowy White, Yellow Punk | [socialclub_redorange+snowywhite+yellowpunk](./socialclub_redorange+snowywhite+yellowpunk/README.md) |
+| 47 | **Rawables.** Graphics Vault | Onyx Black, Electric Indigo, Tropical Mint | [graphicassets_onyxblack+electricindigo+tropicalmint](./graphicassets_onyxblack+electricindigo+tropicalmint/README.md) |
+| 48 | **ARC** Global Finance | Flamingo Pink, Plum Pink, Electric Blue | [fintech_flamingopink+plumpink+electricblue](./fintech_flamingopink+plumpink+electricblue/README.md) |
+| 49 | **Vesper** Motion & Interaction Layer | Obsidian, Indigo, Mint | [motionlayer_obsidian+indigo+mint](./motionlayer_obsidian+indigo+mint/README.md) |
+| 50 | **SWEET TAPE** Masking Tape Brand | Fiery Orange, Sunshine Yellow, Neon Lime Green | [stationerybrand_fieryorange+sunshineyellow+neonlime](./stationerybrand_fieryorange+sunshineyellow+neonlime/README.md) |
+| 51 | **Lunar Oasis** Desert Residences | Powder Blue, Soft Lavender White, Warm Sunset Peach | [realestate_powderblue+lavenderwhite+sunsetpeach](./realestate_powderblue+lavenderwhite+sunsetpeach/README.md) |
+| 52 | **Crestline Golf** Sanctuary Club | Deep Midnight Teal, Soft Pearl, Vibrant Neon Lime | [golfclub_midnightteal+softpearl+neonlime](./golfclub_midnightteal+softpearl+neonlime/README.md) |
+| 53 | **Yankees** Atelier Lookbook | Soft Sand, Mocha Green, Watermelon Pink | [fashionlookbook_softsand+mochagreen+watermelonpink](./fashionlookbook_softsand+mochagreen+watermelonpink/README.md) |
+| 54 | **Relay** Autonomous Workflow Handoffs | Obsidian, Smoke Glass, Electric Lime | [workflowautomation_obsidian+smokeglass+electriclime](./workflowautomation_obsidian+smokeglass+electriclime/README.md) |
+| 55 | **UPFLUENCE** Creator Growth | Sky Blue, Cloudy White, Amber Red | [creatoragency_skyblue+cloudywhite+amberred](./creatoragency_skyblue+cloudywhite+amberred/README.md) |
+| 56 | **Monolith Studio** Featured Work | Mint Green, Pure Black, Vivid Red | [brandstudio_mintgreen+pureblack+vividred](./brandstudio_mintgreen+pureblack+vividred/README.md) |
+| 57 | **Pelmatech Tactile** Health Companion | Pearl White, Deep Plum, Berry Pink | [healthcompanion_pearlwhite+deepplum+berrypink](./healthcompanion_pearlwhite+deepplum+berrypink/README.md) |
+| 58 | **Recognito.** Web3 Security | Obsidian Black, White, Flame Orange | [web3security_obsidianblack+white+flameorange](./web3security_obsidianblack+white+flameorange/README.md) |
+| 59 | **BAREFOOT** Surf Sandals | Navy, Sand, Tangerine | [sandalbrand_navy+sand+tangerine](./sandalbrand_navy+sand+tangerine/README.md) |
+| 60 | **LUMORA** Illustration Studio | Ink Black, Warm Ivory, Electric Teal | [illustrationstudio_inkblack+warmivory+electricteal](./illustrationstudio_inkblack+warmivory+electricteal/README.md) |
+| 61 | **BLUE BLOOM** Botanical Study | Midnight Navy, Cobalt Blue, Bright Red | [botanicalstudio_midnightnavy+cobaltblue+brightred](./botanicalstudio_midnightnavy+cobaltblue+brightred/README.md) |
+| 62 | **IMPACT** Strategy Studio | Deep Graphite, Soft Cloud White, Sunshine Yellow | [creativestudio_deepgraphite+cloudwhite+sunshineyellow](./creativestudio_deepgraphite+cloudwhite+sunshineyellow/README.md) |
+| 63 | **Transform9+** Voice AI | Sapphire Blue, Ocean Blue, Neon Jade | [voiceai_sapphireblue+oceanblue+neonjade](./voiceai_sapphireblue+oceanblue+neonjade/README.md) |
+| 64 | **Fernhill** Garden Architecture | Forest Green, Warm Sand, Clay | [landscaping_forestgreen+warmsand+clay](./landscaping_forestgreen+warmsand+clay/README.md) |
+| 65 | **SILENT POWER** Eyewear | Egyptian Blue, Stone Blue, Scarlet Red | [eyewearbrand_egyptianblue+stoneblue+scarletred](./eyewearbrand_egyptianblue+stoneblue+scarletred/README.md) |
+| 66 | **FIELD / FORM** Landscape Studio | Charcoal, Earth Brown, Burnt Amber | [landscapefilm_charcoal+earthbrown+burntamber](./landscapefilm_charcoal+earthbrown+burntamber/README.md) |
+| 67 | **Pelmatech** Health Companion | Royal Purple, White, Sunglow Gold | [healthcompanion_royalpurple+white+sunglowgold](./healthcompanion_royalpurple+white+sunglowgold/README.md) |
+| 68 | **Ridgeline** Architectural Roofing | Slate Charcoal, Off-White, Safety Orange | [roofing_slatecharcoal+offwhite+safetyorange](./roofing_slatecharcoal+offwhite+safetyorange/README.md) |
+| 69 | **.31 FOR 31** Horror Tape Archive | Jet Black, Muted Moss Green, Neon Emerald Green | [horrorarchive_jetblack+mossgreen+neonemerald](./horrorarchive_jetblack+mossgreen+neonemerald/README.md) |
+| 70 | **Northgate** Heating Engineering | Deep Navy, White, Clay | [heatingservice_deepnavy+white+clay](./heatingservice_deepnavy+white+clay/README.md) |
+| 71 | **Ventura** Strategy Firm | Void Black, Crisp White, Chromatic Spectrum | [strategyfirm_voidblack+white+chromaticspectrum](./strategyfirm_voidblack+white+chromaticspectrum/README.md) |
+| 72 | **SIDE A SOCIETY** Vinyl Club | Dusty Purple, Charcoal, Gold | [vinylclub_dustypurple+charcoal+gold](./vinylclub_dustypurple+charcoal+gold/README.md) |
+| 73 | **FROMZER(O)** Interactive Web Studio | Obsidian, Warm Gold, Crimson Red | [webstudio_obsidian+warmgold+crimsonred](./webstudio_obsidian+warmgold+crimsonred/README.md) |
 
 ---
 
