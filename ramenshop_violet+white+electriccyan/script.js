@@ -402,5 +402,116 @@
     renderBowls();
   });
 
+  // Seat Reservation Form & Draft Persistence
+  const reserveForm = document.getElementById('reserveForm');
+  const reserveTicket = document.getElementById('reserveTicket');
+  const reserveError = document.getElementById('reserveError');
+  const resSlot = document.getElementById('resSlot');
+  const resParty = document.getElementById('resParty');
+  const resCounter = document.getElementById('resCounter');
+  const resName = document.getElementById('resName');
+  const resEmail = document.getElementById('resEmail');
 
+  try {
+    const draft = JSON.parse(localStorage.getItem(STORAGE_RESERVE) || '{}');
+    if (draft.slot) resSlot.value = draft.slot;
+    if (draft.party) resParty.value = draft.party;
+    if (draft.counter) resCounter.value = draft.counter;
+    if (draft.name) resName.value = draft.name;
+    if (draft.email) resEmail.value = draft.email;
+  } catch {}
+
+  [resSlot, resParty, resCounter, resName, resEmail].forEach((field) => {
+    field.addEventListener('input', () => {
+      try {
+        localStorage.setItem(
+          STORAGE_RESERVE,
+          JSON.stringify({
+            slot: resSlot.value,
+            party: resParty.value,
+            counter: resCounter.value,
+            name: resName.value,
+            email: resEmail.value,
+          })
+        );
+      } catch {}
+    });
+  });
+
+  reserveForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const guest = resName.value.trim();
+    const email = resEmail.value.trim();
+
+    if (!guest || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      reserveError.textContent = 'Enter a guest name and valid email address.';
+      reserveError.hidden = false;
+      return;
+    }
+
+    reserveError.hidden = true;
+    const partyNum = Number(resParty.value);
+    const codeSeed = (guest.length * 137 + Number(resSlot.value.replace(':', '')) + partyNum * 29) % 9000 + 1000;
+
+    document.getElementById('ticketGuest').textContent = guest;
+    document.getElementById('ticketSlot').textContent = resSlot.value;
+    document.getElementById('ticketParty').textContent = `${partyNum} ${partyNum === 1 ? 'Guest' : 'Guests'}`;
+    document.getElementById('ticketCounter').textContent = resCounter.value;
+    document.getElementById('ticketCode').textContent = `YR-${codeSeed}`;
+    document.getElementById('ticketEmailNote').textContent = `Confirmation copy prepared for ${email}. Counter holds for 15 minutes past ${resSlot.value}.`;
+
+    reserveForm.hidden = true;
+    reserveTicket.hidden = false;
+  });
+
+  document.getElementById('printTicketBtn').addEventListener('click', () => {
+    window.print();
+  });
+
+  document.getElementById('resetReserveBtn').addEventListener('click', () => {
+    reserveForm.reset();
+    reserveTicket.hidden = true;
+    reserveForm.hidden = false;
+    try {
+      localStorage.removeItem(STORAGE_RESERVE);
+    } catch {}
+  });
+
+  // Active Navigation Highlight & Scroll Reveals
+  const navLinks = [...document.querySelectorAll('.main-nav a[data-nav]')];
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach((link) => {
+            link.classList.toggle('is-active', link.dataset.nav === id);
+          });
+        }
+      });
+    },
+    { threshold: 0.35 }
+  );
+
+  ['menu', 'locations', 'reserve'].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) sectionObserver.observe(el);
+  });
+
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -32px 0px' }
+  );
+
+  document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+  renderBowls();
+  renderTray();
 })();
