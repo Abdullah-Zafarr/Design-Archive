@@ -655,3 +655,121 @@ select {
   color: var(--ink-muted);
 }
 
+/* Section 02: Shinjuku Counters */
+.spec-matrix {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 0 36px;
+  border-top: 1px solid var(--hairline);
+  border-left: 1px solid var(--hairline);
+}
+
+.spec-cell {
+  padding: 24px;
+  background-color: var(--slab);
+  border-right: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.spec-cell dt {
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: rgba(234, 242, 255, 0.72);
+  text-transform: uppercase;
+}
+
+.spec-cell dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  font-weight: 700;
+  color: var(--cyan);
+  font-variant-numeric: tabular-nums;
+}
+
+.counter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.counter-card {
+  padding: 28px;
+  border: 1px solid var(--hairline);
+  background-color: var(--slab);
+  color: var(--white);
+  transition: background-color 220ms var(--ease), color 220ms var(--ease), border-color 220ms var(--ease);
+}
+
+.fill-hover:hover,
+.fill-hover:focus-within {
+  background-color: var(--cyan);
+  border-color: var(--cyan);
+  color: var(--ink-dark);
+}
+
+.counter-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+}
+
+.counter-code {
+  color: var(--cyan);
+  transition: color 220ms var(--ease);
+}
+
+.counter-seats {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+
+.counter-card h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.counter-card p {
+  margin: 0 0 22px;
+  font-size: 15px;
+  opacity: 0.84;
+}
+
+.counter-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid currentColor;
+}
+
+.counter-meta dt {
+  margin: 0 0 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.counter-meta dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.fill-hover:hover .counter-code,
+.fill-hover:focus-within .counter-code {
+  color: var(--ink-dark);
+}
+
