@@ -316,6 +316,107 @@
       </div>
     </section>
 
+    <section class="section-cherry" id="support">
+      <div class="wrap">
+        <div class="audition-grid">
+          <div class="audition-copy reveal">
+            <p class="section-index">03 / STUDIO AUDITION &amp; DISPATCH</p>
+            <h2>Test Studio One in your own room for 14 days.</h2>
+            <p>Request a calibrated unit for a fourteen-day studio audition. Draft entries save locally in your browser and generate a printable dispatch slip on submission.</p>
+
+            <dl class="audition-terms">
+              <div class="term-row">
+                <dt>Trial Window</dt>
+                <dd>14 days from delivery scan</dd>
+              </div>
+              <div class="term-row">
+                <dt>Return Label</dt>
+                <dd>Prepaid insured courier slip included</dd>
+              </div>
+              <div class="term-row">
+                <dt>Warranty</dt>
+                <dd>3 years driver and hinge coverage</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="audition-card reveal delay-1">
+            <form class="dispatch-form" id="dispatchForm" novalidate>
+              <div class="form-row">
+                <label for="reqName">Full Name</label>
+                <input id="reqName" name="name" type="text" autocomplete="name" placeholder="Maya Lin" required />
+              </div>
+
+              <div class="form-row">
+                <label for="reqEmail">Studio Email</label>
+                <input id="reqEmail" name="email" type="email" autocomplete="email" placeholder="studio@halcyon-audio.example" required />
+              </div>
+
+              <div class="form-row">
+                <label for="reqFinish">Audition Finish</label>
+                <select id="reqFinish" name="finish">
+                  <option value="Chrome / Cherry ($490)">Chrome / Cherry ($490)</option>
+                  <option value="Brushed Navy ($490)">Brushed Navy ($490)</option>
+                  <option value="Ice Silver ($510)">Ice Silver ($510)</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="reqNotes">Listening Environment</label>
+                <input id="reqNotes" name="notes" type="text" placeholder="Mastering desk, field kit, or home reference" />
+              </div>
+
+              <p class="form-error" id="formError" role="alert" hidden></p>
+
+              <button class="submit-btn btn-interactive" type="submit">
+                <span>Generate Dispatch Slip</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+
+            <div class="dispatch-slip" id="dispatchSlip" aria-live="polite" hidden>
+              <div class="slip-header">
+                <span class="mono-label">HALCYON DISPATCH SLIP</span>
+                <span class="slip-ref" id="slipRef">HLC-TRIAL-001</span>
+              </div>
+
+              <h3>14-Day Studio Audition Confirmed</h3>
+              <p class="slip-lead">Present or print this slip for tracking reference.</p>
+
+              <dl class="slip-details">
+                <div class="slip-row">
+                  <dt>Recipient</dt>
+                  <dd id="slipName">Maya Lin</dd>
+                </div>
+                <div class="slip-row">
+                  <dt>Contact</dt>
+                  <dd id="slipEmail">studio@halcyon-audio.example</dd>
+                </div>
+                <div class="slip-row">
+                  <dt>Unit</dt>
+                  <dd id="slipFinish">Chrome / Cherry ($490)</dd>
+                </div>
+                <div class="slip-row">
+                  <dt>Setup</dt>
+                  <dd id="slipNotes">Mastering desk</dd>
+                </div>
+                <div class="slip-row">
+                  <dt>Timestamp</dt>
+                  <dd id="slipDate">2026-12-08</dd>
+                </div>
+              </dl>
+
+              <div class="slip-actions">
+                <button class="slip-print-btn btn-interactive" id="printSlipBtn" type="button">Print Dispatch Slip</button>
+                <button class="slip-reset-btn" id="resetSlipBtn" type="button">New Request</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
 
 </main>
 </body>
