@@ -240,6 +240,112 @@
       </div>
     </section>
 
+    <section class="section-cyan" id="reserve">
+      <div class="wrap">
+        <div class="reserve-grid">
+          <div class="reserve-copy reveal">
+            <p class="section-index section-index--dark">03 / RESERVE A COUNTER SEAT</p>
+            <h2>Hold a stool before the pot runs down.</h2>
+            <p>Counter seats hold for 15 minutes past your selected slot. Pre-built tray bowls are fired when you sit down.</p>
+            <dl class="reserve-notes">
+              <div>
+                <dt>Slot Window</dt>
+                <dd>18:00 to 03:30</dd>
+              </div>
+              <div>
+                <dt>Max Party</dt>
+                <dd>4 Guests</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="reserve-panel reveal">
+            <form id="reserveForm" class="reserve-form" novalidate>
+              <div class="form-row-2">
+                <label class="field">
+                  <span>Night Slot</span>
+                  <select id="resSlot" name="slot" required>
+                    <option value="18:00">18:00</option>
+                    <option value="19:30">19:30</option>
+                    <option value="21:00">21:00</option>
+                    <option value="22:30">22:30</option>
+                    <option value="00:00" selected>00:00</option>
+                    <option value="01:30">01:30</option>
+                    <option value="03:00">03:00</option>
+                    <option value="03:30">03:30</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>Party Size</span>
+                  <select id="resParty" name="party" required>
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Alley Counter</span>
+                <select id="resCounter" name="counter" required>
+                  <option value="Omoide Yokocho">Omoide Yokocho (1-2-9 Nishishinjuku)</option>
+                  <option value="Golden Gai Annex">Golden Gai Annex (1-1-8 Kabukicho)</option>
+                  <option value="Kabukicho North">Kabukicho North (2-14-3 Kabukicho)</option>
+                </select>
+              </label>
+
+              <div class="form-row-2">
+                <label class="field">
+                  <span>Guest Name</span>
+                  <input id="resName" name="name" type="text" placeholder="Kenji Sato" required autocomplete="name" />
+                </label>
+
+                <label class="field">
+                  <span>Email Address</span>
+                  <input id="resEmail" name="email" type="email" placeholder="kenji@example.jp" required autocomplete="email" />
+                </label>
+              </div>
+
+              <p class="form-error" id="reserveError" role="alert" hidden></p>
+
+              <button class="btn-solid-dark" type="submit">Confirm Counter Ticket</button>
+            </form>
+
+            <div class="ticket-confirm" id="reserveTicket" hidden>
+              <p class="ticket-kicker">COUNTER TICKET ISSUED</p>
+              <h3 id="ticketGuest">Guest</h3>
+              <dl class="ticket-specs">
+                <div>
+                  <dt>Slot</dt>
+                  <dd id="ticketSlot">00:00</dd>
+                </div>
+                <div>
+                  <dt>Party</dt>
+                  <dd id="ticketParty">2 Guests</dd>
+                </div>
+                <div>
+                  <dt>Alley Counter</dt>
+                  <dd id="ticketCounter">Omoide Yokocho</dd>
+                </div>
+                <div>
+                  <dt>Confirmation</dt>
+                  <dd id="ticketCode">YR-0000</dd>
+                </div>
+              </dl>
+              <p class="ticket-note" id="ticketEmailNote"></p>
+              <div class="ticket-actions">
+                <button class="btn-solid-dark" id="printTicketBtn" type="button">Print Ticket</button>
+                <button class="btn-outline-dark" id="resetReserveBtn" type="button">New Reservation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
 
 </main>
 </body>
