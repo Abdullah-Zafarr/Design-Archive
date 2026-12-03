@@ -184,3 +184,123 @@ a {
   padding-block: 6px;
 }
 
+/* Hero */
+.hero {
+  height: clamp(740px, 100dvh, 900px);
+  min-height: 740px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 70px;
+  padding-bottom: 34px;
+  background-color: var(--tangerine);
+  overflow: hidden;
+}
+
+.hero-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-lockup {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--black);
+}
+
+.title-bold {
+  display: block;
+  font-family: var(--font-heavy);
+  font-size: clamp(5rem, 16.4vw, 14.8rem);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.055em;
+}
+
+.title-ideas {
+  display: block;
+  font-family: var(--font-light);
+  font-size: clamp(2.8rem, 7.2vw, 6.4rem);
+  font-weight: 300;
+  line-height: 0.86;
+  letter-spacing: -0.025em;
+  transform: translateX(clamp(16px, 6vw, 84px));
+}
+
+.cone-wrap {
+  position: relative;
+  z-index: 2;
+  width: min(86vw, 760px);
+  margin-top: clamp(-94px, -6.8vw, -42px);
+  pointer-events: none;
+}
+
+.cone-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-foot {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.hero-tagline {
+  margin: 0 0 12px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--black);
+}
+
+.tagline-rule {
+  display: block;
+  width: 24px;
+  height: 1px;
+  background-color: rgba(20, 20, 20, 0.55);
+  margin-bottom: 16px;
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(20, 20, 20, 0.72);
+  color: var(--black);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), transform 180ms var(--ease);
+}
+
+.btn-outline:hover {
+  background-color: var(--black);
+  color: var(--tangerine);
+  transform: translateY(-2px);
+}
+
