@@ -346,7 +346,38 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <p>SHINJUKU-KU · TOKYO</p>
+        <p>OPEN DAILY 6 PM TO 4 AM</p>
+        <p>OMOIDE YOKOCHO · GOLDEN GAI · KABUKICHO</p>
+      </div>
+      <p class="footer-wordmark">YORU RAMEN</p>
+    </div>
+  </footer>
 
-</main>
+  <div class="drawer-backdrop" id="trayBackdrop" hidden></div>
+  <aside class="tray-drawer" id="trayDrawer" role="dialog" aria-modal="true" aria-labelledby="trayTitle" hidden>
+    <div class="drawer-head">
+      <h2 id="trayTitle">Order Tray</h2>
+      <button class="icon-close" id="closeTrayBtn" type="button" aria-label="Close order tray">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="trayBody" aria-live="polite"></div>
+
+    <div class="drawer-foot">
+      <div class="drawer-total">
+        <span>TRAY SUBTOTAL</span>
+        <strong id="trayTotal">¥0</strong>
+      </div>
+      <div class="drawer-foot-actions">
+        <button class="btn-outline-light" id="clearTrayBtn" type="button">Clear Tray</button>
+        <button class="btn-cyan-solid" id="trayToReserveBtn" type="button">Reserve Counter</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
 </body>
 </html>
