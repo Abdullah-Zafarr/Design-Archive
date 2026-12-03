@@ -1,0 +1,127 @@
+:root {
+  --ice: #B8DDF2;
+  --frost: #E9F4FB;
+  --navy: #14213D;
+  --navy-deep: #0B1324;
+  --navy-slab: #1B2C4E;
+  --cherry: #E01E3C;
+  --white: #FFFFFF;
+  --hairline-dark: rgba(233, 244, 251, 0.14);
+  --hairline-light: rgba(20, 33, 61, 0.14);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-head: "Unbounded", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ice);
+  color: var(--navy);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  background-color: var(--ice);
+  color: var(--navy);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cherry);
+  outline-offset: 3px;
+}
+
+.section-navy :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--ice);
+}
+
+.section-cherry :focus-visible {
+  outline-color: var(--white);
+}
+
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -64px;
+  z-index: 90;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: var(--navy);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 180ms var(--ease);
+}
+
+.skip-link:focus {
+  top: 14px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1380px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 52px);
+}
+
+/* Custom desktop scrollbar with Firefox fallback */
+@media (min-width: 901px) {
+  ::-webkit-scrollbar {
+    width: 16px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: var(--navy-deep);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--navy-slab);
+    border: 3px solid var(--navy-deep);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--ice);
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    background-color: var(--cherry);
+  }
+
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--navy-slab) var(--navy-deep);
+  }
+}
+
