@@ -1263,3 +1263,147 @@ select {
   border-color: var(--white);
 }
 
+/* Reveals */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Scrollbar */
+@media (min-width: 901px) {
+  ::-webkit-scrollbar {
+    width: 16px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--void);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--slab);
+    border: 3px solid var(--void);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    background: var(--cyan);
+  }
+
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--slab) var(--void);
+  }
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .main-nav,
+  .cta-pill:not(.cta-pill--hero) {
+    display: none;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 100dvh;
+    align-items: flex-start;
+    padding-top: 108px;
+    padding-bottom: clamp(190px, 44vw, 280px);
+  }
+
+  .hero-img {
+    object-position: 68% 85%;
+  }
+
+  .hero-scrim {
+    background:
+      linear-gradient(180deg, rgba(30, 4, 39, 0.94) 0%, rgba(30, 4, 39, 0.78) 44%, rgba(30, 4, 39, 0.24) 78%, rgba(17, 2, 24, 0.56) 100%);
+  }
+
+  .menu-controls {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .bowl-grid,
+  .counter-grid,
+  .reserve-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-matrix {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .form-row-2,
+  .ticket-specs,
+  .ticket-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .cta-pill,
+  .tab-btn,
+  .firm-btn,
+  .btn-add-tray,
+  .counter-card,
+  .btn-solid-dark,
+  .btn-outline-dark,
+  .site-header {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .cta-pill,
+  .tray-btn,
+  .tab-btn,
+  .bowl-card,
+  .counter-card,
+  .reserve-panel,
+  .btn-add-tray,
+  .btn-solid-dark,
+  .btn-outline-dark {
+    border: 1px solid ButtonText;
+  }
+}
+
+@media print {
+  .site-header,
+  .nav-drawer,
+  .tray-drawer,
+  .drawer-backdrop,
+  .ticket-actions {
+    display: none !important;
+  }
+
+  .section-cyan,
+  .reserve-panel {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
