@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1E0427" />
+  <title>YORU RAMEN | Ramen After Midnight, Shinjuku</title>
+  <meta name="description" content="Late-night tonkotsu, black garlic, shoyu, and yuzu shio ramen served from 6 PM to 4 AM across three Shinjuku counter alleys." />
+  <meta property="og:title" content="YORU RAMEN | Ramen After Midnight" />
+  <meta property="og:description" content="Shinjuku counter ramen from 6 PM to 4 AM. 18-hour bone broth and custom noodle firmness." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "YORU RAMEN",
+      "servesCuisine": "Japanese Ramen",
+      "priceRange": "¥1,100-¥1,950",
+      "openingHours": "Mo-Su 18:00-04:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1-2-9 Nishishinjuku, Shinjuku-ku",
+        "addressLocality": "Tokyo",
+        "addressCountry": "JP"
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&family=Syncopate:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <div class="header-left">
+        <button class="menu-btn" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navDrawer">
+          <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+            <line x1="0" y1="2" x2="20" y2="2" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            <line x1="0" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            <line x1="0" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+          </svg>
+        </button>
+        <a href="#top" class="brand">YORU RAMEN</a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#menu" data-nav="menu">MENU</a>
+          <a href="#locations" data-nav="locations">LOCATIONS</a>
+          <a href="#reserve" data-nav="reserve">OPEN LATE</a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <button class="icon-btn" id="headerSearchBtn" type="button" aria-label="Search ramen menu">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6.25" stroke="currentColor" stroke-width="1.5" />
+            <line x1="13.6" y1="13.6" x2="18" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+          </svg>
+        </button>
+        <button class="tray-btn" id="trayBtn" type="button" aria-label="Open order tray" aria-controls="trayDrawer" aria-expanded="false">
+          <span>TRAY</span>
+          <span class="bag-count" id="trayCountBadge" hidden>0</span>
+        </button>
+        <a class="cta-pill" href="#reserve">
+          <span>BOOK A SEAT</span>
+          <span aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="navBackdrop" hidden></div>
+  <nav class="nav-drawer" id="navDrawer" aria-label="Site drawer" hidden>
+    <div class="drawer-head">
+      <span class="drawer-brand">YORU RAMEN</span>
+      <button class="icon-close" id="closeNavBtn" type="button" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <ul class="nav-drawer-list">
+      <li><a href="#menu">01 / Late-Night Broth Bar</a></li>
+      <li><a href="#locations">02 / Shinjuku Counters</a></li>
+      <li><a href="#reserve">03 / Reserve a Counter Seat</a></li>
+    </ul>
+    <div class="nav-drawer-foot">
+      <p class="mono-meta">SHINJUKU · 6 PM TO 4 AM</p>
+      <p class="mono-meta">14 COUNTER SEATS PER ALLEY</p>
+    </div>
+  </nav>
+
+  <main id="mainContent">
+    <section class="hero" id="top">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/yoru-ramen-hero.jpg" alt="" class="hero-img" width="1600" height="1060" fetchpriority="high" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content wrap">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span>SHINJUKU · 6 PM TO 4 AM</span>
+            <span>TONKOTSU ¥1,200</span>
+          </p>
+
+          <h1 class="hero-title">
+            <span class="title-line">RAMEN</span>
+            <span class="title-line">AFTER</span>
+            <span class="title-line title-line--cyan">MIDNIGHT</span>
+          </h1>
+
+          <div class="hero-actions">
+            <a class="cta-pill cta-pill--hero" href="#reserve">
+              <span>BOOK A SEAT</span>
+              <span aria-hidden="true">&#8594;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+</main>
+</body>
+</html>
