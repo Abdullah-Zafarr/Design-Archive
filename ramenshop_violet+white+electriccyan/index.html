@@ -117,6 +117,40 @@
       </div>
     </section>
 
+    <section class="section-white" id="menu">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-index">01 / LATE-NIGHT BROTH BAR</p>
+            <h2>Four broths simmered through the last train.</h2>
+          </div>
+
+          <div class="menu-controls">
+            <label class="search-field" for="menuSearch">
+              <span class="visually-hidden">Search ramen bowls</span>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6.25" stroke="currentColor" stroke-width="1.5" />
+                <line x1="13.6" y1="13.6" x2="18" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              </svg>
+              <input id="menuSearch" type="search" placeholder="Search broth, chashu, yuzu..." autocomplete="off" />
+            </label>
+
+            <div class="tablist" role="tablist" aria-label="Broth filter">
+              <button class="tab-btn is-selected" role="tab" aria-selected="true" tabindex="0" data-broth="all" type="button">All Bowls</button>
+              <button class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-broth="tonkotsu" type="button">Tonkotsu</button>
+              <button class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-broth="black-garlic" type="button">Black Garlic</button>
+              <button class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-broth="shoyu" type="button">Shoyu</button>
+              <button class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-broth="yuzu-shio" type="button">Yuzu Shio</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="tray-live" id="menuLive" aria-live="polite"></p>
+        <div class="bowl-grid" id="bowlGrid"></div>
+        <p class="empty-state" id="menuEmpty" hidden>No bowls match the current search and broth filter.</p>
+      </div>
+    </section>
+
 
 </main>
 </body>
