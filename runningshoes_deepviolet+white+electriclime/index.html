@@ -223,7 +223,65 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <span>STRATA PERFORMANCE LABS · PORTLAND &amp; ZURICH</span>
+        <div class="footer-links">
+          <a href="#shop">Specs</a>
+          <a href="#club">Run Club</a>
+          <a href="#register">Support</a>
+        </div>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">STRATA</p>
+    </div>
+  </footer>
 
-  </main>
+  <!-- Locker Bag Drawer -->
+  <aside class="drawer" id="bagDrawer" aria-hidden="true" aria-label="Gear Locker">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2>Gear Locker</h2>
+        <button class="close-btn" id="closeBagBtn" type="button" aria-label="Close locker">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-body" id="bagItems"></div>
+      <div class="drawer-foot">
+        <div class="drawer-total">
+          <span>Subtotal</span>
+          <strong id="bagTotal">$0</strong>
+        </div>
+        <button class="btn-solid-violet btn-full" id="checkoutBtn" type="button">Reserve pair</button>
+        <p class="checkout-note" id="checkoutNote"></p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Film Telemetry Modal -->
+  <div class="modal" id="filmModal" hidden role="dialog" aria-modal="true" aria-labelledby="filmTitle">
+    <div class="modal-backdrop" id="filmBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="filmTitle">STRATA 6 — Lab Film Breakdown</h2>
+        <button class="close-btn" id="closeFilmBtn" type="button" aria-label="Close dialog">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <p class="modal-copy">High-speed 1,000 fps force-plate footage demonstrates how the central electric lime carbon plate compresses 6 mm at mid-stance and snaps straight through toe-off.</p>
+      <dl class="modal-dl">
+        <div><dt>Peak Force</dt><dd>2.8x BW</dd></div>
+        <div><dt>Contact Time</dt><dd>176 ms</dd></div>
+        <div><dt>Rebound</dt><dd>84%</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
