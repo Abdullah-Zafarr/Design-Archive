@@ -265,7 +265,85 @@
       </div>
     </section>
 
-
+    <section class="section-pink" id="support">
+      <div class="wrap cta-band reveal">
+        <div class="cta-copy">
+          <p class="cta-kicker">Batch 04 Allocation</p>
+          <h2>Hear the first pressing before retail release</h2>
+          <p>Register for priority dispatch alerts, replacement silicone tip kits, and firmware studio notes.</p>
+        </div>
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <div class="form-row">
+            <label class="sr-only" for="reserveEmail">Email address</label>
+            <input id="reserveEmail" type="email" placeholder="you@studio.example" required />
+            <button class="btn-pill btn-pill--dark" type="submit">Reserve unit</button>
+          </div>
+          <p class="form-msg" id="reserveMsg" role="status" aria-live="polite"></p>
+          <button class="reset-link" id="resetReserveBtn" type="button" hidden>Register another address</button>
+        </form>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <p>VELOUR ACOUSTIC LABS · KYOTO &amp; BERLIN</p>
+        <div class="footer-links">
+          <a href="#product">Specs</a>
+          <a href="#technology">Warranty</a>
+          <a href="#support">Press Kit</a>
+        </div>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">VELOUR</p>
+    </div>
+  </footer>
+
+  <!-- Bag Drawer -->
+  <aside class="drawer" id="bagDrawer" aria-hidden="true" aria-label="Shopping bag">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2>Your Bag</h2>
+        <button class="icon-btn" id="closeBagBtn" type="button" aria-label="Close bag">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-body" id="bagItems"></div>
+      <div class="drawer-foot">
+        <div class="drawer-total">
+          <span>Total</span>
+          <strong id="bagTotal">$0</strong>
+        </div>
+        <button class="btn-pill btn-pill--lime btn-pill--full" id="checkoutBtn" type="button">Complete reservation</button>
+        <p class="checkout-note" id="checkoutNote"></p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Story / Search Modal -->
+  <div class="modal" id="storyModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modalTitle">Velour Acoustic Story</h2>
+        <button class="icon-btn" id="closeModalBtn" type="button" aria-label="Close dialog">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <p class="modal-copy" id="modalCopy">Engineered around an 11 mm beryllium diaphragm and damped rear acoustic chamber, Velour One captures micro-transients down to 20 Hz while sealing ambient city noise by 46 dB.</p>
+      <dl class="modal-dl">
+        <div><dt>Weight</dt><dd>4.6 g / bud</dd></div>
+        <div><dt>Bluetooth</dt><dd>5.4 + LDAC</dd></div>
+        <div><dt>Endurance</dt><dd>40H total</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
