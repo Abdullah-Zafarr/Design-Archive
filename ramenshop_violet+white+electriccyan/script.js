@@ -240,5 +240,167 @@
     }
   });
 
+  // Broth Filtering & Bowl Cards
+  function getBowlPrice(bowl, state) {
+    let extra = 0;
+    ADDONS.forEach((addon) => {
+      if (state.addons.has(addon.id)) extra += addon.price;
+    });
+    return bowl.basePrice + extra;
+  }
+
+  function renderBowls() {
+    const query = searchQuery.trim().toLowerCase();
+    const filtered = BOWLS.filter((bowl) => {
+      const matchesBroth = activeBroth === 'all' || bowl.broth === activeBroth;
+      const hay = `${bowl.name} ${bowl.desc} ${bowl.keywords}`.toLowerCase();
+      const matchesQuery = !query || hay.includes(query);
+      return matchesBroth && matchesQuery;
+    });
+
+    menuEmpty.hidden = filtered.length > 0;
+
+    bowlGrid.innerHTML = filtered
+      .map((bowl) => {
+        const state = cardState.get(bowl.id);
+        const total = getBowlPrice(bowl, state);
+
+        const firmnessHtml = FIRMNESS_LEVELS.map((level) => {
+          const active = state.firmness === level;
+          return `<button class="firm-btn${active ? ' is-active' : ''}" type="button" data-bowl="${bowl.id}" data-firmness="${level}" aria-pressed="${active}">${level}</button>`;
+        }).join('');
+
+        const addonsHtml = ADDONS.map((addon) => {
+          const checked = state.addons.has(addon.id);
+          return `
+            <label class="addon-check">
+              <input type="checkbox" data-bowl="${bowl.id}" data-addon="${addon.id}" ${checked ? 'checked' : ''} />
+              <span>${addon.label}</span>
+              <span class="addon-price">+${formatYen(addon.price)}</span>
+            </label>`;
+        }).join('');
+
+        return `
+          <article class="bowl-card">
+            <div>
+              <div class="bowl-head">
+                <span class="bowl-code">${bowl.code}</span>
+                <span class="bowl-price" data-price-for="${bowl.id}">${formatYen(total)}</span>
+              </div>
+              <h3>${bowl.name}</h3>
+              <p class="bowl-desc">${bowl.desc}</p>
+            </div>
+
+            <div class="bowl-options">
+              <div>
+                <span class="option-label">Noodle Firmness</span>
+                <div class="firmness-group">${firmnessHtml}</div>
+              </div>
+              <div>
+                <span class="option-label">Counter Add-Ons</span>
+                <div class="addon-group">${addonsHtml}</div>
+              </div>
+              <button class="btn-add-tray" type="button" data-add-bowl="${bowl.id}">
+                Add to Tray · ${formatYen(total)}
+              </button>
+            </div>
+          </article>`;
+      })
+      .join('');
+
+    bowlGrid.querySelectorAll('[data-firmness]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.bowl;
+        const level = btn.dataset.firmness;
+        const state = cardState.get(id);
+        state.firmness = level;
+        const group = btn.parentElement;
+        group.querySelectorAll('[data-firmness]').forEach((sibling) => {
+          const active = sibling.dataset.firmness === level;
+          sibling.classList.toggle('is-active', active);
+          sibling.setAttribute('aria-pressed', String(active));
+        });
+      });
+    });
+
+    bowlGrid.querySelectorAll('[data-addon]').forEach((input) => {
+      input.addEventListener('change', () => {
+        const id = input.dataset.bowl;
+        const addonId = input.dataset.addon;
+        const bowl = BOWLS.find((b) => b.id === id);
+        const state = cardState.get(id);
+        if (input.checked) state.addons.add(addonId);
+        else state.addons.delete(addonId);
+
+        const nextTotal = getBowlPrice(bowl, state);
+        const priceEl = bowlGrid.querySelector(`[data-price-for="${id}"]`);
+        const addBtn = bowlGrid.querySelector(`[data-add-bowl="${id}"]`);
+        if (priceEl) priceEl.textContent = formatYen(nextTotal);
+        if (addBtn) addBtn.textContent = `Add to Tray · ${formatYen(nextTotal)}`;
+      });
+    });
+
+    bowlGrid.querySelectorAll('[data-add-bowl]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.addBowl;
+        const bowl = BOWLS.find((b) => b.id === id);
+        const state = cardState.get(id);
+        const selectedAddons = ADDONS.filter((a) => state.addons.has(a.id)).map((a) => a.label);
+        const unitPrice = getBowlPrice(bowl, state);
+        const key = `${bowl.id}__${state.firmness}__${selectedAddons.join('+')}`;
+
+        const items = loadTray();
+        const existing = items.find((item) => item.key === key);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          items.push({
+            key,
+            id: bowl.id,
+            name: bowl.name,
+            firmness: state.firmness,
+            addons: selectedAddons,
+            unitPrice,
+            qty: 1,
+          });
+        }
+        saveTray(items);
+        menuLive.textContent = `${bowl.name} (${state.firmness}) added to tray.`;
+      });
+    });
+  }
+
+  function selectBrothTab(broth) {
+    activeBroth = broth;
+    tabs.forEach((tab) => {
+      const selected = tab.dataset.broth === broth;
+      tab.classList.toggle('is-selected', selected);
+      tab.setAttribute('aria-selected', String(selected));
+      tab.setAttribute('tabindex', selected ? '0' : '-1');
+    });
+    renderBowls();
+  }
+
+  tabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => selectBrothTab(tab.dataset.broth));
+    tab.addEventListener('keydown', (e) => {
+      let next = -1;
+      if (e.key === 'ArrowRight') next = (idx + 1) % tabs.length;
+      if (e.key === 'ArrowLeft') next = (idx - 1 + tabs.length) % tabs.length;
+      if (e.key === 'Home') next = 0;
+      if (e.key === 'End') next = tabs.length - 1;
+      if (next !== -1) {
+        e.preventDefault();
+        tabs[next].focus();
+        selectBrothTab(tabs[next].dataset.broth);
+      }
+    });
+  });
+
+  menuSearch.addEventListener('input', () => {
+    searchQuery = menuSearch.value;
+    renderBowls();
+  });
+
 
 })();
