@@ -597,5 +597,119 @@
 
   renderBag();
 
+  // 03 / Studio Audition & Dispatch Form
+  const dispatchForm = document.getElementById('dispatchForm');
+  const dispatchSlip = document.getElementById('dispatchSlip');
+  const reqName = document.getElementById('reqName');
+  const reqEmail = document.getElementById('reqEmail');
+  const reqFinish = document.getElementById('reqFinish');
+  const reqNotes = document.getElementById('reqNotes');
+  const formError = document.getElementById('formError');
 
+  const slipRef = document.getElementById('slipRef');
+  const slipName = document.getElementById('slipName');
+  const slipEmail = document.getElementById('slipEmail');
+  const slipFinish = document.getElementById('slipFinish');
+  const slipNotes = document.getElementById('slipNotes');
+  const slipDate = document.getElementById('slipDate');
+  const printSlipBtn = document.getElementById('printSlipBtn');
+  const resetSlipBtn = document.getElementById('resetSlipBtn');
+
+  const savedDraft = readStorage(STORAGE_DRAFT, null);
+  if (savedDraft && typeof savedDraft === 'object') {
+    if (savedDraft.name) reqName.value = savedDraft.name;
+    if (savedDraft.email) reqEmail.value = savedDraft.email;
+    if (savedDraft.finish) reqFinish.value = savedDraft.finish;
+    if (savedDraft.notes) reqNotes.value = savedDraft.notes;
+  }
+
+  function saveDraft() {
+    writeStorage(STORAGE_DRAFT, {
+      name: reqName.value,
+      email: reqEmail.value,
+      finish: reqFinish.value,
+      notes: reqNotes.value,
+    });
+  }
+
+  [reqName, reqEmail, reqFinish, reqNotes].forEach((field) => {
+    field.addEventListener('input', saveDraft);
+    field.addEventListener('change', saveDraft);
+  });
+
+  dispatchForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const name = reqName.value.trim();
+    const email = reqEmail.value.trim();
+    const finish = reqFinish.value;
+    const notes = reqNotes.value.trim() || 'Standard studio listening room';
+
+    if (!name) {
+      formError.textContent = 'Enter a full name for the studio dispatch slip.';
+      formError.hidden = false;
+      reqName.focus();
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      formError.textContent = 'Enter a valid email address for return label delivery.';
+      formError.hidden = false;
+      reqEmail.focus();
+      return;
+    }
+
+    formError.hidden = true;
+    const refNumber = String(Math.floor(100 + Math.random() * 900));
+    slipRef.textContent = `HLC-TRIAL-${refNumber}`;
+    slipName.textContent = name;
+    slipEmail.textContent = email;
+    slipFinish.textContent = finish;
+    slipNotes.textContent = notes;
+    slipDate.textContent = new Date().toISOString().slice(0, 10);
+
+    dispatchForm.hidden = true;
+    dispatchSlip.hidden = false;
+    removeStorage(STORAGE_DRAFT);
+  });
+
+  printSlipBtn.addEventListener('click', () => {
+    window.print();
+  });
+
+  resetSlipBtn.addEventListener('click', () => {
+    dispatchForm.reset();
+    formError.hidden = true;
+    dispatchSlip.hidden = true;
+    dispatchForm.hidden = false;
+    removeStorage(STORAGE_DRAFT);
+    reqName.focus();
+  });
+
+  // Scroll Reveal Choreography
+  const revealEls = Array.from(document.querySelectorAll('.reveal'));
+  if (reducedMotion || !('IntersectionObserver' in window)) {
+    revealEls.forEach((el) => el.classList.add('is-visible'));
+  } else {
+    window.requestAnimationFrame(() => {
+      const foldThreshold = window.innerHeight * 0.94;
+      revealEls.forEach((el) => {
+        if (el.getBoundingClientRect().top < foldThreshold) {
+          el.classList.add('is-visible');
+        }
+      });
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -36px 0px' }
+    );
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+  }
 })();
