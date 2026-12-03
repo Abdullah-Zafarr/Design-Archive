@@ -312,3 +312,140 @@ textarea {
   border-bottom: 0;
 }
 
+/* Hero */
+.hero {
+  position: relative;
+  background-color: var(--ice);
+  color: var(--navy);
+  height: clamp(720px, 100dvh, 900px);
+  min-height: 720px;
+  overflow: hidden;
+}
+
+.hero-inner {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 82px;
+  padding-bottom: 24px;
+}
+
+.hero-title {
+  position: relative;
+  z-index: 3;
+  margin: 0;
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: clamp(2.15rem, 6.75vw, 6.35rem);
+  line-height: 0.90;
+  letter-spacing: -0.03em;
+  color: var(--navy);
+  text-transform: uppercase;
+}
+
+.hero-line {
+  display: block;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.45) 18%, #000 32%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.45) 18%, #000 32%);
+}
+
+.hero-meta {
+  position: relative;
+  z-index: 3;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shared Section Rhythm */
+.section-navy,
+.section-frost,
+.section-cherry {
+  padding-block: clamp(72px, 8vw, 116px);
+  scroll-margin-top: 72px;
+}
+
+.section-navy {
+  background-color: var(--navy);
+  color: var(--frost);
+}
+
+.section-frost {
+  background-color: var(--frost);
+  color: var(--navy);
+}
+
+.section-cherry {
+  background-color: var(--cherry);
+  color: var(--white);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 40px;
+  margin-bottom: clamp(32px, 4vw, 52px);
+}
+
+.section-index {
+  margin: 0 0 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.section-navy .section-index {
+  color: var(--ice);
+}
+
+.section-frost .section-index {
+  color: var(--navy);
+}
+
+.section-cherry .section-index {
+  color: var(--white);
+}
+
+.section-head h2,
+.audition-copy h2 {
+  margin: 0;
+  max-width: 18ch;
+  font-family: var(--font-head);
+  font-size: clamp(1.75rem, 3.2vw, 2.85rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+.section-lead {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 16px;
+  color: rgba(20, 33, 61, 0.8);
+}
+
