@@ -5,13 +5,13 @@ Standalone plant shop storefront built in Cream, Forest, and Coral.
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Big Leaf Energy desktop hero](./screenshots/hero-desktop.png)
+![Big Leaf Energy desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Big Leaf Energy mobile hero](./screenshots/hero-mobile.png)
+![Big Leaf Energy mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Big Leaf Energy full page](./screenshots/full-desktop.png)
+![Big Leaf Energy full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

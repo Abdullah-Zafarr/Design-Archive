@@ -5,13 +5,13 @@ Standalone product landing page for BAREFOOT Bali natural rubber sandals built i
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![BAREFOOT Kick Back desktop hero](./screenshots/hero-desktop.png)
+![BAREFOOT Kick Back desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![BAREFOOT Kick Back mobile hero](./screenshots/hero-mobile.png)
+![BAREFOOT Kick Back mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![BAREFOOT Kick Back full page](./screenshots/full-desktop.png)
+![BAREFOOT Kick Back full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

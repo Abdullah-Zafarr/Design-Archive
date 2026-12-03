@@ -5,13 +5,13 @@ Standalone web recreation built from the YUZU Sparkling (`SPARKLING`) citrus bev
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![YUZU Sparkling desktop hero](./screenshots/hero-desktop.png)
+![YUZU Sparkling desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![YUZU Sparkling mobile hero](./screenshots/hero-mobile.png)
+![YUZU Sparkling mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![YUZU Sparkling full page](./screenshots/full-desktop.png)
+![YUZU Sparkling full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

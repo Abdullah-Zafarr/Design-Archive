@@ -19,8 +19,8 @@ Self-contained storefront and editorial landing page for **SANGUINA** (`Tarocco`
 
 ## Screenshots
 
-![Desktop Hero](./screenshots/hero-desktop.png)
+![Desktop Hero](./screenshots/hero-desktop.webp)
 
-![Mobile Hero](./screenshots/hero-mobile.png)
+![Mobile Hero](./screenshots/hero-mobile.webp)
 
-![Full Desktop](./screenshots/full-desktop.png)
+![Full Desktop](./screenshots/full-desktop.webp)

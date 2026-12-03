@@ -25,10 +25,10 @@ Self-contained poster-first landing page for ORA GARDA, a one-week dinghy, spinn
 ## Screenshots
 
 ### Desktop Hero (`1440x900`)
-![ORA GARDA desktop hero](./screenshots/hero-desktop.png)
+![ORA GARDA desktop hero](./screenshots/hero-desktop.webp)
 
 ### Desktop Full Page
-![ORA GARDA full desktop page](./screenshots/full-desktop.png)
+![ORA GARDA full desktop page](./screenshots/full-desktop.webp)
 
 ### Mobile Hero (`390x844`)
-![ORA GARDA mobile hero](./screenshots/hero-mobile.png)
+![ORA GARDA mobile hero](./screenshots/hero-mobile.webp)

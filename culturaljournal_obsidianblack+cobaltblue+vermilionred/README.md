@@ -12,13 +12,13 @@ A self-contained editorial web experience for **NOCTURNE (Issue 04: The Night Ed
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![NOCTURNE desktop hero](./screenshots/hero-desktop.png)
+![NOCTURNE desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![NOCTURNE mobile hero](./screenshots/hero-mobile.png)
+![NOCTURNE mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![NOCTURNE full page](./screenshots/full-desktop.png)
+![NOCTURNE full page](./screenshots/full-desktop.webp)
 
 ## Local Run
 

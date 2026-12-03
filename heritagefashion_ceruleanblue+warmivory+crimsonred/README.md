@@ -5,13 +5,13 @@ Self-contained luxury fashion storefront and lookbook built in Cerulean Blue, Wa
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Modern Heritage desktop hero](./screenshots/hero-desktop.png)
+![Modern Heritage desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Modern Heritage mobile hero](./screenshots/hero-mobile.png)
+![Modern Heritage mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Modern Heritage full page](./screenshots/full-desktop.png)
+![Modern Heritage full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

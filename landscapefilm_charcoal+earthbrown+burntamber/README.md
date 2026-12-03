@@ -5,13 +5,13 @@ Standalone website for FIELD / FORM, a landscape cinema and spatial observation 
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![FIELD / FORM desktop hero](./screenshots/hero-desktop.png)
+![FIELD / FORM desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![FIELD / FORM mobile hero](./screenshots/hero-mobile.png)
+![FIELD / FORM mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![FIELD / FORM full page](./screenshots/full-desktop.png)
+![FIELD / FORM full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

@@ -90,12 +90,12 @@ Blood Orange `#C62402` · Cream `#F8EEDB` · Aqua `#1EF2F5` · [Open design fold
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./sodabrand_bloodorange+cream+aqua/screenshots/hero-desktop.png" width="560" alt="SANGUINA Tarocco Blood Orange Soda desktop hero" /> | <img src="./sodabrand_bloodorange+cream+aqua/screenshots/hero-mobile.png" width="165" alt="SANGUINA Tarocco Blood Orange Soda mobile hero" /> |
+| <img src="./sodabrand_bloodorange+cream+aqua/screenshots/hero-desktop.webp" width="560" alt="SANGUINA Tarocco Blood Orange Soda desktop hero" /> | <img src="./sodabrand_bloodorange+cream+aqua/screenshots/hero-mobile.webp" width="165" alt="SANGUINA Tarocco Blood Orange Soda mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![SANGUINA Tarocco Blood Orange Soda full desktop](./sodabrand_bloodorange+cream+aqua/screenshots/full-desktop.png)
+![SANGUINA Tarocco Blood Orange Soda full desktop](./sodabrand_bloodorange+cream+aqua/screenshots/full-desktop.webp)
 
 </details>
 
@@ -105,12 +105,12 @@ Obsidian Black `#040404` · Off-White `#F4F5F3` · Mint Green `#84C6A9` · [Open
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/hero-desktop.png" width="560" alt="Atelier 964 desktop hero" /> | <img src="./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/hero-mobile.png" width="165" alt="Atelier 964 mobile hero" /> |
+| <img src="./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/hero-desktop.webp" width="560" alt="Atelier 964 desktop hero" /> | <img src="./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/hero-mobile.webp" width="165" alt="Atelier 964 mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Atelier 964 full desktop](./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/full-desktop.png)
+![Atelier 964 full desktop](./sportscarstudio_obsidianblack+offwhite+mintgreen/screenshots/full-desktop.webp)
 
 </details>
 
@@ -120,12 +120,12 @@ Skeleton Cream `#FDFDFD` · Deep Black `#060606` · Pine Green `#016030` · [Ope
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./fashioneditorial_skeletoncream+deepblack+pinegreen/screenshots/hero-desktop.png" width="560" alt="VOGUE Monochrome Editorial desktop hero" /> | <img src="./fashioneditorial_skeletoncream+deepblack+pinegreen/screenshots/hero-mobile.png" width="165" alt="VOGUE Monochrome Editorial mobile hero" /> |
+| <img src="./fashioneditorial_skeletoncream+deepblack+pinegreen/screenshots/hero-desktop.webp" width="560" alt="VOGUE Monochrome Editorial desktop hero" /> | <img src="./fashioneditorial_skeletoncream+deepblack+pinegreen/screenshots/hero-mobile.webp" width="165" alt="VOGUE Monochrome Editorial mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![VOGUE Monochrome Editorial full desktop](./fashioneditorial_skeletoncream+deepblack+pinegreen/screenshots/full-desktop.png)
+![VOGUE Monochrome Editorial full desktop](./fashioneditorial_skeletoncream+deepblack+pinegreen/screenshots/full-desktop.webp)
 
 </details>
 
@@ -135,12 +135,12 @@ Tangerine `#F96202` · Black `#141414` · Cobalt Blue `#2340FF` · [Open design 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./creativeagency_tangerine+black+cobaltblue/screenshots/hero-desktop.png" width="560" alt="BRAVEHOUSE Creative Studio desktop hero" /> | <img src="./creativeagency_tangerine+black+cobaltblue/screenshots/hero-mobile.png" width="165" alt="BRAVEHOUSE Creative Studio mobile hero" /> |
+| <img src="./creativeagency_tangerine+black+cobaltblue/screenshots/hero-desktop.webp" width="560" alt="BRAVEHOUSE Creative Studio desktop hero" /> | <img src="./creativeagency_tangerine+black+cobaltblue/screenshots/hero-mobile.webp" width="165" alt="BRAVEHOUSE Creative Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![BRAVEHOUSE Creative Studio full desktop](./creativeagency_tangerine+black+cobaltblue/screenshots/full-desktop.png)
+![BRAVEHOUSE Creative Studio full desktop](./creativeagency_tangerine+black+cobaltblue/screenshots/full-desktop.webp)
 
 </details>
 
@@ -150,12 +150,12 @@ Deep Violet `#3F066D` · Off-White `#F4F2F6` · Electric Lime `#C3F53A` · [Open
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./runningshoes_deepviolet+white+electriclime/screenshots/hero-desktop.png" width="560" alt="STRATA Running Shoes desktop hero" /> | <img src="./runningshoes_deepviolet+white+electriclime/screenshots/hero-mobile.png" width="165" alt="STRATA Running Shoes mobile hero" /> |
+| <img src="./runningshoes_deepviolet+white+electriclime/screenshots/hero-desktop.webp" width="560" alt="STRATA Running Shoes desktop hero" /> | <img src="./runningshoes_deepviolet+white+electriclime/screenshots/hero-mobile.webp" width="165" alt="STRATA Running Shoes mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![STRATA Running Shoes full desktop](./runningshoes_deepviolet+white+electriclime/screenshots/full-desktop.png)
+![STRATA Running Shoes full desktop](./runningshoes_deepviolet+white+electriclime/screenshots/full-desktop.webp)
 
 </details>
 
@@ -164,12 +164,12 @@ Peach Plaster `#E2C3B0` · Terracotta `#712F16` · Ultramarine `#303EE0` · [Ope
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/hero-desktop.png" width="560" alt="OLTREMARE Hand-Ground Pigments desktop hero" /> | <img src="./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/hero-mobile.png" width="165" alt="OLTREMARE Hand-Ground Pigments mobile hero" /> |
+| <img src="./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/hero-desktop.webp" width="560" alt="OLTREMARE Hand-Ground Pigments desktop hero" /> | <img src="./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/hero-mobile.webp" width="165" alt="OLTREMARE Hand-Ground Pigments mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![OLTREMARE Hand-Ground Pigments full desktop](./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/full-desktop.png)
+![OLTREMARE Hand-Ground Pigments full desktop](./pigmentshop_peachplaster+terracotta+ultramarine/screenshots/full-desktop.webp)
 
 </details>
 
@@ -179,12 +179,12 @@ Baby Blue `#4DBEFF` · Indigo Navy `#001F59` · Bumblebee Yellow `#FFF800` · [O
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./skiresort_babyblue+indigonavy+bumblebeeyellow/screenshots/hero-desktop.png" width="560" alt="ALTAVAL Ski Resort desktop hero" /> | <img src="./skiresort_babyblue+indigonavy+bumblebeeyellow/screenshots/hero-mobile.png" width="165" alt="ALTAVAL Ski Resort mobile hero" /> |
+| <img src="./skiresort_babyblue+indigonavy+bumblebeeyellow/screenshots/hero-desktop.webp" width="560" alt="ALTAVAL Ski Resort desktop hero" /> | <img src="./skiresort_babyblue+indigonavy+bumblebeeyellow/screenshots/hero-mobile.webp" width="165" alt="ALTAVAL Ski Resort mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![ALTAVAL Ski Resort full desktop](./skiresort_babyblue+indigonavy+bumblebeeyellow/screenshots/full-desktop.png)
+![ALTAVAL Ski Resort full desktop](./skiresort_babyblue+indigonavy+bumblebeeyellow/screenshots/full-desktop.webp)
 
 </details>
 
@@ -194,12 +194,12 @@ Deep Plum `#3D1219` · Rice White `#F7E9D7` · Matcha Green `#95CA41` · [Open d
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./tearoom_deepplum+ricewhite+matchagreen/screenshots/hero-desktop.png" width="560" alt="KOICHA Uji Matcha desktop hero" /> | <img src="./tearoom_deepplum+ricewhite+matchagreen/screenshots/hero-mobile.png" width="165" alt="KOICHA Uji Matcha mobile hero" /> |
+| <img src="./tearoom_deepplum+ricewhite+matchagreen/screenshots/hero-desktop.webp" width="560" alt="KOICHA Uji Matcha desktop hero" /> | <img src="./tearoom_deepplum+ricewhite+matchagreen/screenshots/hero-mobile.webp" width="165" alt="KOICHA Uji Matcha mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![KOICHA Uji Matcha full desktop](./tearoom_deepplum+ricewhite+matchagreen/screenshots/full-desktop.png)
+![KOICHA Uji Matcha full desktop](./tearoom_deepplum+ricewhite+matchagreen/screenshots/full-desktop.webp)
 
 </details>
 
@@ -209,12 +209,12 @@ Butter Yellow `#FDD77A` · Chocolate `#421E0E` · Cobalt `#0F41B5` · [Open desi
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./hatbrand_butteryellow+chocolate+cobalt/screenshots/hero-desktop.png" width="560" alt="CAPELINA Positano Millinery desktop hero" /> | <img src="./hatbrand_butteryellow+chocolate+cobalt/screenshots/hero-mobile.png" width="165" alt="CAPELINA Positano Millinery mobile hero" /> |
+| <img src="./hatbrand_butteryellow+chocolate+cobalt/screenshots/hero-desktop.webp" width="560" alt="CAPELINA Positano Millinery desktop hero" /> | <img src="./hatbrand_butteryellow+chocolate+cobalt/screenshots/hero-mobile.webp" width="165" alt="CAPELINA Positano Millinery mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![CAPELINA Positano Millinery full desktop](./hatbrand_butteryellow+chocolate+cobalt/screenshots/full-desktop.png)
+![CAPELINA Positano Millinery full desktop](./hatbrand_butteryellow+chocolate+cobalt/screenshots/full-desktop.webp)
 
 </details>
 
@@ -224,12 +224,12 @@ Persian Blue `#16284C` · Cream `#EFE8DA` · Amber `#FFB92E` · [Open design fol
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./architecturestudio_persianblue+cream+amber/screenshots/hero-desktop.png" width="560" alt="FORME Architecture Studio desktop hero" /> | <img src="./architecturestudio_persianblue+cream+amber/screenshots/hero-mobile.png" width="165" alt="FORME Architecture Studio mobile hero" /> |
+| <img src="./architecturestudio_persianblue+cream+amber/screenshots/hero-desktop.webp" width="560" alt="FORME Architecture Studio desktop hero" /> | <img src="./architecturestudio_persianblue+cream+amber/screenshots/hero-mobile.webp" width="165" alt="FORME Architecture Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![FORME Architecture Studio full desktop](./architecturestudio_persianblue+cream+amber/screenshots/full-desktop.png)
+![FORME Architecture Studio full desktop](./architecturestudio_persianblue+cream+amber/screenshots/full-desktop.webp)
 
 </details>
 
@@ -239,12 +239,12 @@ Whitewash `#EBE7E2` · Olive Green `#313607` · Bougainvillea Pink `#D9399C` · 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/hero-desktop.png" width="560" alt="Aspro Hotel Kimolos desktop hero" /> | <img src="./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/hero-mobile.png" width="165" alt="Aspro Hotel Kimolos mobile hero" /> |
+| <img src="./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/hero-desktop.webp" width="560" alt="Aspro Hotel Kimolos desktop hero" /> | <img src="./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/hero-mobile.webp" width="165" alt="Aspro Hotel Kimolos mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Aspro Hotel Kimolos full desktop](./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/full-desktop.png)
+![Aspro Hotel Kimolos full desktop](./boutiquehotel_whitewash+olivegreen+bougainvilleapink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -254,12 +254,12 @@ Mandarin Orange `#FD550A` · Forest Green `#015D47` · Warm Cream `#EDE8D8` · C
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/hero-desktop.png" width="560" alt="YUZU Sparkling Citrus desktop hero" /> | <img src="./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/hero-mobile.png" width="165" alt="YUZU Sparkling Citrus mobile hero" /> |
+| <img src="./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/hero-desktop.webp" width="560" alt="YUZU Sparkling Citrus desktop hero" /> | <img src="./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/hero-mobile.webp" width="165" alt="YUZU Sparkling Citrus mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![YUZU Sparkling Citrus full desktop](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/full-desktop.png)
+![YUZU Sparkling Citrus full desktop](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/full-desktop.webp)
 
 </details>
 
@@ -269,12 +269,12 @@ Blue Snow `#24497C` · Frost White `#DCE6F1` · Amber Light `#FAA944` · [Open d
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./lakesauna_bluesnow+frostwhite+amberlight/screenshots/hero-desktop.png" width="560" alt="KUURA Lake Sauna and Ice Hole desktop hero" /> | <img src="./lakesauna_bluesnow+frostwhite+amberlight/screenshots/hero-mobile.png" width="165" alt="KUURA Lake Sauna and Ice Hole mobile hero" /> |
+| <img src="./lakesauna_bluesnow+frostwhite+amberlight/screenshots/hero-desktop.webp" width="560" alt="KUURA Lake Sauna and Ice Hole desktop hero" /> | <img src="./lakesauna_bluesnow+frostwhite+amberlight/screenshots/hero-mobile.webp" width="165" alt="KUURA Lake Sauna and Ice Hole mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![KUURA Lake Sauna and Ice Hole full desktop](./lakesauna_bluesnow+frostwhite+amberlight/screenshots/full-desktop.png)
+![KUURA Lake Sauna and Ice Hole full desktop](./lakesauna_bluesnow+frostwhite+amberlight/screenshots/full-desktop.webp)
 
 </details>
 
@@ -284,12 +284,12 @@ Old Paper `#EBC99D` · Deep Umber `#411E04` · Morpho Blue `#0B5CD5` · [Open de
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./butterflyhouse_oldpaper+deepumber+morphoblue/screenshots/hero-desktop.png" width="560" alt="LINNAEA Butterfly House desktop hero" /> | <img src="./butterflyhouse_oldpaper+deepumber+morphoblue/screenshots/hero-mobile.png" width="165" alt="LINNAEA Butterfly House mobile hero" /> |
+| <img src="./butterflyhouse_oldpaper+deepumber+morphoblue/screenshots/hero-desktop.webp" width="560" alt="LINNAEA Butterfly House desktop hero" /> | <img src="./butterflyhouse_oldpaper+deepumber+morphoblue/screenshots/hero-mobile.webp" width="165" alt="LINNAEA Butterfly House mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![LINNAEA Butterfly House full desktop](./butterflyhouse_oldpaper+deepumber+morphoblue/screenshots/full-desktop.png)
+![LINNAEA Butterfly House full desktop](./butterflyhouse_oldpaper+deepumber+morphoblue/screenshots/full-desktop.webp)
 
 </details>
 
@@ -299,12 +299,12 @@ Damson `#372436` · Vellum `#E9D9B6` · Chartreuse `#D7ED44` · [Open design fol
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./flytying_damson+vellum+chartreuse/screenshots/hero-desktop.png" width="560" alt="HACKLE SUPPLY CO. Fly Tying desktop hero" /> | <img src="./flytying_damson+vellum+chartreuse/screenshots/hero-mobile.png" width="165" alt="HACKLE SUPPLY CO. Fly Tying mobile hero" /> |
+| <img src="./flytying_damson+vellum+chartreuse/screenshots/hero-desktop.webp" width="560" alt="HACKLE SUPPLY CO. Fly Tying desktop hero" /> | <img src="./flytying_damson+vellum+chartreuse/screenshots/hero-mobile.webp" width="165" alt="HACKLE SUPPLY CO. Fly Tying mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![HACKLE SUPPLY CO. Fly Tying full desktop](./flytying_damson+vellum+chartreuse/screenshots/full-desktop.png)
+![HACKLE SUPPLY CO. Fly Tying full desktop](./flytying_damson+vellum+chartreuse/screenshots/full-desktop.webp)
 
 </details>
 
@@ -314,12 +314,12 @@ Stone Grey `#B8BECB` · Deep Indigo `#142950` · Vermilion `#E93D0D` · [Open de
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./ryokanhotel_stonegrey+deepindigo+vermilion/screenshots/hero-desktop.png" width="560" alt="HANARE Kyoto Ryokan desktop hero" /> | <img src="./ryokanhotel_stonegrey+deepindigo+vermilion/screenshots/hero-mobile.png" width="165" alt="HANARE Kyoto Ryokan mobile hero" /> |
+| <img src="./ryokanhotel_stonegrey+deepindigo+vermilion/screenshots/hero-desktop.webp" width="560" alt="HANARE Kyoto Ryokan desktop hero" /> | <img src="./ryokanhotel_stonegrey+deepindigo+vermilion/screenshots/hero-mobile.webp" width="165" alt="HANARE Kyoto Ryokan mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![HANARE Kyoto Ryokan full desktop](./ryokanhotel_stonegrey+deepindigo+vermilion/screenshots/full-desktop.png)
+![HANARE Kyoto Ryokan full desktop](./ryokanhotel_stonegrey+deepindigo+vermilion/screenshots/full-desktop.webp)
 
 </details>
 
@@ -329,12 +329,12 @@ Black `#020106` · Off-White `#F2EFEA` · Hot Pink `#FF2E8A` · Acid Lime `#CFF5
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./earbuds_black+white+hotpink/screenshots/hero-desktop.png" width="560" alt="VELOUR Wireless Earbuds desktop hero" /> | <img src="./earbuds_black+white+hotpink/screenshots/hero-mobile.png" width="165" alt="VELOUR Wireless Earbuds mobile hero" /> |
+| <img src="./earbuds_black+white+hotpink/screenshots/hero-desktop.webp" width="560" alt="VELOUR Wireless Earbuds desktop hero" /> | <img src="./earbuds_black+white+hotpink/screenshots/hero-mobile.webp" width="165" alt="VELOUR Wireless Earbuds mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![VELOUR Wireless Earbuds full desktop](./earbuds_black+white+hotpink/screenshots/full-desktop.png)
+![VELOUR Wireless Earbuds full desktop](./earbuds_black+white+hotpink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -344,12 +344,12 @@ Raw Clay `#D0BCAC` · Iron Brown `#461C0C` · Turquoise `#269991` · [Open desig
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./ceramicsstudio_rawclay+ironbrown+turquoise/screenshots/hero-desktop.png" width="560" alt="ATELIER RUO Ceramics Studio desktop hero" /> | <img src="./ceramicsstudio_rawclay+ironbrown+turquoise/screenshots/hero-mobile.png" width="165" alt="ATELIER RUO Ceramics Studio mobile hero" /> |
+| <img src="./ceramicsstudio_rawclay+ironbrown+turquoise/screenshots/hero-desktop.webp" width="560" alt="ATELIER RUO Ceramics Studio desktop hero" /> | <img src="./ceramicsstudio_rawclay+ironbrown+turquoise/screenshots/hero-mobile.webp" width="165" alt="ATELIER RUO Ceramics Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![ATELIER RUO Ceramics Studio full desktop](./ceramicsstudio_rawclay+ironbrown+turquoise/screenshots/full-desktop.png)
+![ATELIER RUO Ceramics Studio full desktop](./ceramicsstudio_rawclay+ironbrown+turquoise/screenshots/full-desktop.webp)
 
 </details>
 
@@ -359,12 +359,12 @@ Cobalt Blue `#2E61B4` · Snow White `#F2F4F7` · Signal Red `#E1252C` · [Open d
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./musiclabel_cobaltblue+snowwhite+signalred/screenshots/hero-desktop.png" width="560" alt="Enormous Tunes Nora En Pure desktop hero" /> | <img src="./musiclabel_cobaltblue+snowwhite+signalred/screenshots/hero-mobile.png" width="165" alt="Enormous Tunes Nora En Pure mobile hero" /> |
+| <img src="./musiclabel_cobaltblue+snowwhite+signalred/screenshots/hero-desktop.webp" width="560" alt="Enormous Tunes Nora En Pure desktop hero" /> | <img src="./musiclabel_cobaltblue+snowwhite+signalred/screenshots/hero-mobile.webp" width="165" alt="Enormous Tunes Nora En Pure mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Enormous Tunes Nora En Pure full desktop](./musiclabel_cobaltblue+snowwhite+signalred/screenshots/full-desktop.png)
+![Enormous Tunes Nora En Pure full desktop](./musiclabel_cobaltblue+snowwhite+signalred/screenshots/full-desktop.webp)
 
 </details>
 
@@ -374,12 +374,12 @@ Obsidian Black `#0C0C0A` · Blaze Orange `#F15419` · Glacier Blue `#77E7FE` · 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./designagency_obsidianblack+blazeorange+glacierblue/screenshots/hero-desktop.png" width="560" alt="Designova Agency desktop hero" /> | <img src="./designagency_obsidianblack+blazeorange+glacierblue/screenshots/hero-mobile.png" width="165" alt="Designova Agency mobile hero" /> |
+| <img src="./designagency_obsidianblack+blazeorange+glacierblue/screenshots/hero-desktop.webp" width="560" alt="Designova Agency desktop hero" /> | <img src="./designagency_obsidianblack+blazeorange+glacierblue/screenshots/hero-mobile.webp" width="165" alt="Designova Agency mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Designova Agency full desktop](./designagency_obsidianblack+blazeorange+glacierblue/screenshots/full-desktop.png)
+![Designova Agency full desktop](./designagency_obsidianblack+blazeorange+glacierblue/screenshots/full-desktop.webp)
 
 </details>
 
@@ -389,12 +389,12 @@ Cream Paper `#F8DBC1` · Riso Teal `#1D646C` · Fluorescent Pink `#EA4F88` · [O
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./jazzclub_creampaper+risoteal+fluorescentpink/screenshots/hero-desktop.png" width="560" alt="BASEMENT SEVEN Jazz Cellar desktop hero" /> | <img src="./jazzclub_creampaper+risoteal+fluorescentpink/screenshots/hero-mobile.png" width="165" alt="BASEMENT SEVEN Jazz Cellar mobile hero" /> |
+| <img src="./jazzclub_creampaper+risoteal+fluorescentpink/screenshots/hero-desktop.webp" width="560" alt="BASEMENT SEVEN Jazz Cellar desktop hero" /> | <img src="./jazzclub_creampaper+risoteal+fluorescentpink/screenshots/hero-mobile.webp" width="165" alt="BASEMENT SEVEN Jazz Cellar mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![BASEMENT SEVEN Jazz Cellar full desktop](./jazzclub_creampaper+risoteal+fluorescentpink/screenshots/full-desktop.png)
+![BASEMENT SEVEN Jazz Cellar full desktop](./jazzclub_creampaper+risoteal+fluorescentpink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -404,12 +404,12 @@ Deep Teal `#001B1E` · Ice White `#F6FBFE` · Magenta Pink `#FF60B5` · [Open de
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./dancehouse_deepteal+icewhite+magentapink/screenshots/hero-desktop.png" width="560" alt="Fold Dance House desktop hero" /> | <img src="./dancehouse_deepteal+icewhite+magentapink/screenshots/hero-mobile.png" width="165" alt="Fold Dance House mobile hero" /> |
+| <img src="./dancehouse_deepteal+icewhite+magentapink/screenshots/hero-desktop.webp" width="560" alt="Fold Dance House desktop hero" /> | <img src="./dancehouse_deepteal+icewhite+magentapink/screenshots/hero-mobile.webp" width="165" alt="Fold Dance House mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Fold Dance House full desktop](./dancehouse_deepteal+icewhite+magentapink/screenshots/full-desktop.png)
+![Fold Dance House full desktop](./dancehouse_deepteal+icewhite+magentapink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -419,12 +419,12 @@ Butter `#F2DA91` · Roast `#402A27` · Morello `#A2213A` · [Open design folder]
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./gelateria_butter+roast+morello/screenshots/hero-desktop.png" width="560" alt="AMARENA Torino Gelateria desktop hero" /> | <img src="./gelateria_butter+roast+morello/screenshots/hero-mobile.png" width="165" alt="AMARENA Torino Gelateria mobile hero" /> |
+| <img src="./gelateria_butter+roast+morello/screenshots/hero-desktop.webp" width="560" alt="AMARENA Torino Gelateria desktop hero" /> | <img src="./gelateria_butter+roast+morello/screenshots/hero-mobile.webp" width="165" alt="AMARENA Torino Gelateria mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![AMARENA Torino Gelateria full desktop](./gelateria_butter+roast+morello/screenshots/full-desktop.png)
+![AMARENA Torino Gelateria full desktop](./gelateria_butter+roast+morello/screenshots/full-desktop.webp)
 
 </details>
 
@@ -434,12 +434,12 @@ Tangerine Orange `#EE5001` · White `#FFFFFF` · Acid Lime `#C8FD03` · [Open de
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./motionstudio_tangerineorange+white+acidlime/screenshots/hero-desktop.png" width="560" alt="Kinetic Motion Studio desktop hero" /> | <img src="./motionstudio_tangerineorange+white+acidlime/screenshots/hero-mobile.png" width="165" alt="Kinetic Motion Studio mobile hero" /> |
+| <img src="./motionstudio_tangerineorange+white+acidlime/screenshots/hero-desktop.webp" width="560" alt="Kinetic Motion Studio desktop hero" /> | <img src="./motionstudio_tangerineorange+white+acidlime/screenshots/hero-mobile.webp" width="165" alt="Kinetic Motion Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Kinetic Motion Studio full desktop](./motionstudio_tangerineorange+white+acidlime/screenshots/full-desktop.png)
+![Kinetic Motion Studio full desktop](./motionstudio_tangerineorange+white+acidlime/screenshots/full-desktop.webp)
 
 </details>
 
@@ -449,12 +449,12 @@ Midnight Black `#02070A` · Electric Blue `#0297DE` · Cantaloupe Orange `#FC734
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./videoeditor_midnightblack+electricblue+cantaloupeorange/screenshots/hero-desktop.png" width="560" alt="FluxEdit AI Video Editor desktop hero" /> | <img src="./videoeditor_midnightblack+electricblue+cantaloupeorange/screenshots/hero-mobile.png" width="165" alt="FluxEdit AI Video Editor mobile hero" /> |
+| <img src="./videoeditor_midnightblack+electricblue+cantaloupeorange/screenshots/hero-desktop.webp" width="560" alt="FluxEdit AI Video Editor desktop hero" /> | <img src="./videoeditor_midnightblack+electricblue+cantaloupeorange/screenshots/hero-mobile.webp" width="165" alt="FluxEdit AI Video Editor mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![FluxEdit AI Video Editor full desktop](./videoeditor_midnightblack+electricblue+cantaloupeorange/screenshots/full-desktop.png)
+![FluxEdit AI Video Editor full desktop](./videoeditor_midnightblack+electricblue+cantaloupeorange/screenshots/full-desktop.webp)
 
 </details>
 
@@ -464,12 +464,12 @@ Newsprint `#F0EBDA` · Ultramarine `#253FA4` · Geranium `#E94643` · [Open desi
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./printpress_newsprint+ultramarine+geranium/screenshots/hero-desktop.png" width="560" alt="OFFSET OFFICE Guilloché Press desktop hero" /> | <img src="./printpress_newsprint+ultramarine+geranium/screenshots/hero-mobile.png" width="165" alt="OFFSET OFFICE Guilloché Press mobile hero" /> |
+| <img src="./printpress_newsprint+ultramarine+geranium/screenshots/hero-desktop.webp" width="560" alt="OFFSET OFFICE Guilloché Press desktop hero" /> | <img src="./printpress_newsprint+ultramarine+geranium/screenshots/hero-mobile.webp" width="165" alt="OFFSET OFFICE Guilloché Press mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![OFFSET OFFICE Guilloché Press full desktop](./printpress_newsprint+ultramarine+geranium/screenshots/full-desktop.png)
+![OFFSET OFFICE Guilloché Press full desktop](./printpress_newsprint+ultramarine+geranium/screenshots/full-desktop.webp)
 
 </details>
 
@@ -479,12 +479,12 @@ Black Basalt `#0B1013` · Bone `#E8F3F6` · Glacier Blue `#1BA6CD` · [Open desi
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./glaciertours_blackbasalt+bone+glacierblue/screenshots/hero-desktop.png" width="560" alt="KALDA Glacier Expeditions desktop hero" /> | <img src="./glaciertours_blackbasalt+bone+glacierblue/screenshots/hero-mobile.png" width="165" alt="KALDA Glacier Expeditions mobile hero" /> |
+| <img src="./glaciertours_blackbasalt+bone+glacierblue/screenshots/hero-desktop.webp" width="560" alt="KALDA Glacier Expeditions desktop hero" /> | <img src="./glaciertours_blackbasalt+bone+glacierblue/screenshots/hero-mobile.webp" width="165" alt="KALDA Glacier Expeditions mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![KALDA Glacier Expeditions full desktop](./glaciertours_blackbasalt+bone+glacierblue/screenshots/full-desktop.png)
+![KALDA Glacier Expeditions full desktop](./glaciertours_blackbasalt+bone+glacierblue/screenshots/full-desktop.webp)
 
 </details>
 
@@ -494,12 +494,12 @@ Warm Paper `#F1ECE5` · Cobalt Blue `#19346B` · Hot Pink `#FF4FA3` · [Open des
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./streetwear_warmpaper+cobaltblue+hotpink/screenshots/hero-desktop.png" width="560" alt="Yankee Streetwear Capsule desktop hero" /> | <img src="./streetwear_warmpaper+cobaltblue+hotpink/screenshots/hero-mobile.png" width="165" alt="Yankee Streetwear Capsule mobile hero" /> |
+| <img src="./streetwear_warmpaper+cobaltblue+hotpink/screenshots/hero-desktop.webp" width="560" alt="Yankee Streetwear Capsule desktop hero" /> | <img src="./streetwear_warmpaper+cobaltblue+hotpink/screenshots/hero-mobile.webp" width="165" alt="Yankee Streetwear Capsule mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Yankee Streetwear Capsule full desktop](./streetwear_warmpaper+cobaltblue+hotpink/screenshots/full-desktop.png)
+![Yankee Streetwear Capsule full desktop](./streetwear_warmpaper+cobaltblue+hotpink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -509,12 +509,12 @@ Obsidian Black `#06090C` · Cobalt Blue `#0B0A3D` · Vermilion Red `#F32629` · 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/hero-desktop.png" width="560" alt="NOCTURNE After Dark Cultural Journal desktop hero" /> | <img src="./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/hero-mobile.png" width="165" alt="NOCTURNE After Dark Cultural Journal mobile hero" /> |
+| <img src="./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/hero-desktop.webp" width="560" alt="NOCTURNE After Dark Cultural Journal desktop hero" /> | <img src="./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/hero-mobile.webp" width="165" alt="NOCTURNE After Dark Cultural Journal mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![NOCTURNE After Dark Cultural Journal full desktop](./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/full-desktop.png)
+![NOCTURNE After Dark Cultural Journal full desktop](./culturaljournal_obsidianblack+cobaltblue+vermilionred/screenshots/full-desktop.webp)
 
 </details>
 
@@ -524,12 +524,12 @@ Lilac `#C9BBD8` · Deep Plum `#3F0820` · Velvet Green `#52AE4C` · [Open design
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./furnitureshop_lilac+deepplum+velvetgreen/screenshots/hero-desktop.png" width="560" alt="VELLUTO Made-to-Order Sofas desktop hero" /> | <img src="./furnitureshop_lilac+deepplum+velvetgreen/screenshots/hero-mobile.png" width="165" alt="VELLUTO Made-to-Order Sofas mobile hero" /> |
+| <img src="./furnitureshop_lilac+deepplum+velvetgreen/screenshots/hero-desktop.webp" width="560" alt="VELLUTO Made-to-Order Sofas desktop hero" /> | <img src="./furnitureshop_lilac+deepplum+velvetgreen/screenshots/hero-mobile.webp" width="165" alt="VELLUTO Made-to-Order Sofas mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![VELLUTO Made-to-Order Sofas full desktop](./furnitureshop_lilac+deepplum+velvetgreen/screenshots/full-desktop.png)
+![VELLUTO Made-to-Order Sofas full desktop](./furnitureshop_lilac+deepplum+velvetgreen/screenshots/full-desktop.webp)
 
 </details>
 
@@ -539,12 +539,12 @@ Lake Blue `#80B4E3` · Navy `#0D2143` · Sun Yellow `#FEDF17` · [Open design fo
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./sailingschool_lakeblue+navy+sunyellow/screenshots/hero-desktop.png" width="560" alt="ORA GARDA Sailing School desktop hero" /> | <img src="./sailingschool_lakeblue+navy+sunyellow/screenshots/hero-mobile.png" width="165" alt="ORA GARDA Sailing School mobile hero" /> |
+| <img src="./sailingschool_lakeblue+navy+sunyellow/screenshots/hero-desktop.webp" width="560" alt="ORA GARDA Sailing School desktop hero" /> | <img src="./sailingschool_lakeblue+navy+sunyellow/screenshots/hero-mobile.webp" width="165" alt="ORA GARDA Sailing School mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![ORA GARDA Sailing School full desktop](./sailingschool_lakeblue+navy+sunyellow/screenshots/full-desktop.png)
+![ORA GARDA Sailing School full desktop](./sailingschool_lakeblue+navy+sunyellow/screenshots/full-desktop.webp)
 
 </details>
 
@@ -554,12 +554,12 @@ Deep Plum `#221331` · Electric Violet `#7540F5` · Acid Lime `#D6FA4A` · [Open
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./creativeagency_deepplum+electricviolet+acidlime/screenshots/hero-desktop.png" width="560" alt="SOMA Digital Studio desktop hero" /> | <img src="./creativeagency_deepplum+electricviolet+acidlime/screenshots/hero-mobile.png" width="165" alt="SOMA Digital Studio mobile hero" /> |
+| <img src="./creativeagency_deepplum+electricviolet+acidlime/screenshots/hero-desktop.webp" width="560" alt="SOMA Digital Studio desktop hero" /> | <img src="./creativeagency_deepplum+electricviolet+acidlime/screenshots/hero-mobile.webp" width="165" alt="SOMA Digital Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![SOMA Digital Studio full desktop](./creativeagency_deepplum+electricviolet+acidlime/screenshots/full-desktop.png)
+![SOMA Digital Studio full desktop](./creativeagency_deepplum+electricviolet+acidlime/screenshots/full-desktop.webp)
 
 </details>
 
@@ -569,12 +569,12 @@ Cloudy White `#F0F0F4` · Galactic Violet `#5B46FF` · Bubblegum Pink `#F75CC0` 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./neurotech_cloudywhite+galacticviolet+bubblegumpink/screenshots/hero-desktop.png" width="560" alt="MindVision Neural Telemetry desktop hero" /> | <img src="./neurotech_cloudywhite+galacticviolet+bubblegumpink/screenshots/hero-mobile.png" width="165" alt="MindVision Neural Telemetry mobile hero" /> |
+| <img src="./neurotech_cloudywhite+galacticviolet+bubblegumpink/screenshots/hero-desktop.webp" width="560" alt="MindVision Neural Telemetry desktop hero" /> | <img src="./neurotech_cloudywhite+galacticviolet+bubblegumpink/screenshots/hero-mobile.webp" width="165" alt="MindVision Neural Telemetry mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![MindVision Neural Telemetry full desktop](./neurotech_cloudywhite+galacticviolet+bubblegumpink/screenshots/full-desktop.png)
+![MindVision Neural Telemetry full desktop](./neurotech_cloudywhite+galacticviolet+bubblegumpink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -584,12 +584,12 @@ Petrol Blue `#002D37` · Ivory `#FEF0DD` · Saffron Gold `#F7A724` · [Open desi
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./rhythmicgymnastics_petrolblue+ivory+saffrongold/screenshots/hero-desktop.png" width="560" alt="RITMO LISBOA Ribbon Finals desktop hero" /> | <img src="./rhythmicgymnastics_petrolblue+ivory+saffrongold/screenshots/hero-mobile.png" width="165" alt="RITMO LISBOA Ribbon Finals mobile hero" /> |
+| <img src="./rhythmicgymnastics_petrolblue+ivory+saffrongold/screenshots/hero-desktop.webp" width="560" alt="RITMO LISBOA Ribbon Finals desktop hero" /> | <img src="./rhythmicgymnastics_petrolblue+ivory+saffrongold/screenshots/hero-mobile.webp" width="165" alt="RITMO LISBOA Ribbon Finals mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![RITMO LISBOA Ribbon Finals full desktop](./rhythmicgymnastics_petrolblue+ivory+saffrongold/screenshots/full-desktop.png)
+![RITMO LISBOA Ribbon Finals full desktop](./rhythmicgymnastics_petrolblue+ivory+saffrongold/screenshots/full-desktop.webp)
 
 </details>
 
@@ -599,12 +599,12 @@ Lemon Yellow `#FCD425` · Charcoal `#242426` · Electric Lavender `#894DF9` · [
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./lemonade_lemonyellow+charcoal+electriclavender/screenshots/hero-desktop.png" width="560" alt="Citra Sparkling Lemonade desktop hero" /> | <img src="./lemonade_lemonyellow+charcoal+electriclavender/screenshots/hero-mobile.png" width="165" alt="Citra Sparkling Lemonade mobile hero" /> |
+| <img src="./lemonade_lemonyellow+charcoal+electriclavender/screenshots/hero-desktop.webp" width="560" alt="Citra Sparkling Lemonade desktop hero" /> | <img src="./lemonade_lemonyellow+charcoal+electriclavender/screenshots/hero-mobile.webp" width="165" alt="Citra Sparkling Lemonade mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Citra Sparkling Lemonade full desktop](./lemonade_lemonyellow+charcoal+electriclavender/screenshots/full-desktop.png)
+![Citra Sparkling Lemonade full desktop](./lemonade_lemonyellow+charcoal+electriclavender/screenshots/full-desktop.webp)
 
 </details>
 
@@ -614,12 +614,12 @@ Midnight Blue `#040915` · Moonlight White `#EEF0EB` · Leafy Lemon `#BBF600` ·
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./climbingrope_midnightblue+moonlightwhite+leafylemon/screenshots/hero-desktop.png" width="560" alt="CRUX Climbing Rope desktop hero" /> | <img src="./climbingrope_midnightblue+moonlightwhite+leafylemon/screenshots/hero-mobile.png" width="165" alt="CRUX Climbing Rope mobile hero" /> |
+| <img src="./climbingrope_midnightblue+moonlightwhite+leafylemon/screenshots/hero-desktop.webp" width="560" alt="CRUX Climbing Rope desktop hero" /> | <img src="./climbingrope_midnightblue+moonlightwhite+leafylemon/screenshots/hero-mobile.webp" width="165" alt="CRUX Climbing Rope mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![CRUX Climbing Rope full desktop](./climbingrope_midnightblue+moonlightwhite+leafylemon/screenshots/full-desktop.png)
+![CRUX Climbing Rope full desktop](./climbingrope_midnightblue+moonlightwhite+leafylemon/screenshots/full-desktop.webp)
 
 </details>
 
@@ -629,12 +629,12 @@ Rose Marble `#DCA997` · Oxblood `#5C1310` · Jade Green `#23B781` · [Open desi
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./glassworks_rosemarble+oxblood+jadegreen/screenshots/hero-desktop.png" width="560" alt="VETRERIA BRINA Murano Glassworks desktop hero" /> | <img src="./glassworks_rosemarble+oxblood+jadegreen/screenshots/hero-mobile.png" width="165" alt="VETRERIA BRINA Murano Glassworks mobile hero" /> |
+| <img src="./glassworks_rosemarble+oxblood+jadegreen/screenshots/hero-desktop.webp" width="560" alt="VETRERIA BRINA Murano Glassworks desktop hero" /> | <img src="./glassworks_rosemarble+oxblood+jadegreen/screenshots/hero-mobile.webp" width="165" alt="VETRERIA BRINA Murano Glassworks mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![VETRERIA BRINA Murano Glassworks full desktop](./glassworks_rosemarble+oxblood+jadegreen/screenshots/full-desktop.png)
+![VETRERIA BRINA Murano Glassworks full desktop](./glassworks_rosemarble+oxblood+jadegreen/screenshots/full-desktop.webp)
 
 </details>
 
@@ -644,12 +644,12 @@ Deep Burgundy `#59040E` · Warm Cream `#F6E5D4` · Scarlet Red `#D61B24` · [Ope
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./wearabletech_burgundy+warmcream+scarlet/screenshots/hero-desktop.png" width="560" alt="STRAND Next-Gen Wearables desktop hero" /> | <img src="./wearabletech_burgundy+warmcream+scarlet/screenshots/hero-mobile.png" width="165" alt="STRAND Next-Gen Wearables mobile hero" /> |
+| <img src="./wearabletech_burgundy+warmcream+scarlet/screenshots/hero-desktop.webp" width="560" alt="STRAND Next-Gen Wearables desktop hero" /> | <img src="./wearabletech_burgundy+warmcream+scarlet/screenshots/hero-mobile.webp" width="165" alt="STRAND Next-Gen Wearables mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![STRAND Next-Gen Wearables full desktop](./wearabletech_burgundy+warmcream+scarlet/screenshots/full-desktop.png)
+![STRAND Next-Gen Wearables full desktop](./wearabletech_burgundy+warmcream+scarlet/screenshots/full-desktop.webp)
 
 </details>
 
@@ -659,12 +659,12 @@ Seal Blue `#DBF2FC` · Navy Blue `#072D59` · Crimson Pink `#FD6E88` · [Open de
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./aiconsulting_sealblue+navyblue+crimsonpink/screenshots/hero-desktop.png" width="560" alt="Visionary Intelligence AI Consulting desktop hero" /> | <img src="./aiconsulting_sealblue+navyblue+crimsonpink/screenshots/hero-mobile.png" width="165" alt="Visionary Intelligence AI Consulting mobile hero" /> |
+| <img src="./aiconsulting_sealblue+navyblue+crimsonpink/screenshots/hero-desktop.webp" width="560" alt="Visionary Intelligence AI Consulting desktop hero" /> | <img src="./aiconsulting_sealblue+navyblue+crimsonpink/screenshots/hero-mobile.webp" width="165" alt="Visionary Intelligence AI Consulting mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Visionary Intelligence AI Consulting full desktop](./aiconsulting_sealblue+navyblue+crimsonpink/screenshots/full-desktop.png)
+![Visionary Intelligence AI Consulting full desktop](./aiconsulting_sealblue+navyblue+crimsonpink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -674,12 +674,12 @@ Sage Green `#9CAF88` · Concrete Grey `#A7A7A7` · Burnt Amber `#CC5500` · [Ope
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/hero-desktop.png" width="560" alt="VERDANÉ Living Terrarium Studio desktop hero" /> | <img src="./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/hero-mobile.png" width="165" alt="VERDANÉ Living Terrarium Studio mobile hero" /> |
+| <img src="./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/hero-desktop.webp" width="560" alt="VERDANÉ Living Terrarium Studio desktop hero" /> | <img src="./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/hero-mobile.webp" width="165" alt="VERDANÉ Living Terrarium Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![VERDANÉ Living Terrarium Studio full desktop](./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/full-desktop.png)
+![VERDANÉ Living Terrarium Studio full desktop](./terrariumstudio_sagegreen+concretegrey+burntamber/screenshots/full-desktop.webp)
 
 </details>
 
@@ -689,12 +689,12 @@ Forest `#2F4A3A` · Cream `#F3EBDD` · Coral `#FF7F5A` · [Open design folder](.
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./plantshop_forest+cream+coral/screenshots/hero-desktop.png" width="560" alt="Big Leaf Energy Plant Shop desktop hero" /> | <img src="./plantshop_forest+cream+coral/screenshots/hero-mobile.png" width="165" alt="Big Leaf Energy Plant Shop mobile hero" /> |
+| <img src="./plantshop_forest+cream+coral/screenshots/hero-desktop.webp" width="560" alt="Big Leaf Energy Plant Shop desktop hero" /> | <img src="./plantshop_forest+cream+coral/screenshots/hero-mobile.webp" width="165" alt="Big Leaf Energy Plant Shop mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Big Leaf Energy Plant Shop full desktop](./plantshop_forest+cream+coral/screenshots/full-desktop.png)
+![Big Leaf Energy Plant Shop full desktop](./plantshop_forest+cream+coral/screenshots/full-desktop.webp)
 
 </details>
 
@@ -704,12 +704,12 @@ Deep Sea Blue `#012438` · Foam White `#DBF4FC` · Sunset Orange `#F16F1B` · [O
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./aquarium_deepseablue+foamwhite+sunsetorange/screenshots/hero-desktop.png" width="560" alt="LUMEN AQUARIUM Biolume Marine desktop hero" /> | <img src="./aquarium_deepseablue+foamwhite+sunsetorange/screenshots/hero-mobile.png" width="165" alt="LUMEN AQUARIUM Biolume Marine mobile hero" /> |
+| <img src="./aquarium_deepseablue+foamwhite+sunsetorange/screenshots/hero-desktop.webp" width="560" alt="LUMEN AQUARIUM Biolume Marine desktop hero" /> | <img src="./aquarium_deepseablue+foamwhite+sunsetorange/screenshots/hero-mobile.webp" width="165" alt="LUMEN AQUARIUM Biolume Marine mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![LUMEN AQUARIUM Biolume Marine full desktop](./aquarium_deepseablue+foamwhite+sunsetorange/screenshots/full-desktop.png)
+![LUMEN AQUARIUM Biolume Marine full desktop](./aquarium_deepseablue+foamwhite+sunsetorange/screenshots/full-desktop.webp)
 
 </details>
 
@@ -719,12 +719,12 @@ Cerulean Blue `#175A7B` · Warm Ivory `#F7F4EE` · Vintage Crimson `#A81016` · 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/hero-desktop.png" width="560" alt="Modern Heritage Autumn Collection desktop hero" /> | <img src="./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/hero-mobile.png" width="165" alt="Modern Heritage Autumn Collection mobile hero" /> |
+| <img src="./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/hero-desktop.webp" width="560" alt="Modern Heritage Autumn Collection desktop hero" /> | <img src="./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/hero-mobile.webp" width="165" alt="Modern Heritage Autumn Collection mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Modern Heritage Autumn Collection full desktop](./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/full-desktop.png)
+![Modern Heritage Autumn Collection full desktop](./heritagefashion_ceruleanblue+warmivory+crimsonred/screenshots/full-desktop.webp)
 
 </details>
 
@@ -734,12 +734,12 @@ Deep Teal `#012A23` · Bone `#F9EFDB` · Magenta `#C12589` · [Open design folde
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./flamencofestival_deepteal+bone+magenta/screenshots/hero-desktop.png" width="560" alt="Triana Flamenco Festival desktop hero" /> | <img src="./flamencofestival_deepteal+bone+magenta/screenshots/hero-mobile.png" width="165" alt="Triana Flamenco Festival mobile hero" /> |
+| <img src="./flamencofestival_deepteal+bone+magenta/screenshots/hero-desktop.webp" width="560" alt="Triana Flamenco Festival desktop hero" /> | <img src="./flamencofestival_deepteal+bone+magenta/screenshots/hero-mobile.webp" width="165" alt="Triana Flamenco Festival mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Triana Flamenco Festival full desktop](./flamencofestival_deepteal+bone+magenta/screenshots/full-desktop.png)
+![Triana Flamenco Festival full desktop](./flamencofestival_deepteal+bone+magenta/screenshots/full-desktop.webp)
 
 </details>
 
@@ -749,12 +749,12 @@ Linen Cream `#FBF1E7` · Deep Black `#040203` · Psychedelic Blue `#002CFE` · [
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./marketingagency_linencream+deepblack+psychedelicblue/screenshots/hero-desktop.png" width="560" alt="Flowform Performance Marketing desktop hero" /> | <img src="./marketingagency_linencream+deepblack+psychedelicblue/screenshots/hero-mobile.png" width="165" alt="Flowform Performance Marketing mobile hero" /> |
+| <img src="./marketingagency_linencream+deepblack+psychedelicblue/screenshots/hero-desktop.webp" width="560" alt="Flowform Performance Marketing desktop hero" /> | <img src="./marketingagency_linencream+deepblack+psychedelicblue/screenshots/hero-mobile.webp" width="165" alt="Flowform Performance Marketing mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Flowform Performance Marketing full desktop](./marketingagency_linencream+deepblack+psychedelicblue/screenshots/full-desktop.png)
+![Flowform Performance Marketing full desktop](./marketingagency_linencream+deepblack+psychedelicblue/screenshots/full-desktop.webp)
 
 </details>
 
@@ -764,12 +764,12 @@ Red Orange `#FD4000` · Snowy White `#FAFAFA` · Yellow Punk `#E0F354` · [Open 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./socialclub_redorange+snowywhite+yellowpunk/screenshots/hero-desktop.png" width="560" alt="BASE CLUB SocialFi desktop hero" /> | <img src="./socialclub_redorange+snowywhite+yellowpunk/screenshots/hero-mobile.png" width="165" alt="BASE CLUB SocialFi mobile hero" /> |
+| <img src="./socialclub_redorange+snowywhite+yellowpunk/screenshots/hero-desktop.webp" width="560" alt="BASE CLUB SocialFi desktop hero" /> | <img src="./socialclub_redorange+snowywhite+yellowpunk/screenshots/hero-mobile.webp" width="165" alt="BASE CLUB SocialFi mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![BASE CLUB SocialFi full desktop](./socialclub_redorange+snowywhite+yellowpunk/screenshots/full-desktop.png)
+![BASE CLUB SocialFi full desktop](./socialclub_redorange+snowywhite+yellowpunk/screenshots/full-desktop.webp)
 
 </details>
 
@@ -779,12 +779,12 @@ Onyx Black `#01010D` · Electric Indigo `#6331FB` · Tropical Mint `#88F9C0` · 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./graphicassets_onyxblack+electricindigo+tropicalmint/screenshots/hero-desktop.png" width="560" alt="Rawables Graphics Vault desktop hero" /> | <img src="./graphicassets_onyxblack+electricindigo+tropicalmint/screenshots/hero-mobile.png" width="165" alt="Rawables Graphics Vault mobile hero" /> |
+| <img src="./graphicassets_onyxblack+electricindigo+tropicalmint/screenshots/hero-desktop.webp" width="560" alt="Rawables Graphics Vault desktop hero" /> | <img src="./graphicassets_onyxblack+electricindigo+tropicalmint/screenshots/hero-mobile.webp" width="165" alt="Rawables Graphics Vault mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Rawables Graphics Vault full desktop](./graphicassets_onyxblack+electricindigo+tropicalmint/screenshots/full-desktop.png)
+![Rawables Graphics Vault full desktop](./graphicassets_onyxblack+electricindigo+tropicalmint/screenshots/full-desktop.webp)
 
 </details>
 
@@ -794,12 +794,12 @@ Flamingo Pink `#FAC7E1` · Plum Pink `#A5467C` · Electric Blue `#004AFD` · [Op
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./fintech_flamingopink+plumpink+electricblue/screenshots/hero-desktop.png" width="560" alt="ARC Global Finance desktop hero" /> | <img src="./fintech_flamingopink+plumpink+electricblue/screenshots/hero-mobile.png" width="165" alt="ARC Global Finance mobile hero" /> |
+| <img src="./fintech_flamingopink+plumpink+electricblue/screenshots/hero-desktop.webp" width="560" alt="ARC Global Finance desktop hero" /> | <img src="./fintech_flamingopink+plumpink+electricblue/screenshots/hero-mobile.webp" width="165" alt="ARC Global Finance mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![ARC Global Finance full desktop](./fintech_flamingopink+plumpink+electricblue/screenshots/full-desktop.png)
+![ARC Global Finance full desktop](./fintech_flamingopink+plumpink+electricblue/screenshots/full-desktop.webp)
 
 </details>
 
@@ -809,12 +809,12 @@ Obsidian `#030508` · Indigo `#5558E8` · Mint `#52F2C8` · [Open design folder]
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./motionlayer_obsidian+indigo+mint/screenshots/hero-desktop.png" width="560" alt="Vesper Motion and Interaction Layer desktop hero" /> | <img src="./motionlayer_obsidian+indigo+mint/screenshots/hero-mobile.png" width="165" alt="Vesper Motion and Interaction Layer mobile hero" /> |
+| <img src="./motionlayer_obsidian+indigo+mint/screenshots/hero-desktop.webp" width="560" alt="Vesper Motion and Interaction Layer desktop hero" /> | <img src="./motionlayer_obsidian+indigo+mint/screenshots/hero-mobile.webp" width="165" alt="Vesper Motion and Interaction Layer mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Vesper Motion and Interaction Layer full desktop](./motionlayer_obsidian+indigo+mint/screenshots/full-desktop.png)
+![Vesper Motion and Interaction Layer full desktop](./motionlayer_obsidian+indigo+mint/screenshots/full-desktop.webp)
 
 </details>
 
@@ -824,12 +824,12 @@ Fiery Orange `#F04400` · Sunshine Yellow `#FFD91A` · Neon Lime Green `#D0F030`
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./stationerybrand_fieryorange+sunshineyellow+neonlime/screenshots/hero-desktop.png" width="560" alt="SWEET TAPE Masking Tape Brand desktop hero" /> | <img src="./stationerybrand_fieryorange+sunshineyellow+neonlime/screenshots/hero-mobile.png" width="165" alt="SWEET TAPE Masking Tape Brand mobile hero" /> |
+| <img src="./stationerybrand_fieryorange+sunshineyellow+neonlime/screenshots/hero-desktop.webp" width="560" alt="SWEET TAPE Masking Tape Brand desktop hero" /> | <img src="./stationerybrand_fieryorange+sunshineyellow+neonlime/screenshots/hero-mobile.webp" width="165" alt="SWEET TAPE Masking Tape Brand mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![SWEET TAPE Masking Tape Brand full desktop](./stationerybrand_fieryorange+sunshineyellow+neonlime/screenshots/full-desktop.png)
+![SWEET TAPE Masking Tape Brand full desktop](./stationerybrand_fieryorange+sunshineyellow+neonlime/screenshots/full-desktop.webp)
 
 </details>
 
@@ -839,12 +839,12 @@ Powder Blue `#8DB9F0` · Soft Lavender White `#E9E8F8` · Warm Sunset Peach `#F5
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./realestate_powderblue+lavenderwhite+sunsetpeach/screenshots/hero-desktop.png" width="560" alt="Lunar Oasis Desert Residences desktop hero" /> | <img src="./realestate_powderblue+lavenderwhite+sunsetpeach/screenshots/hero-mobile.png" width="165" alt="Lunar Oasis Desert Residences mobile hero" /> |
+| <img src="./realestate_powderblue+lavenderwhite+sunsetpeach/screenshots/hero-desktop.webp" width="560" alt="Lunar Oasis Desert Residences desktop hero" /> | <img src="./realestate_powderblue+lavenderwhite+sunsetpeach/screenshots/hero-mobile.webp" width="165" alt="Lunar Oasis Desert Residences mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Lunar Oasis Desert Residences full desktop](./realestate_powderblue+lavenderwhite+sunsetpeach/screenshots/full-desktop.png)
+![Lunar Oasis Desert Residences full desktop](./realestate_powderblue+lavenderwhite+sunsetpeach/screenshots/full-desktop.webp)
 
 </details>
 
@@ -854,12 +854,12 @@ Deep Midnight Teal `#0B3048` · Soft Pearl `#F2F0E9` · Vibrant Neon Lime `#B9F1
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./golfclub_midnightteal+softpearl+neonlime/screenshots/hero-desktop.png" width="560" alt="Crestline Golf Sanctuary Club desktop hero" /> | <img src="./golfclub_midnightteal+softpearl+neonlime/screenshots/hero-mobile.png" width="165" alt="Crestline Golf Sanctuary Club mobile hero" /> |
+| <img src="./golfclub_midnightteal+softpearl+neonlime/screenshots/hero-desktop.webp" width="560" alt="Crestline Golf Sanctuary Club desktop hero" /> | <img src="./golfclub_midnightteal+softpearl+neonlime/screenshots/hero-mobile.webp" width="165" alt="Crestline Golf Sanctuary Club mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Crestline Golf Sanctuary Club full desktop](./golfclub_midnightteal+softpearl+neonlime/screenshots/full-desktop.png)
+![Crestline Golf Sanctuary Club full desktop](./golfclub_midnightteal+softpearl+neonlime/screenshots/full-desktop.webp)
 
 </details>
 
@@ -869,12 +869,12 @@ Soft Sand `#F0E5DB` · Mocha Green `#474329` · Watermelon Pink `#FC75B4` · [Op
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./fashionlookbook_softsand+mochagreen+watermelonpink/screenshots/hero-desktop.png" width="560" alt="Yankees Atelier Lookbook desktop hero" /> | <img src="./fashionlookbook_softsand+mochagreen+watermelonpink/screenshots/hero-mobile.png" width="165" alt="Yankees Atelier Lookbook mobile hero" /> |
+| <img src="./fashionlookbook_softsand+mochagreen+watermelonpink/screenshots/hero-desktop.webp" width="560" alt="Yankees Atelier Lookbook desktop hero" /> | <img src="./fashionlookbook_softsand+mochagreen+watermelonpink/screenshots/hero-mobile.webp" width="165" alt="Yankees Atelier Lookbook mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Yankees Atelier Lookbook full desktop](./fashionlookbook_softsand+mochagreen+watermelonpink/screenshots/full-desktop.png)
+![Yankees Atelier Lookbook full desktop](./fashionlookbook_softsand+mochagreen+watermelonpink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -884,12 +884,12 @@ Obsidian `#090C08` · Smoke Glass `#121810` · Electric Lime `#CCF646` · [Open 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./workflowautomation_obsidian+smokeglass+electriclime/screenshots/hero-desktop.png" width="560" alt="Relay Autonomous Workflow Handoffs desktop hero" /> | <img src="./workflowautomation_obsidian+smokeglass+electriclime/screenshots/hero-mobile.png" width="165" alt="Relay Autonomous Workflow Handoffs mobile hero" /> |
+| <img src="./workflowautomation_obsidian+smokeglass+electriclime/screenshots/hero-desktop.webp" width="560" alt="Relay Autonomous Workflow Handoffs desktop hero" /> | <img src="./workflowautomation_obsidian+smokeglass+electriclime/screenshots/hero-mobile.webp" width="165" alt="Relay Autonomous Workflow Handoffs mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Relay Autonomous Workflow Handoffs full desktop](./workflowautomation_obsidian+smokeglass+electriclime/screenshots/full-desktop.png)
+![Relay Autonomous Workflow Handoffs full desktop](./workflowautomation_obsidian+smokeglass+electriclime/screenshots/full-desktop.webp)
 
 </details>
 
@@ -899,12 +899,12 @@ Sky Blue `#529BF5` · Cloudy White `#F5F6FA` · Amber Red `#EE3F24` · [Open des
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./creatoragency_skyblue+cloudywhite+amberred/screenshots/hero-desktop.png" width="560" alt="UPFLUENCE Creator Growth desktop hero" /> | <img src="./creatoragency_skyblue+cloudywhite+amberred/screenshots/hero-mobile.png" width="165" alt="UPFLUENCE Creator Growth mobile hero" /> |
+| <img src="./creatoragency_skyblue+cloudywhite+amberred/screenshots/hero-desktop.webp" width="560" alt="UPFLUENCE Creator Growth desktop hero" /> | <img src="./creatoragency_skyblue+cloudywhite+amberred/screenshots/hero-mobile.webp" width="165" alt="UPFLUENCE Creator Growth mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![UPFLUENCE Creator Growth full desktop](./creatoragency_skyblue+cloudywhite+amberred/screenshots/full-desktop.png)
+![UPFLUENCE Creator Growth full desktop](./creatoragency_skyblue+cloudywhite+amberred/screenshots/full-desktop.webp)
 
 </details>
 
@@ -914,12 +914,12 @@ Mint Green `#39F0AE` · Pure Black `#000000` · Vivid Red `#FF0000` · [Open des
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./brandstudio_mintgreen+pureblack+vividred/screenshots/hero-desktop.png" width="560" alt="Monolith Studio Featured Work desktop hero" /> | <img src="./brandstudio_mintgreen+pureblack+vividred/screenshots/hero-mobile.png" width="165" alt="Monolith Studio Featured Work mobile hero" /> |
+| <img src="./brandstudio_mintgreen+pureblack+vividred/screenshots/hero-desktop.webp" width="560" alt="Monolith Studio Featured Work desktop hero" /> | <img src="./brandstudio_mintgreen+pureblack+vividred/screenshots/hero-mobile.webp" width="165" alt="Monolith Studio Featured Work mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Monolith Studio Featured Work full desktop](./brandstudio_mintgreen+pureblack+vividred/screenshots/full-desktop.png)
+![Monolith Studio Featured Work full desktop](./brandstudio_mintgreen+pureblack+vividred/screenshots/full-desktop.webp)
 
 </details>
 
@@ -929,12 +929,12 @@ Pearl White `#EFEAEF` · Deep Plum `#2E071F` · Berry Pink `#E93E8A` · [Open de
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./healthcompanion_pearlwhite+deepplum+berrypink/screenshots/hero-desktop.png" width="560" alt="Pelmatech Tactile Health Companion desktop hero" /> | <img src="./healthcompanion_pearlwhite+deepplum+berrypink/screenshots/hero-mobile.png" width="165" alt="Pelmatech Tactile Health Companion mobile hero" /> |
+| <img src="./healthcompanion_pearlwhite+deepplum+berrypink/screenshots/hero-desktop.webp" width="560" alt="Pelmatech Tactile Health Companion desktop hero" /> | <img src="./healthcompanion_pearlwhite+deepplum+berrypink/screenshots/hero-mobile.webp" width="165" alt="Pelmatech Tactile Health Companion mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Pelmatech Tactile Health Companion full desktop](./healthcompanion_pearlwhite+deepplum+berrypink/screenshots/full-desktop.png)
+![Pelmatech Tactile Health Companion full desktop](./healthcompanion_pearlwhite+deepplum+berrypink/screenshots/full-desktop.webp)
 
 </details>
 
@@ -944,12 +944,12 @@ Obsidian Black `#050404` · White `#F8F8F8` · Flame Orange `#FF5400` · [Open d
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./web3security_obsidianblack+white+flameorange/screenshots/hero-desktop.png" width="560" alt="Recognito Web3 Security desktop hero" /> | <img src="./web3security_obsidianblack+white+flameorange/screenshots/hero-mobile.png" width="165" alt="Recognito Web3 Security mobile hero" /> |
+| <img src="./web3security_obsidianblack+white+flameorange/screenshots/hero-desktop.webp" width="560" alt="Recognito Web3 Security desktop hero" /> | <img src="./web3security_obsidianblack+white+flameorange/screenshots/hero-mobile.webp" width="165" alt="Recognito Web3 Security mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Recognito Web3 Security full desktop](./web3security_obsidianblack+white+flameorange/screenshots/full-desktop.png)
+![Recognito Web3 Security full desktop](./web3security_obsidianblack+white+flameorange/screenshots/full-desktop.webp)
 
 </details>
 
@@ -959,12 +959,12 @@ Navy `#1B2A4A` · Sand `#E8D8B9` · Tangerine `#FF8C2B` · [Open design folder](
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./sandalbrand_navy+sand+tangerine/screenshots/hero-desktop.png" width="560" alt="BAREFOOT Surf Sandals desktop hero" /> | <img src="./sandalbrand_navy+sand+tangerine/screenshots/hero-mobile.png" width="165" alt="BAREFOOT Surf Sandals mobile hero" /> |
+| <img src="./sandalbrand_navy+sand+tangerine/screenshots/hero-desktop.webp" width="560" alt="BAREFOOT Surf Sandals desktop hero" /> | <img src="./sandalbrand_navy+sand+tangerine/screenshots/hero-mobile.webp" width="165" alt="BAREFOOT Surf Sandals mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![BAREFOOT Surf Sandals full desktop](./sandalbrand_navy+sand+tangerine/screenshots/full-desktop.png)
+![BAREFOOT Surf Sandals full desktop](./sandalbrand_navy+sand+tangerine/screenshots/full-desktop.webp)
 
 </details>
 
@@ -974,12 +974,12 @@ Ink Black `#031211` · Warm Ivory `#E8E4D3` · Electric Teal `#00AEBB` · [Open 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./illustrationstudio_inkblack+warmivory+electricteal/screenshots/hero-desktop.png" width="560" alt="LUMORA Illustration Studio desktop hero" /> | <img src="./illustrationstudio_inkblack+warmivory+electricteal/screenshots/hero-mobile.png" width="165" alt="LUMORA Illustration Studio mobile hero" /> |
+| <img src="./illustrationstudio_inkblack+warmivory+electricteal/screenshots/hero-desktop.webp" width="560" alt="LUMORA Illustration Studio desktop hero" /> | <img src="./illustrationstudio_inkblack+warmivory+electricteal/screenshots/hero-mobile.webp" width="165" alt="LUMORA Illustration Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![LUMORA Illustration Studio full desktop](./illustrationstudio_inkblack+warmivory+electricteal/screenshots/full-desktop.png)
+![LUMORA Illustration Studio full desktop](./illustrationstudio_inkblack+warmivory+electricteal/screenshots/full-desktop.webp)
 
 </details>
 
@@ -989,12 +989,12 @@ Midnight Navy `#021861` · Cobalt Blue `#255DCE` · Bright Red `#DE1110` · [Ope
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./botanicalstudio_midnightnavy+cobaltblue+brightred/screenshots/hero-desktop.png" width="560" alt="BLUE BLOOM Botanical Study desktop hero" /> | <img src="./botanicalstudio_midnightnavy+cobaltblue+brightred/screenshots/hero-mobile.png" width="165" alt="BLUE BLOOM Botanical Study mobile hero" /> |
+| <img src="./botanicalstudio_midnightnavy+cobaltblue+brightred/screenshots/hero-desktop.webp" width="560" alt="BLUE BLOOM Botanical Study desktop hero" /> | <img src="./botanicalstudio_midnightnavy+cobaltblue+brightred/screenshots/hero-mobile.webp" width="165" alt="BLUE BLOOM Botanical Study mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![BLUE BLOOM Botanical Study full desktop](./botanicalstudio_midnightnavy+cobaltblue+brightred/screenshots/full-desktop.png)
+![BLUE BLOOM Botanical Study full desktop](./botanicalstudio_midnightnavy+cobaltblue+brightred/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1004,12 +1004,12 @@ Deep Graphite `#1C1D20` · Soft Cloud White `#F2F4F1` · Sunshine Yellow `#FFC92
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./creativestudio_deepgraphite+cloudwhite+sunshineyellow/screenshots/hero-desktop.png" width="560" alt="IMPACT Strategy Studio desktop hero" /> | <img src="./creativestudio_deepgraphite+cloudwhite+sunshineyellow/screenshots/hero-mobile.png" width="165" alt="IMPACT Strategy Studio mobile hero" /> |
+| <img src="./creativestudio_deepgraphite+cloudwhite+sunshineyellow/screenshots/hero-desktop.webp" width="560" alt="IMPACT Strategy Studio desktop hero" /> | <img src="./creativestudio_deepgraphite+cloudwhite+sunshineyellow/screenshots/hero-mobile.webp" width="165" alt="IMPACT Strategy Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![IMPACT Strategy Studio full desktop](./creativestudio_deepgraphite+cloudwhite+sunshineyellow/screenshots/full-desktop.png)
+![IMPACT Strategy Studio full desktop](./creativestudio_deepgraphite+cloudwhite+sunshineyellow/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1019,12 +1019,12 @@ Sapphire Blue `#0B125E` · Ocean Blue `#1C4FD8` · Neon Jade `#0AD08C` · [Open 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./voiceai_sapphireblue+oceanblue+neonjade/screenshots/hero-desktop.png" width="560" alt="Transform9+ Voice AI desktop hero" /> | <img src="./voiceai_sapphireblue+oceanblue+neonjade/screenshots/hero-mobile.png" width="165" alt="Transform9+ Voice AI mobile hero" /> |
+| <img src="./voiceai_sapphireblue+oceanblue+neonjade/screenshots/hero-desktop.webp" width="560" alt="Transform9+ Voice AI desktop hero" /> | <img src="./voiceai_sapphireblue+oceanblue+neonjade/screenshots/hero-mobile.webp" width="165" alt="Transform9+ Voice AI mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Transform9+ Voice AI full desktop](./voiceai_sapphireblue+oceanblue+neonjade/screenshots/full-desktop.png)
+![Transform9+ Voice AI full desktop](./voiceai_sapphireblue+oceanblue+neonjade/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1034,12 +1034,12 @@ Forest Green `#1F3B2C` · Warm Sand `#ECE2CF` · Clay `#C2643F` · [Open design 
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./landscaping_forestgreen+warmsand+clay/screenshots/hero-desktop.png" width="560" alt="Fernhill Garden Architecture desktop hero" /> | <img src="./landscaping_forestgreen+warmsand+clay/screenshots/hero-mobile.png" width="165" alt="Fernhill Garden Architecture mobile hero" /> |
+| <img src="./landscaping_forestgreen+warmsand+clay/screenshots/hero-desktop.webp" width="560" alt="Fernhill Garden Architecture desktop hero" /> | <img src="./landscaping_forestgreen+warmsand+clay/screenshots/hero-mobile.webp" width="165" alt="Fernhill Garden Architecture mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Fernhill Garden Architecture full desktop](./landscaping_forestgreen+warmsand+clay/screenshots/full-desktop.png)
+![Fernhill Garden Architecture full desktop](./landscaping_forestgreen+warmsand+clay/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1049,12 +1049,12 @@ Egyptian Blue `#03203D` · Stone Blue `#639CC5` · Scarlet Red `#EB2F33` · [Ope
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./eyewearbrand_egyptianblue+stoneblue+scarletred/screenshots/hero-desktop.png" width="560" alt="SILENT POWER Eyewear desktop hero" /> | <img src="./eyewearbrand_egyptianblue+stoneblue+scarletred/screenshots/hero-mobile.png" width="165" alt="SILENT POWER Eyewear mobile hero" /> |
+| <img src="./eyewearbrand_egyptianblue+stoneblue+scarletred/screenshots/hero-desktop.webp" width="560" alt="SILENT POWER Eyewear desktop hero" /> | <img src="./eyewearbrand_egyptianblue+stoneblue+scarletred/screenshots/hero-mobile.webp" width="165" alt="SILENT POWER Eyewear mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![SILENT POWER Eyewear full desktop](./eyewearbrand_egyptianblue+stoneblue+scarletred/screenshots/full-desktop.png)
+![SILENT POWER Eyewear full desktop](./eyewearbrand_egyptianblue+stoneblue+scarletred/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1064,12 +1064,12 @@ Charcoal `#090907` · Earth Brown `#6C5636` · Burnt Amber `#B99D73` · [Open de
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./landscapefilm_charcoal+earthbrown+burntamber/screenshots/hero-desktop.png" width="560" alt="FIELD / FORM Landscape Studio desktop hero" /> | <img src="./landscapefilm_charcoal+earthbrown+burntamber/screenshots/hero-mobile.png" width="165" alt="FIELD / FORM Landscape Studio mobile hero" /> |
+| <img src="./landscapefilm_charcoal+earthbrown+burntamber/screenshots/hero-desktop.webp" width="560" alt="FIELD / FORM Landscape Studio desktop hero" /> | <img src="./landscapefilm_charcoal+earthbrown+burntamber/screenshots/hero-mobile.webp" width="165" alt="FIELD / FORM Landscape Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![FIELD / FORM Landscape Studio full desktop](./landscapefilm_charcoal+earthbrown+burntamber/screenshots/full-desktop.png)
+![FIELD / FORM Landscape Studio full desktop](./landscapefilm_charcoal+earthbrown+burntamber/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1079,12 +1079,12 @@ Royal Purple `#683EE8` · White `#FFFFFF` · Sunglow Gold `#FECF2E` · [Open des
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./healthcompanion_royalpurple+white+sunglowgold/screenshots/hero-desktop.png" width="560" alt="Pelmatech Health Companion desktop hero" /> | <img src="./healthcompanion_royalpurple+white+sunglowgold/screenshots/hero-mobile.png" width="165" alt="Pelmatech Health Companion mobile hero" /> |
+| <img src="./healthcompanion_royalpurple+white+sunglowgold/screenshots/hero-desktop.webp" width="560" alt="Pelmatech Health Companion desktop hero" /> | <img src="./healthcompanion_royalpurple+white+sunglowgold/screenshots/hero-mobile.webp" width="165" alt="Pelmatech Health Companion mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Pelmatech Health Companion full desktop](./healthcompanion_royalpurple+white+sunglowgold/screenshots/full-desktop.png)
+![Pelmatech Health Companion full desktop](./healthcompanion_royalpurple+white+sunglowgold/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1094,12 +1094,12 @@ Slate Charcoal `#2A2E35` · Off-White `#F4F1EA` · Safety Orange `#FF6B1A` · [O
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./roofing_slatecharcoal+offwhite+safetyorange/screenshots/hero-desktop.png" width="560" alt="Ridgeline Architectural Roofing desktop hero" /> | <img src="./roofing_slatecharcoal+offwhite+safetyorange/screenshots/hero-mobile.png" width="165" alt="Ridgeline Architectural Roofing mobile hero" /> |
+| <img src="./roofing_slatecharcoal+offwhite+safetyorange/screenshots/hero-desktop.webp" width="560" alt="Ridgeline Architectural Roofing desktop hero" /> | <img src="./roofing_slatecharcoal+offwhite+safetyorange/screenshots/hero-mobile.webp" width="165" alt="Ridgeline Architectural Roofing mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Ridgeline Architectural Roofing full desktop](./roofing_slatecharcoal+offwhite+safetyorange/screenshots/full-desktop.png)
+![Ridgeline Architectural Roofing full desktop](./roofing_slatecharcoal+offwhite+safetyorange/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1109,12 +1109,12 @@ Jet Black `#000000` · Muted Moss Green `#6D8F63` · Neon Emerald Green `#39FF88
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./horrorarchive_jetblack+mossgreen+neonemerald/screenshots/hero-desktop.png" width="560" alt=".31 FOR 31 Horror Tape Archive desktop hero" /> | <img src="./horrorarchive_jetblack+mossgreen+neonemerald/screenshots/hero-mobile.png" width="165" alt=".31 FOR 31 Horror Tape Archive mobile hero" /> |
+| <img src="./horrorarchive_jetblack+mossgreen+neonemerald/screenshots/hero-desktop.webp" width="560" alt=".31 FOR 31 Horror Tape Archive desktop hero" /> | <img src="./horrorarchive_jetblack+mossgreen+neonemerald/screenshots/hero-mobile.webp" width="165" alt=".31 FOR 31 Horror Tape Archive mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![.31 FOR 31 Horror Tape Archive full desktop](./horrorarchive_jetblack+mossgreen+neonemerald/screenshots/full-desktop.png)
+![.31 FOR 31 Horror Tape Archive full desktop](./horrorarchive_jetblack+mossgreen+neonemerald/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1124,12 +1124,12 @@ Deep Navy `#13213F` · White `#FFFFFF` · Clay `#C2643F` · [Open design folder]
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./heatingservice_deepnavy+white+clay/screenshots/hero-desktop.png" width="560" alt="Northgate Heating Engineering desktop hero" /> | <img src="./heatingservice_deepnavy+white+clay/screenshots/hero-mobile.png" width="165" alt="Northgate Heating Engineering mobile hero" /> |
+| <img src="./heatingservice_deepnavy+white+clay/screenshots/hero-desktop.webp" width="560" alt="Northgate Heating Engineering desktop hero" /> | <img src="./heatingservice_deepnavy+white+clay/screenshots/hero-mobile.webp" width="165" alt="Northgate Heating Engineering mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Northgate Heating Engineering full desktop](./heatingservice_deepnavy+white+clay/screenshots/full-desktop.png)
+![Northgate Heating Engineering full desktop](./heatingservice_deepnavy+white+clay/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1139,12 +1139,12 @@ Void Black `#050506` · Crisp White `#F7F7F7` · Chromatic Spectrum `#FF1A00`–
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./strategyfirm_voidblack+white+chromaticspectrum/screenshots/hero-desktop.png" width="560" alt="Ventura Strategy Firm desktop hero" /> | <img src="./strategyfirm_voidblack+white+chromaticspectrum/screenshots/hero-mobile.png" width="165" alt="Ventura Strategy Firm mobile hero" /> |
+| <img src="./strategyfirm_voidblack+white+chromaticspectrum/screenshots/hero-desktop.webp" width="560" alt="Ventura Strategy Firm desktop hero" /> | <img src="./strategyfirm_voidblack+white+chromaticspectrum/screenshots/hero-mobile.webp" width="165" alt="Ventura Strategy Firm mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Ventura Strategy Firm full desktop](./strategyfirm_voidblack+white+chromaticspectrum/screenshots/full-desktop.png)
+![Ventura Strategy Firm full desktop](./strategyfirm_voidblack+white+chromaticspectrum/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1154,12 +1154,12 @@ Dusty Purple `#6B5B7B` · Charcoal `#2B2B2E` · Gold `#F2C14E` · [Open design f
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./vinylclub_dustypurple+charcoal+gold/screenshots/hero-desktop.png" width="560" alt="SIDE A SOCIETY Vinyl Club desktop hero" /> | <img src="./vinylclub_dustypurple+charcoal+gold/screenshots/hero-mobile.png" width="165" alt="SIDE A SOCIETY Vinyl Club mobile hero" /> |
+| <img src="./vinylclub_dustypurple+charcoal+gold/screenshots/hero-desktop.webp" width="560" alt="SIDE A SOCIETY Vinyl Club desktop hero" /> | <img src="./vinylclub_dustypurple+charcoal+gold/screenshots/hero-mobile.webp" width="165" alt="SIDE A SOCIETY Vinyl Club mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![SIDE A SOCIETY Vinyl Club full desktop](./vinylclub_dustypurple+charcoal+gold/screenshots/full-desktop.png)
+![SIDE A SOCIETY Vinyl Club full desktop](./vinylclub_dustypurple+charcoal+gold/screenshots/full-desktop.webp)
 
 </details>
 
@@ -1169,12 +1169,12 @@ Obsidian `#070506` · Warm Gold `#F2D27A` · Crimson Red `#E33339` · [Open desi
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./webstudio_obsidian+warmgold+crimsonred/screenshots/hero-desktop.png" width="560" alt="FROMZER(O) Interactive Web Studio desktop hero" /> | <img src="./webstudio_obsidian+warmgold+crimsonred/screenshots/hero-mobile.png" width="165" alt="FROMZER(O) Interactive Web Studio mobile hero" /> |
+| <img src="./webstudio_obsidian+warmgold+crimsonred/screenshots/hero-desktop.webp" width="560" alt="FROMZER(O) Interactive Web Studio desktop hero" /> | <img src="./webstudio_obsidian+warmgold+crimsonred/screenshots/hero-mobile.webp" width="165" alt="FROMZER(O) Interactive Web Studio mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![FROMZER(O) Interactive Web Studio full desktop](./webstudio_obsidian+warmgold+crimsonred/screenshots/full-desktop.png)
+![FROMZER(O) Interactive Web Studio full desktop](./webstudio_obsidian+warmgold+crimsonred/screenshots/full-desktop.webp)
 
 </details>
 

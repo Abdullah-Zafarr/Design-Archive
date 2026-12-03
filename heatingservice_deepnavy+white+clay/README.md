@@ -5,13 +5,13 @@ Standalone heating engineering, boiler diagnostic, and plumbing care website rec
 ## Screenshots
 
 ### Desktop Hero (1440x900)
-![Northgate desktop hero](./screenshots/hero-desktop.png)
+![Northgate desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390x844)
-![Northgate mobile hero](./screenshots/hero-mobile.png)
+![Northgate mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Northgate full page](./screenshots/full-desktop.png)
+![Northgate full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

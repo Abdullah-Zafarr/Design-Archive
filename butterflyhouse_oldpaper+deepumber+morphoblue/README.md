@@ -5,13 +5,13 @@ Standalone website for LINNAEA, a living tropical butterfly conservatory built i
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![LINNAEA desktop hero](./screenshots/hero-desktop.png)
+![LINNAEA desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![LINNAEA mobile hero](./screenshots/hero-mobile.png)
+![LINNAEA mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![LINNAEA full page](./screenshots/full-desktop.png)
+![LINNAEA full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

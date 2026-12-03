@@ -5,13 +5,13 @@ Standalone website for VELLUTO, a Milan made-to-order velvet sofa workshop built
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![VELLUTO desktop hero](./screenshots/hero-desktop.png)
+![VELLUTO desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![VELLUTO mobile hero](./screenshots/hero-mobile.png)
+![VELLUTO mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![VELLUTO full page](./screenshots/full-desktop.png)
+![VELLUTO full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

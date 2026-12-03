@@ -5,13 +5,13 @@ Standalone archival botanical study and conservatory showcase built in Midnight 
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![BLUE BLOOM desktop hero](./screenshots/hero-desktop.png)
+![BLUE BLOOM desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![BLUE BLOOM mobile hero](./screenshots/hero-mobile.png)
+![BLUE BLOOM mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![BLUE BLOOM full page](./screenshots/full-desktop.png)
+![BLUE BLOOM full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

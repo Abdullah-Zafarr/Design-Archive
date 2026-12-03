@@ -5,13 +5,13 @@ Standalone fashion editorial website built from the `13_vogue.png` reference fra
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![VOGUE desktop hero](./screenshots/hero-desktop.png)
+![VOGUE desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![VOGUE mobile hero](./screenshots/hero-mobile.png)
+![VOGUE mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![VOGUE full page](./screenshots/full-desktop.png)
+![VOGUE full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

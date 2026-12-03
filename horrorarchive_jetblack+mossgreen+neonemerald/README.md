@@ -5,13 +5,13 @@ Standalone midnight cinema archive for `.31 FOR 31` ("31 TAPES. 31 NIGHTS. 31 ST
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![.31 FOR 31 desktop hero](./screenshots/hero-desktop.png)
+![.31 FOR 31 desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![.31 FOR 31 mobile hero](./screenshots/hero-mobile.png)
+![.31 FOR 31 mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![.31 FOR 31 full page](./screenshots/full-desktop.png)
+![.31 FOR 31 full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

@@ -5,13 +5,13 @@ Standalone festival showcase for Triana Flamenco Festival in Seville, built with
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Triana Flamenco Festival desktop hero](./screenshots/hero-desktop.png)
+![Triana Flamenco Festival desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Triana Flamenco Festival mobile hero](./screenshots/hero-mobile.png)
+![Triana Flamenco Festival mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Triana Flamenco Festival full page](./screenshots/full-desktop.png)
+![Triana Flamenco Festival full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

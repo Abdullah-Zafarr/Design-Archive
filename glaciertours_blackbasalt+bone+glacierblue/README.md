@@ -5,13 +5,13 @@ Standalone website for KALDA, an Icelandic glacier and ice-cave expedition opera
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![KALDA desktop hero](./screenshots/hero-desktop.png)
+![KALDA desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![KALDA mobile hero](./screenshots/hero-mobile.png)
+![KALDA mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![KALDA full page](./screenshots/full-desktop.png)
+![KALDA full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

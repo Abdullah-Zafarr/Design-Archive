@@ -5,13 +5,13 @@ Standalone recreation of the tactile Pelmatech landing page built around a Pearl
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Pelmatech desktop hero](./screenshots/hero-desktop.png)
+![Pelmatech desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Pelmatech mobile hero](./screenshots/hero-mobile.png)
+![Pelmatech mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Pelmatech full page](./screenshots/full-desktop.png)
+![Pelmatech full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

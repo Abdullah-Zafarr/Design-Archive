@@ -5,13 +5,13 @@ Standalone web recreation built from the SOMA® reference design in the local vi
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![SOMA desktop hero](./screenshots/hero-desktop.png)
+![SOMA desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![SOMA mobile hero](./screenshots/hero-mobile.png)
+![SOMA mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![SOMA full page](./screenshots/full-desktop.png)
+![SOMA full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

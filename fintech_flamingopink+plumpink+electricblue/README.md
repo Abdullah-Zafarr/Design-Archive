@@ -5,13 +5,13 @@ Standalone corporate treasury landing page built in Flamingo Pink, Plum Pink, an
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![ARC desktop hero](./screenshots/hero-desktop.png)
+![ARC desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![ARC mobile hero](./screenshots/hero-mobile.png)
+![ARC mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![ARC full page](./screenshots/full-desktop.png)
+![ARC full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

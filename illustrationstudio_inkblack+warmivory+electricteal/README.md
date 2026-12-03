@@ -18,13 +18,13 @@ Self-contained studio website recreating the **LUMORA** ("Designing What Feels A
 ## Screenshots
 
 ### Desktop Hero (`1440x900`)
-![LUMORA Desktop Hero](./screenshots/hero-desktop.png)
+![LUMORA Desktop Hero](./screenshots/hero-desktop.webp)
 
 ### Full Page (`1440px`)
-![LUMORA Full Desktop](./screenshots/full-desktop.png)
+![LUMORA Full Desktop](./screenshots/full-desktop.webp)
 
 ### Mobile Hero (`390x844`)
-![LUMORA Mobile Hero](./screenshots/hero-mobile.png)
+![LUMORA Mobile Hero](./screenshots/hero-mobile.webp)
 
 ## Local Usage
 

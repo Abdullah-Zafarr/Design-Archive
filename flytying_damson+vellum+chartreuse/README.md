@@ -5,13 +5,13 @@ Standalone website for HACKLE SUPPLY CO., an Edinburgh Atlantic salmon fly-tying
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![HACKLE SUPPLY CO. desktop hero](./screenshots/hero-desktop.png)
+![HACKLE SUPPLY CO. desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![HACKLE SUPPLY CO. mobile hero](./screenshots/hero-mobile.png)
+![HACKLE SUPPLY CO. mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![HACKLE SUPPLY CO. full page](./screenshots/full-desktop.png)
+![HACKLE SUPPLY CO. full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

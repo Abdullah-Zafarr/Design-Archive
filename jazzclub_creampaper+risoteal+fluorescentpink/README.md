@@ -5,13 +5,13 @@ Standalone website for BASEMENT SEVEN, an intimate seven-night jazz cellar built
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![BASEMENT SEVEN desktop hero](./screenshots/hero-desktop.png)
+![BASEMENT SEVEN desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![BASEMENT SEVEN mobile hero](./screenshots/hero-mobile.png)
+![BASEMENT SEVEN mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![BASEMENT SEVEN full page](./screenshots/full-desktop.png)
+![BASEMENT SEVEN full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

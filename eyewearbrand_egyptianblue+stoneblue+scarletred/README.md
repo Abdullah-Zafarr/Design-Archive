@@ -5,13 +5,13 @@ Standalone eyewear showcase built with Egyptian Blue, Stone Blue, and Scarlet Re
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![SILENT POWER desktop hero](./screenshots/hero-desktop.png)
+![SILENT POWER desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![SILENT POWER mobile hero](./screenshots/hero-mobile.png)
+![SILENT POWER mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![SILENT POWER full page](./screenshots/full-desktop.png)
+![SILENT POWER full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

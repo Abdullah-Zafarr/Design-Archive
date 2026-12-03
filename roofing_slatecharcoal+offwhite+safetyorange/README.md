@@ -5,13 +5,13 @@ Architectural roofing website built in Slate Charcoal, Off-White, and Safety Ora
 ## Screenshots
 
 ### Desktop Hero (1440x900)
-![Ridgeline desktop hero](./screenshots/hero-desktop.png)
+![Ridgeline desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390x844)
-![Ridgeline mobile hero](./screenshots/hero-mobile.png)
+![Ridgeline mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Ridgeline full page](./screenshots/full-desktop.png)
+![Ridgeline full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

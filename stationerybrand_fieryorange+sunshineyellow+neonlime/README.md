@@ -17,6 +17,6 @@ Self-contained static storefront for **SWEET TAPE** ("STICK GOOD IDEAS"), pairin
 
 ## Screenshots
 
-![Hero Desktop](./screenshots/hero-desktop.png)
-![Full Page Desktop](./screenshots/full-desktop.png)
-![Hero Mobile](./screenshots/hero-mobile.png)
+![Hero Desktop](./screenshots/hero-desktop.webp)
+![Full Page Desktop](./screenshots/full-desktop.webp)
+![Hero Mobile](./screenshots/hero-mobile.webp)

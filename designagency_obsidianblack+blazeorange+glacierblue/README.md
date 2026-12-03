@@ -5,13 +5,13 @@ Standalone web recreation built from the Designova ("Design That Speaks in Shado
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Designova desktop hero](./screenshots/hero-desktop.png)
+![Designova desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Designova mobile hero](./screenshots/hero-mobile.png)
+![Designova mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Designova full page](./screenshots/full-desktop.png)
+![Designova full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

@@ -27,12 +27,12 @@ A static landing page for **Relay**, an automation router that connects 240 apps
 
 ### Desktop Hero (`1440×900`)
 
-![Relay desktop hero](./screenshots/hero-desktop.png)
+![Relay desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (`390×844`)
 
-![Relay mobile hero](./screenshots/hero-mobile.png)
+![Relay mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page (`1440px`)
 
-![Relay full page](./screenshots/full-desktop.png)
+![Relay full page](./screenshots/full-desktop.webp)

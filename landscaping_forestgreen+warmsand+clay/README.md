@@ -26,8 +26,8 @@ Self-contained garden design and architectural landscaping showcase built with a
 
 ## Screenshots
 
-![Hero Desktop](screenshots/hero-desktop.png)
+![Hero Desktop](screenshots/hero-desktop.webp)
 
-![Full Desktop](screenshots/full-desktop.png)
+![Full Desktop](screenshots/full-desktop.webp)
 
-![Hero Mobile](screenshots/hero-mobile.png)
+![Hero Mobile](screenshots/hero-mobile.webp)

@@ -31,6 +31,6 @@ npx serve ryokanhotel_stonegrey+deepindigo+vermilion
 
 ## Screenshots
 
-![HANARE Desktop Hero](./screenshots/hero-desktop.png)
-![HANARE Mobile Hero](./screenshots/hero-mobile.png)
-![HANARE Full Page](./screenshots/full-desktop.png)
+![HANARE Desktop Hero](./screenshots/hero-desktop.webp)
+![HANARE Mobile Hero](./screenshots/hero-mobile.webp)
+![HANARE Full Page](./screenshots/full-desktop.webp)

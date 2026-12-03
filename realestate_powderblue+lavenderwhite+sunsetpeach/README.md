@@ -30,6 +30,6 @@ npx serve realestate_powderblue+lavenderwhite+sunsetpeach
 
 ## Screenshots
 
-![Lunar Oasis Desktop Hero](./screenshots/hero-desktop.png)
-![Lunar Oasis Mobile Hero](./screenshots/hero-mobile.png)
-![Lunar Oasis Full Page](./screenshots/full-desktop.png)
+![Lunar Oasis Desktop Hero](./screenshots/hero-desktop.webp)
+![Lunar Oasis Mobile Hero](./screenshots/hero-mobile.webp)
+![Lunar Oasis Full Page](./screenshots/full-desktop.webp)

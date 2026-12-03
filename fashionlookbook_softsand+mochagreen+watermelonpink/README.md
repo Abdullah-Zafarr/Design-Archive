@@ -5,13 +5,13 @@ Standalone NYC tailoring lookbook built in Soft Sand, Mocha Green, and Watermelo
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Yankees Lookbook desktop hero](./screenshots/hero-desktop.png)
+![Yankees Lookbook desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Yankees Lookbook mobile hero](./screenshots/hero-mobile.png)
+![Yankees Lookbook mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Yankees Lookbook full page](./screenshots/full-desktop.png)
+![Yankees Lookbook full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

@@ -5,13 +5,13 @@ Standalone website for RITMO LISBOA Ribbon Finals (15 to 17 May) built in Petrol
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![RITMO LISBOA desktop hero](./screenshots/hero-desktop.png)
+![RITMO LISBOA desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![RITMO LISBOA mobile hero](./screenshots/hero-mobile.png)
+![RITMO LISBOA mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![RITMO LISBOA full page](./screenshots/full-desktop.png)
+![RITMO LISBOA full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

@@ -5,13 +5,13 @@ Standalone website for SIDE A SOCIETY, a monthly London vinyl listening club bui
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![SIDE A SOCIETY desktop hero](./screenshots/hero-desktop.png)
+![SIDE A SOCIETY desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![SIDE A SOCIETY mobile hero](./screenshots/hero-mobile.png)
+![SIDE A SOCIETY mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![SIDE A SOCIETY full page](./screenshots/full-desktop.png)
+![SIDE A SOCIETY full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

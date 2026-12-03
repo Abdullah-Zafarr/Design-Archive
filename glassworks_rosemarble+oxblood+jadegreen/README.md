@@ -19,8 +19,8 @@ Self-contained Venetian glassworks website built with HTML, CSS, and vanilla Jav
 
 ## Screenshots
 
-![Hero desktop viewport](./screenshots/hero-desktop.png)
+![Hero desktop viewport](./screenshots/hero-desktop.webp)
 
-![Full-page desktop viewport](./screenshots/full-desktop.png)
+![Full-page desktop viewport](./screenshots/full-desktop.webp)
 
-![Hero mobile viewport](./screenshots/hero-mobile.png)
+![Hero mobile viewport](./screenshots/hero-mobile.webp)

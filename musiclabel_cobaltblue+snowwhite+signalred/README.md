@@ -5,13 +5,13 @@ Standalone label showcase and interactive EP player for Nora En Pure's *The Cond
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Enormous Tunes desktop hero](./screenshots/hero-desktop.png)
+![Enormous Tunes desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Enormous Tunes mobile hero](./screenshots/hero-mobile.png)
+![Enormous Tunes mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Enormous Tunes full page](./screenshots/full-desktop.png)
+![Enormous Tunes full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

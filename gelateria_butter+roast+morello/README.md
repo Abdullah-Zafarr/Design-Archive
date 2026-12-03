@@ -5,13 +5,13 @@ Standalone website for AMARENA, a Torino sour-cherry gelateria and pasticceria b
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![AMARENA desktop hero](./screenshots/hero-desktop.png)
+![AMARENA desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![AMARENA mobile hero](./screenshots/hero-mobile.png)
+![AMARENA mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![AMARENA full page](./screenshots/full-desktop.png)
+![AMARENA full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

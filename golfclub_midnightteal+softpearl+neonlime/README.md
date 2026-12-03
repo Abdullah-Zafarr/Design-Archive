@@ -5,13 +5,13 @@ Standalone website for Crestline Golf, a high-altitude sanctuary golf collective
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Crestline Golf desktop hero](./screenshots/hero-desktop.png)
+![Crestline Golf desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Crestline Golf mobile hero](./screenshots/hero-mobile.png)
+![Crestline Golf mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Crestline Golf full page](./screenshots/full-desktop.png)
+![Crestline Golf full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

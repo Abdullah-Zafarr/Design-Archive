@@ -5,13 +5,13 @@ Standalone interactive site for Vesper, a 60 fps particle rendering and presence
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Vesper desktop hero](./screenshots/hero-desktop.png)
+![Vesper desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Vesper mobile hero](./screenshots/hero-mobile.png)
+![Vesper mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Vesper full page](./screenshots/full-desktop.png)
+![Vesper full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

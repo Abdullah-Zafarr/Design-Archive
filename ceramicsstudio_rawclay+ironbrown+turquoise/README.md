@@ -5,13 +5,13 @@ Standalone website for ATELIER RUO, a Cone 10 stoneware ceramics studio built in
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![ATELIER RUO desktop hero](./screenshots/hero-desktop.png)
+![ATELIER RUO desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![ATELIER RUO mobile hero](./screenshots/hero-mobile.png)
+![ATELIER RUO mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![ATELIER RUO full page](./screenshots/full-desktop.png)
+![ATELIER RUO full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

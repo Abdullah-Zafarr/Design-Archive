@@ -5,13 +5,13 @@ Standalone website for Impact Studio ("Turn Ideas Into Impact."), built with Dee
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![IMPACT desktop hero](./screenshots/hero-desktop.png)
+![IMPACT desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![IMPACT mobile hero](./screenshots/hero-mobile.png)
+![IMPACT mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![IMPACT full page](./screenshots/full-desktop.png)
+![IMPACT full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

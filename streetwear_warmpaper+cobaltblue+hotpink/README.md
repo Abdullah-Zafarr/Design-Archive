@@ -5,13 +5,13 @@ Standalone streetwear editorial and 6-piece capsule store for Yankee NYC Est. 20
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Yankee desktop hero](./screenshots/hero-desktop.png)
+![Yankee desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Yankee mobile hero](./screenshots/hero-mobile.png)
+![Yankee mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Yankee full page](./screenshots/full-desktop.png)
+![Yankee full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

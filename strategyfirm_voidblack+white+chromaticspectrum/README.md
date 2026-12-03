@@ -5,13 +5,13 @@ Pure CSS and SVG partnership showcase built on Void Black, Crisp White, and a mu
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Ventura desktop hero](./screenshots/hero-desktop.png)
+![Ventura desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Ventura mobile hero](./screenshots/hero-mobile.png)
+![Ventura mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Ventura full page](./screenshots/full-desktop.png)
+![Ventura full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

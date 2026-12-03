@@ -22,13 +22,13 @@ OLTREMARE is a Florence pigment workshop storefront (`Via dei Serragli, Florence
 ## Screenshots
 
 ### Desktop Hero (`1440×900`)
-![OLTREMARE desktop hero](./screenshots/hero-desktop.png)
+![OLTREMARE desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (`390×844`)
-![OLTREMARE mobile hero](./screenshots/hero-mobile.png)
+![OLTREMARE mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page (`1440px`)
-![OLTREMARE full desktop page](./screenshots/full-desktop.png)
+![OLTREMARE full desktop page](./screenshots/full-desktop.webp)
 
 ## Local Preview
 

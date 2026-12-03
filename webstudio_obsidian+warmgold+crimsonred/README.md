@@ -5,13 +5,13 @@ Standalone website for FROMZER(O) ("WE MAKE THE WEB LOOK BACK"), built in Obsidi
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![FROMZER(O) desktop hero](./screenshots/hero-desktop.png)
+![FROMZER(O) desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![FROMZER(O) mobile hero](./screenshots/hero-mobile.png)
+![FROMZER(O) mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![FROMZER(O) full page](./screenshots/full-desktop.png)
+![FROMZER(O) full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

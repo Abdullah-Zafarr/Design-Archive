@@ -28,13 +28,13 @@ Self-contained website for **OFFSET OFFICE**, an Amsterdam two-ink guilloché pr
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![OFFSET OFFICE desktop hero](./screenshots/hero-desktop.png)
+![OFFSET OFFICE desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![OFFSET OFFICE mobile hero](./screenshots/hero-mobile.png)
+![OFFSET OFFICE mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![OFFSET OFFICE full page](./screenshots/full-desktop.png)
+![OFFSET OFFICE full page](./screenshots/full-desktop.webp)
 
 ## Run Locally
 

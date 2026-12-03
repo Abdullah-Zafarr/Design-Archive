@@ -5,13 +5,13 @@ Standalone editorial showcase for Fold Dance House built with Deep Teal, Ice Whi
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Fold Dance House desktop hero](./screenshots/hero-desktop.png)
+![Fold Dance House desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Fold Dance House mobile hero](./screenshots/hero-mobile.png)
+![Fold Dance House mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Fold Dance House full page](./screenshots/full-desktop.png)
+![Fold Dance House full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

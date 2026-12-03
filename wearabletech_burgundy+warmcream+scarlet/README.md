@@ -12,9 +12,9 @@ A standalone landing page for **STRAND**, a kinetic wearables studio producing c
 
 ## Screenshots
 
-![Desktop Hero](./screenshots/hero-desktop.png)
-![Full Desktop](./screenshots/full-desktop.png)
-![Mobile Hero](./screenshots/hero-mobile.png)
+![Desktop Hero](./screenshots/hero-desktop.webp)
+![Full Desktop](./screenshots/full-desktop.webp)
+![Mobile Hero](./screenshots/hero-mobile.webp)
 
 ## Local Run
 

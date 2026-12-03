@@ -5,13 +5,13 @@ Standalone landing page for Flowform built with Linen Cream, Deep Black, and Psy
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Flowform desktop hero](./screenshots/hero-desktop.png)
+![Flowform desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Flowform mobile hero](./screenshots/hero-mobile.png)
+![Flowform mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Flowform full page](./screenshots/full-desktop.png)
+![Flowform full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

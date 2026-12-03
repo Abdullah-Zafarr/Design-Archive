@@ -5,13 +5,13 @@ Standalone web recreation built from the FORME twilight architecture studio refe
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![FORME desktop hero](./screenshots/hero-desktop.png)
+![FORME desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![FORME mobile hero](./screenshots/hero-mobile.png)
+![FORME mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![FORME full page](./screenshots/full-desktop.png)
+![FORME full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

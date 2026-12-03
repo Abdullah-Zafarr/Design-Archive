@@ -12,9 +12,9 @@ A self-contained landing page for **KOICHA**, an Uji stone-mill matcha house and
 
 ## Screenshots
 
-![Desktop Hero](./screenshots/hero-desktop.png)
-![Full Desktop](./screenshots/full-desktop.png)
-![Mobile Hero](./screenshots/hero-mobile.png)
+![Desktop Hero](./screenshots/hero-desktop.webp)
+![Full Desktop](./screenshots/full-desktop.webp)
+![Mobile Hero](./screenshots/hero-mobile.webp)
 
 ## Local Run
 

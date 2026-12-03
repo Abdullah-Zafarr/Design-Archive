@@ -5,13 +5,13 @@ Standalone landing page for Recognito., a decentralized validator, RPC, and IBC 
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Recognito desktop hero](./screenshots/hero-desktop.png)
+![Recognito desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Recognito mobile hero](./screenshots/hero-mobile.png)
+![Recognito mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Recognito full page](./screenshots/full-desktop.png)
+![Recognito full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

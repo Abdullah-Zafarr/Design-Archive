@@ -5,13 +5,13 @@ Standalone web recreation built from the Kinetic ("Redefine digital stories") re
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Kinetic desktop hero](./screenshots/hero-desktop.png)
+![Kinetic desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Kinetic mobile hero](./screenshots/hero-mobile.png)
+![Kinetic mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Kinetic full page](./screenshots/full-desktop.png)
+![Kinetic full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

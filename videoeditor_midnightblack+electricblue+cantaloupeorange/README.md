@@ -5,13 +5,13 @@ Standalone landing page for FluxEdit, a real-time AI video editing workspace bui
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![FluxEdit desktop hero](./screenshots/hero-desktop.png)
+![FluxEdit desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![FluxEdit mobile hero](./screenshots/hero-mobile.png)
+![FluxEdit mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![FluxEdit full page](./screenshots/full-desktop.png)
+![FluxEdit full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

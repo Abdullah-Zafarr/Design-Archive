@@ -5,13 +5,13 @@ Standalone web recreation built from the UPFLUENCE Sky Blue & Amber Red referenc
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![UPFLUENCE Sky Blue desktop hero](./screenshots/hero-desktop.png)
+![UPFLUENCE Sky Blue desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![UPFLUENCE Sky Blue mobile hero](./screenshots/hero-mobile.png)
+![UPFLUENCE Sky Blue mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![UPFLUENCE Sky Blue full page](./screenshots/full-desktop.png)
+![UPFLUENCE Sky Blue full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

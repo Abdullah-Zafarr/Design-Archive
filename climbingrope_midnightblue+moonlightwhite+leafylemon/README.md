@@ -5,13 +5,13 @@ Standalone product showcase for CRUX Rope Works built with Midnight Blue, Moonli
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![CRUX Pitch Nine desktop hero](./screenshots/hero-desktop.png)
+![CRUX Pitch Nine desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![CRUX Pitch Nine mobile hero](./screenshots/hero-mobile.png)
+![CRUX Pitch Nine mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![CRUX Pitch Nine full page](./screenshots/full-desktop.png)
+![CRUX Pitch Nine full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

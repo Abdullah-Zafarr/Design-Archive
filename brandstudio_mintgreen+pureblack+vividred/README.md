@@ -5,13 +5,13 @@ Self-contained editorial studio showcase built on a Mint Green, Pure Black, and 
 ## Screenshots
 
 ### Desktop Hero (1440×900)
-![Monolith Studio desktop hero](./screenshots/hero-desktop.png)
+![Monolith Studio desktop hero](./screenshots/hero-desktop.webp)
 
 ### Mobile Hero (390×844)
-![Monolith Studio mobile hero](./screenshots/hero-mobile.png)
+![Monolith Studio mobile hero](./screenshots/hero-mobile.webp)
 
 ### Full Page
-![Monolith Studio full page](./screenshots/full-desktop.png)
+![Monolith Studio full page](./screenshots/full-desktop.webp)
 
 ## Design System
 

@@ -19,8 +19,8 @@ Self-contained recreation of the Citra Sparkling Lemonade poster and storefront 
 
 ## Screenshots
 
-![Desktop Hero](screenshots/hero-desktop.png)
+![Desktop Hero](screenshots/hero-desktop.webp)
 
-![Full Desktop](screenshots/full-desktop.png)
+![Full Desktop](screenshots/full-desktop.webp)
 
-![Mobile Hero](screenshots/hero-mobile.png)
+![Mobile Hero](screenshots/hero-mobile.webp)
