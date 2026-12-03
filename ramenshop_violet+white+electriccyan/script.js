@@ -132,5 +132,113 @@
     }, 320);
   });
 
+  // Tray Storage Helpers
+  function loadTray() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(STORAGE_TRAY) || '[]');
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveTray(items) {
+    try {
+      localStorage.setItem(STORAGE_TRAY, JSON.stringify(items));
+    } catch {}
+    renderTray();
+  }
+
+  function renderTray() {
+    const items = loadTray();
+    const totalQty = items.reduce((sum, item) => sum + item.qty, 0);
+    trayCountBadge.textContent = String(totalQty);
+    trayCountBadge.hidden = totalQty === 0;
+
+    if (items.length === 0) {
+      trayBody.innerHTML = '<p class="tray-empty">Your order tray is empty. Select a broth and noodle firmness from the bar.</p>';
+      trayTotal.textContent = '¥0';
+      return;
+    }
+
+    let subtotal = 0;
+    trayBody.innerHTML = items
+      .map((item) => {
+        subtotal += item.unitPrice * item.qty;
+        const addonText = item.addons.length ? ` · ${item.addons.join(', ')}` : '';
+        return `
+          <div class="tray-item">
+            <div>
+              <p class="tray-item-title">${item.name}</p>
+              <div class="tray-item-meta">${item.firmness}${addonText}</div>
+              <div class="tray-item-meta">${formatYen(item.unitPrice)} each</div>
+            </div>
+            <div class="tray-item-controls">
+              <button class="qty-btn" type="button" data-tray-delta="-1" data-tray-key="${item.key}" aria-label="Decrease quantity of ${item.name}">−</button>
+              <span class="qty-val">${item.qty}</span>
+              <button class="qty-btn" type="button" data-tray-delta="1" data-tray-key="${item.key}" aria-label="Increase quantity of ${item.name}">+</button>
+              <button class="remove-btn" type="button" data-tray-remove="${item.key}" aria-label="Remove ${item.name}">Remove</button>
+            </div>
+          </div>`;
+      })
+      .join('');
+
+    trayTotal.textContent = formatYen(subtotal);
+
+    trayBody.querySelectorAll('[data-tray-delta]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.trayKey;
+        const delta = Number(btn.dataset.trayDelta);
+        const next = loadTray()
+          .map((item) => (item.key === key ? { ...item, qty: item.qty + delta } : item))
+          .filter((item) => item.qty > 0);
+        saveTray(next);
+      });
+    });
+
+    trayBody.querySelectorAll('[data-tray-remove]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.trayRemove;
+        const next = loadTray().filter((item) => item.key !== key);
+        saveTray(next);
+      });
+    });
+  }
+
+  function openTrayDrawer(trigger) {
+    lastOpener = trigger;
+    trayBackdrop.hidden = false;
+    trayDrawer.hidden = false;
+    trayBtn.setAttribute('aria-expanded', 'true');
+    closeTrayBtn.focus();
+  }
+
+  function closeTrayDrawer() {
+    if (trayDrawer.hidden) return;
+    trayBackdrop.hidden = true;
+    trayDrawer.hidden = true;
+    trayBtn.setAttribute('aria-expanded', 'false');
+    if (lastOpener) {
+      lastOpener.focus();
+      lastOpener = null;
+    }
+  }
+
+  trayBtn.addEventListener('click', () => openTrayDrawer(trayBtn));
+  closeTrayBtn.addEventListener('click', closeTrayDrawer);
+  trayBackdrop.addEventListener('click', closeTrayDrawer);
+  clearTrayBtn.addEventListener('click', () => saveTray([]));
+  trayToReserveBtn.addEventListener('click', () => {
+    closeTrayDrawer();
+    document.getElementById('reserve').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (!trayDrawer.hidden) closeTrayDrawer();
+      if (!navDrawer.hidden) closeNavDrawer();
+    }
+  });
+
 
 })();
