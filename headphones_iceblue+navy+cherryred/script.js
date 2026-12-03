@@ -259,5 +259,133 @@
     });
   });
 
+  // Hybrid ANC Slider + Web Audio Pink-Noise Preview
+  const ancRange = document.getElementById('ancRange');
+  const ancValue = document.getElementById('ancValue');
+  const ancLowBand = document.getElementById('ancLowBand');
+  const ancBattery = document.getElementById('ancBattery');
+  const ancAudioBtn = document.getElementById('ancAudioBtn');
+  const ancAudioBtnText = ancAudioBtn.querySelector('.audio-btn-text');
+
+  let audioCtx = null;
+  let noiseSource = null;
+  let noiseFilter = null;
+  let noiseGain = null;
+
+  function applyAncAudioParams(depth) {
+    if (!audioCtx || !noiseFilter || !noiseGain) return;
+    const ratio = depth / 46;
+    const cutoff = 2600 * Math.pow(0.085, ratio);
+    const gain = 0.11 * (1 - ratio * 0.91);
+    const now = audioCtx.currentTime;
+    noiseFilter.frequency.setTargetAtTime(cutoff, now, 0.04);
+    noiseGain.gain.setTargetAtTime(gain, now, 0.04);
+  }
+
+  function updateAncReadouts(depth) {
+    const formatted = depth === 0 ? '0 dB' : `-${depth} dB`;
+    ancValue.textContent = formatted;
+    ancLowBand.textContent = formatted;
+
+    // 48 h ANC off down to 38 h at max -46 dB seal; 40 h around -38 dB.
+    const hours = Math.round(48 - (depth / 46) * 10);
+    ancBattery.textContent = `${hours} h`;
+    applyAncAudioParams(depth);
+  }
+
+  function stopNoisePreview() {
+    if (noiseSource) {
+      try {
+        noiseSource.stop();
+        noiseSource.disconnect();
+      } catch {
+        // Already stopped.
+      }
+      noiseSource = null;
+    }
+    if (noiseFilter) {
+      noiseFilter.disconnect();
+      noiseFilter = null;
+    }
+    if (noiseGain) {
+      noiseGain.disconnect();
+      noiseGain = null;
+    }
+    if (audioCtx) {
+      try {
+        audioCtx.close();
+      } catch {
+        // Ignore close errors.
+      }
+      audioCtx = null;
+    }
+    ancAudioBtn.setAttribute('aria-pressed', 'false');
+    ancAudioBtnText.textContent = 'Preview Room Noise';
+  }
+
+  function startNoisePreview() {
+    const AudioCtor = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtor) return;
+
+    audioCtx = new AudioCtor();
+    const bufferSize = audioCtx.sampleRate * 2;
+    const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+    const output = buffer.getChannelData(0);
+
+    let b0 = 0;
+    let b1 = 0;
+    let b2 = 0;
+    let b3 = 0;
+    let b4 = 0;
+    let b5 = 0;
+    let b6 = 0;
+    for (let i = 0; i < bufferSize; i += 1) {
+      const white = Math.random() * 2 - 1;
+      b0 = 0.99886 * b0 + white * 0.0555179;
+      b1 = 0.99332 * b1 + white * 0.0750759;
+      b2 = 0.96900 * b2 + white * 0.1538520;
+      b3 = 0.86650 * b3 + white * 0.3104856;
+      b4 = 0.55000 * b4 + white * 0.5329522;
+      b5 = -0.7616 * b5 - white * 0.0168980;
+      output[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.045;
+      b6 = white * 0.115926;
+    }
+
+    noiseSource = audioCtx.createBufferSource();
+    noiseSource.buffer = buffer;
+    noiseSource.loop = true;
+
+    noiseFilter = audioCtx.createBiquadFilter();
+    noiseFilter.type = 'lowpass';
+
+    noiseGain = audioCtx.createGain();
+    noiseSource.connect(noiseFilter);
+    noiseFilter.connect(noiseGain);
+    noiseGain.connect(audioCtx.destination);
+
+    applyAncAudioParams(Number(ancRange.value));
+    noiseSource.start(0);
+
+    ancAudioBtn.setAttribute('aria-pressed', 'true');
+    ancAudioBtnText.textContent = 'Stop Room Noise';
+  }
+
+  ancRange.addEventListener('input', () => {
+    updateAncReadouts(Number(ancRange.value));
+  });
+
+  ancAudioBtn.addEventListener('click', () => {
+    if (audioCtx) {
+      stopNoisePreview();
+    } else {
+      startNoisePreview();
+    }
+  });
+
+  window.addEventListener('pagehide', stopNoisePreview);
+  window.addEventListener('beforeunload', stopNoisePreview);
+
+  updateAncReadouts(Number(ancRange.value));
+
 
 })();
