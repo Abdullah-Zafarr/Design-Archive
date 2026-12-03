@@ -193,7 +193,91 @@
       </div>
     </section>
 
+    <section class="section-cobalt" id="contact">
+      <div class="wrap contact-grid reveal">
+        <div class="contact-copy">
+          <p class="kicker kicker--light">03 / Start a Sprint</p>
+          <h2>Bring a brief worth spilling</h2>
+          <p>Select your scope below to calculate an initial timeline, then drop your studio contact for a 48-hour response.</p>
 
+          <div class="scope-box">
+            <p class="scope-label">Scope Estimator</p>
+            <div class="scope-chips" role="group" aria-label="Project scope options">
+              <button class="scope-chip is-active" type="button" data-weeks="4" data-cost="18">Identity</button>
+              <button class="scope-chip" type="button" data-weeks="3" data-cost="14">Packaging</button>
+              <button class="scope-chip" type="button" data-weeks="4" data-cost="22">Web System</button>
+            </div>
+            <p class="scope-readout" id="scopeReadout">Estimated Sprint: 4 Weeks · From $18k</p>
+          </div>
+        </div>
+
+        <form class="brief-form" id="briefForm" novalidate>
+          <div class="field">
+            <label for="clientName">Name or studio</label>
+            <input id="clientName" type="text" placeholder="Maya Lin — Cobalt Goods" required />
+          </div>
+          <div class="field">
+            <label for="clientEmail">Work email</label>
+            <input id="clientEmail" type="email" placeholder="maya@cobalt.example" required />
+          </div>
+          <button class="btn-solid-dark" type="submit">Send studio brief</button>
+          <p class="form-status" id="briefStatus" role="status" aria-live="polite"></p>
+          <button class="reset-btn" id="resetBriefBtn" type="button" hidden>Submit another brief</button>
+        </form>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <span>BRAVEHOUSE STUDIO · LONDON &amp; TORONTO</span>
+        <span>hello@bravehouse.example</span>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">BRAVEHOUSE</p>
+    </div>
+  </footer>
+
+  <!-- Bag Drawer -->
+  <aside class="drawer" id="bagDrawer" aria-hidden="true" aria-label="Studio Print Bag">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2>Studio Bag</h2>
+        <button class="util-btn" id="closeBagBtn" type="button" aria-label="Close bag">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-body" id="bagItems"></div>
+      <div class="drawer-foot">
+        <div class="drawer-total">
+          <span>Total</span>
+          <strong id="bagTotal">$0</strong>
+        </div>
+        <button class="btn-solid-blue btn-full" id="checkoutBtn" type="button">Request invoice</button>
+        <p class="checkout-note" id="checkoutNote"></p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Quick Index Dialog -->
+  <div class="modal" id="indexModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modalTitle">Studio Index</h2>
+        <button class="util-btn" id="closeModalBtn" type="button" aria-label="Close dialog">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <p class="modal-text">Active Q2 availability for Identity, Packaging, and Web System sprints. Navigate directly to Selected Commissions or configure a scope in Section 03.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
