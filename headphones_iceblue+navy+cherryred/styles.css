@@ -449,3 +449,237 @@ textarea {
   color: rgba(20, 33, 61, 0.8);
 }
 
+/* 01 / Acoustic Bench */
+.tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab-btn {
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background-color: var(--navy-slab);
+  color: var(--frost);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.tab-btn:hover {
+  border-color: var(--ice);
+}
+
+.tab-btn.is-selected {
+  background-color: var(--cherry);
+  border-color: var(--cherry);
+  color: var(--white);
+}
+
+.bench-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.analyzer-slab,
+.edition-slab {
+  border: 1px solid var(--hairline-dark);
+  border-radius: 20px;
+  background-color: var(--navy-slab);
+  padding: clamp(22px, 2.8vw, 32px);
+}
+
+.slab-top,
+.edition-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mono-label {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--ice);
+}
+
+.slab-top h3,
+.edition-slab h3 {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: clamp(1.25rem, 1.8vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--white);
+}
+
+.preset-readout {
+  padding: 6px 12px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background-color: var(--navy-deep);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ice);
+  font-variant-numeric: tabular-nums;
+}
+
+.curve-stage {
+  margin-top: 20px;
+  padding: 14px 12px 10px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 14px;
+  background-color: var(--navy-deep);
+}
+
+.eq-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.eq-grid line {
+  stroke: rgba(233, 244, 251, 0.11);
+  stroke-width: 1;
+}
+
+.eq-grid .eq-zero {
+  stroke: rgba(184, 221, 242, 0.34);
+  stroke-dasharray: 4 4;
+}
+
+.eq-axis-labels text {
+  fill: rgba(233, 244, 251, 0.72);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.eq-area {
+  fill: rgba(224, 30, 60, 0.16);
+}
+
+.eq-stroke {
+  fill: none;
+  stroke: var(--cherry);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.slab-note {
+  margin: 16px 0 0;
+  font-size: 15px;
+  color: rgba(233, 244, 251, 0.84);
+}
+
+.anc-panel {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.anc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.anc-desc {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(233, 244, 251, 0.78);
+}
+
+.anc-readout-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.anc-value {
+  min-width: 68px;
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--white);
+  font-variant-numeric: tabular-nums;
+}
+
+.audio-preview-btn {
+  min-height: 38px;
+  padding: 7px 14px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background-color: var(--navy-deep);
+  color: var(--frost);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), transform 180ms var(--ease);
+}
+
+.audio-preview-btn:hover {
+  border-color: var(--ice);
+}
+
+.audio-preview-btn[aria-pressed="true"] {
+  background-color: var(--cherry);
+  border-color: var(--cherry);
+  color: var(--white);
+}
+
+.anc-slider-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.mono-tick {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(233, 244, 251, 0.78);
+  font-variant-numeric: tabular-nums;
+}
+
+.anc-range {
+  width: 100%;
+  height: 8px;
+  margin: 0;
+  accent-color: var(--cherry);
+  cursor: pointer;
+}
+
+.anc-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 20px;
+  margin-top: 14px;
+  font-size: 13px;
+  color: rgba(233, 244, 251, 0.8);
+}
+
+.anc-metrics strong {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--white);
+  font-variant-numeric: tabular-nums;
+}
+
