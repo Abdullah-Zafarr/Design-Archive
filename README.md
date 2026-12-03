@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 70 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 73 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Flagship Index (`main` branch)
 
@@ -78,6 +78,9 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 68 | **Relay** Autonomous Workflow Handoffs | Obsidian, Smoke Glass, Electric Lime | [workflowautomation_obsidian+smokeglass+electriclime](./workflowautomation_obsidian+smokeglass+electriclime/README.md) |
 | 69 | **FROMZER(O)** Interactive Web Studio | Obsidian, Warm Gold, Crimson Red | [webstudio_obsidian+warmgold+crimsonred](./webstudio_obsidian+warmgold+crimsonred/README.md) |
 | 70 | **YUZU** Sparkling Citrus | Mandarin Orange, Forest Green, Crest Yellow | [sparklingbeverage_mandarinorange+forestgreen+crestyellow](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/README.md) |
+| 71 | **VELOUR** Wireless Earbuds | Black, Off-White, Hot Pink | [earbuds_black+white+hotpink](./earbuds_black+white+hotpink/README.md) |
+| 72 | **BRAVEHOUSE** Creative Studio | Tangerine, Black, Cobalt Blue | [creativeagency_tangerine+black+cobaltblue](./creativeagency_tangerine+black+cobaltblue/README.md) |
+| 73 | **STRATA** Running Shoes | Deep Violet, Off-White, Electric Lime | [runningshoes_deepviolet+white+electriclime](./runningshoes_deepviolet+white+electriclime/README.md) |
 
 ---
 
@@ -1060,6 +1063,48 @@ Mandarin Orange `#FD550A` · Forest Green `#015D47` · Warm Cream `#EDE8D8` · C
 <summary>View full-page desktop capture</summary>
 
 ![YUZU Sparkling Citrus full desktop](./sparklingbeverage_mandarinorange+forestgreen+crestyellow/screenshots/full-desktop.png)
+
+</details>
+
+### 71. VELOUR — Hear Every Detail
+Black `#020106` · Off-White `#F2EFEA` · Hot Pink `#FF2E8A` · Acid Lime `#CFF546` · [Open design folder](./earbuds_black+white+hotpink/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./earbuds_black+white+hotpink/screenshots/hero-desktop.png" width="560" alt="VELOUR Wireless Earbuds desktop hero" /> | <img src="./earbuds_black+white+hotpink/screenshots/hero-mobile.png" width="165" alt="VELOUR Wireless Earbuds mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![VELOUR Wireless Earbuds full desktop](./earbuds_black+white+hotpink/screenshots/full-desktop.png)
+
+</details>
+
+### 72. BRAVEHOUSE — Bold Ideas
+Tangerine `#F96202` · Black `#141414` · Cobalt Blue `#2340FF` · [Open design folder](./creativeagency_tangerine+black+cobaltblue/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./creativeagency_tangerine+black+cobaltblue/screenshots/hero-desktop.png" width="560" alt="BRAVEHOUSE Creative Studio desktop hero" /> | <img src="./creativeagency_tangerine+black+cobaltblue/screenshots/hero-mobile.png" width="165" alt="BRAVEHOUSE Creative Studio mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![BRAVEHOUSE Creative Studio full desktop](./creativeagency_tangerine+black+cobaltblue/screenshots/full-desktop.png)
+
+</details>
+
+### 73. STRATA — Run On Layers
+Deep Violet `#3F066D` · Off-White `#F4F2F6` · Electric Lime `#C3F53A` · [Open design folder](./runningshoes_deepviolet+white+electriclime/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./runningshoes_deepviolet+white+electriclime/screenshots/hero-desktop.png" width="560" alt="STRATA Running Shoes desktop hero" /> | <img src="./runningshoes_deepviolet+white+electriclime/screenshots/hero-mobile.png" width="165" alt="STRATA Running Shoes mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![STRATA Running Shoes full desktop](./runningshoes_deepviolet+white+electriclime/screenshots/full-desktop.png)
 
 </details>
 
