@@ -387,5 +387,215 @@
 
   updateAncReadouts(Number(ancRange.value));
 
+  // Edition Selector & Persistent Audio Bag
+  const finishButtons = Array.from(document.querySelectorAll('.finish-btn'));
+  const editionSku = document.getElementById('editionSku');
+  const editionPrice = document.getElementById('editionPrice');
+  const editionName = document.getElementById('editionName');
+  const editionDesc = document.getElementById('editionDesc');
+  const editionCushion = document.getElementById('editionCushion');
+  const addToBagBtn = document.getElementById('addToBagBtn');
+  const addBagLabel = document.getElementById('addBagLabel');
+
+  const openBagBtn = document.getElementById('openBagBtn');
+  const closeBagBtn = document.getElementById('closeBagBtn');
+  const bagBackdrop = document.getElementById('bagBackdrop');
+  const bagDrawer = document.getElementById('bagDrawer');
+  const bagItems = document.getElementById('bagItems');
+  const bagSubtotal = document.getElementById('bagSubtotal');
+  const bagCountBadge = document.getElementById('bagCountBadge');
+  const bagAuditionLink = document.getElementById('bagAuditionLink');
+
+  let selectedEditionKey = 'chrome-cherry';
+  let bag = readStorage(STORAGE_BAG, []);
+  if (!Array.isArray(bag)) bag = [];
+
+  let lastTriggerEl = null;
+
+  function selectEdition(key) {
+    const ed = EDITIONS[key];
+    if (!ed) return;
+    selectedEditionKey = key;
+
+    finishButtons.forEach((btn) => {
+      const active = btn.dataset.edition === key;
+      btn.classList.toggle('is-selected', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+
+    editionSku.textContent = ed.sku;
+    editionPrice.textContent = `$${ed.price}`;
+    editionName.textContent = ed.name;
+    editionDesc.textContent = ed.desc;
+    editionCushion.textContent = ed.cushion;
+    addBagLabel.textContent = `Add to Bag · $${ed.price}`;
+  }
+
+  finishButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectEdition(btn.dataset.edition);
+    });
+  });
+
+  function renderBag() {
+    const totalCount = bag.reduce((sum, item) => sum + item.qty, 0);
+    const subtotal = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+    bagCountBadge.textContent = String(totalCount);
+    bagCountBadge.hidden = totalCount === 0;
+    bagSubtotal.textContent = `$${subtotal.toLocaleString('en-US')}`;
+
+    bagItems.innerHTML = '';
+
+    if (bag.length === 0) {
+      const emptyBox = document.createElement('div');
+      emptyBox.className = 'bag-empty';
+      emptyBox.innerHTML = `
+        <span class="bag-empty-code">00 · EMPTY BAG</span>
+        <p>Select a Studio One edition in the Acoustic Bench to add a calibrated pair.</p>
+        <a class="bag-empty-cta" href="#acoustics">Browse Editions</a>
+      `;
+      emptyBox.querySelector('a').addEventListener('click', () => {
+        closeBag(false);
+      });
+      bagItems.appendChild(emptyBox);
+      return;
+    }
+
+    bag.forEach((item) => {
+      const row = document.createElement('div');
+      row.className = 'bag-item';
+
+      const top = document.createElement('div');
+      top.className = 'bag-item-top';
+
+      const info = document.createElement('div');
+      const title = document.createElement('p');
+      title.className = 'bag-item-name';
+      title.textContent = item.name;
+      const sku = document.createElement('span');
+      sku.className = 'bag-item-sku';
+      sku.textContent = item.sku;
+      info.append(title, sku);
+
+      const linePrice = document.createElement('span');
+      linePrice.className = 'bag-item-price';
+      linePrice.textContent = `$${(item.price * item.qty).toLocaleString('en-US')}`;
+
+      top.append(info, linePrice);
+
+      const controls = document.createElement('div');
+      controls.className = 'bag-item-controls';
+
+      const stepper = document.createElement('div');
+      stepper.className = 'qty-stepper';
+
+      const decBtn = document.createElement('button');
+      decBtn.className = 'qty-btn';
+      decBtn.type = 'button';
+      decBtn.setAttribute('aria-label', `Decrease quantity of ${item.name}`);
+      decBtn.textContent = '−';
+      decBtn.addEventListener('click', () => updateBagQty(item.key, -1));
+
+      const qtyVal = document.createElement('span');
+      qtyVal.className = 'qty-val';
+      qtyVal.textContent = String(item.qty);
+
+      const incBtn = document.createElement('button');
+      incBtn.className = 'qty-btn';
+      incBtn.type = 'button';
+      incBtn.setAttribute('aria-label', `Increase quantity of ${item.name}`);
+      incBtn.textContent = '+';
+      incBtn.addEventListener('click', () => updateBagQty(item.key, 1));
+
+      stepper.append(decBtn, qtyVal, incBtn);
+
+      const removeBtn = document.createElement('button');
+      removeBtn.className = 'remove-item-btn';
+      removeBtn.type = 'button';
+      removeBtn.textContent = 'Remove';
+      removeBtn.addEventListener('click', () => removeBagItem(item.key));
+
+      controls.append(stepper, removeBtn);
+      row.append(top, controls);
+      bagItems.appendChild(row);
+    });
+  }
+
+  function updateBagQty(key, delta) {
+    bag = bag
+      .map((item) => (item.key === key ? { ...item, qty: item.qty + delta } : item))
+      .filter((item) => item.qty > 0);
+    writeStorage(STORAGE_BAG, bag);
+    renderBag();
+  }
+
+  function removeBagItem(key) {
+    bag = bag.filter((item) => item.key !== key);
+    writeStorage(STORAGE_BAG, bag);
+    renderBag();
+  }
+
+  function openBag(triggerEl) {
+    lastTriggerEl = triggerEl || document.activeElement;
+    bagBackdrop.hidden = false;
+    bagDrawer.hidden = false;
+    closeBagBtn.focus();
+  }
+
+  function closeBag(restoreFocus = true) {
+    bagBackdrop.hidden = true;
+    bagDrawer.hidden = true;
+    if (restoreFocus && lastTriggerEl && typeof lastTriggerEl.focus === 'function') {
+      lastTriggerEl.focus();
+    }
+  }
+
+  addToBagBtn.addEventListener('click', () => {
+    const ed = EDITIONS[selectedEditionKey];
+    if (!ed) return;
+    const existing = bag.find((item) => item.key === selectedEditionKey);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      bag.push({
+        key: selectedEditionKey,
+        name: ed.shortName,
+        sku: ed.sku,
+        price: ed.price,
+        qty: 1,
+      });
+    }
+    writeStorage(STORAGE_BAG, bag);
+    renderBag();
+    openBag(addToBagBtn);
+  });
+
+  openBagBtn.addEventListener('click', () => openBag(openBagBtn));
+  closeBagBtn.addEventListener('click', () => closeBag(true));
+  bagBackdrop.addEventListener('click', () => closeBag(true));
+
+  bagAuditionLink.addEventListener('click', () => {
+    const reqFinish = document.getElementById('reqFinish');
+    if (bag.length > 0 && reqFinish) {
+      const latest = EDITIONS[bag[bag.length - 1].key];
+      if (latest) {
+        reqFinish.value = latest.selectValue;
+      }
+    }
+    closeBag(false);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    if (!bagDrawer.hidden) {
+      closeBag(true);
+    } else if (!mobileDrawer.hidden) {
+      setMobileMenu(false, true);
+    }
+  });
+
+  renderBag();
+
 
 })();
