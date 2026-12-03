@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STRATA — Run On Layers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top">STRATA</a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#shop" data-fit-link="Men">Men</a>
+        <a href="#shop" data-fit-link="Women">Women</a>
+        <a href="#club">Run club</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-pill btn-pill--white" id="openBagBtn" type="button">
+          <span>Shop running</span>
+          <span class="bag-count" id="bagCountBadge" hidden>0</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M2.5 7H11.5M11.5 7L7.5 3M11.5 7L7.5 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button class="menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+            <line x1="0" y1="1.5" x2="20" y2="1.5" stroke="currentColor" stroke-width="1.6" />
+            <line x1="0" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="1.6" />
+            <line x1="0" y1="12.5" x2="20" y2="12.5" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#shop">Men</a>
+      <a href="#shop">Women</a>
+      <a href="#club">Run club</a>
+      <a href="#register">Join Drop</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-inner wrap">
+        <div class="hero-head">
+          <p class="hero-eyebrow" id="heroEyebrow">NEW · STRATA 6</p>
+          <h1 class="hero-title">
+            <span class="line-white">RUN ON</span>
+            <span class="line-lime">LAYERS</span>
+          </h1>
+        </div>
+
+        <div class="hero-stage">
+          <p class="hero-sub" id="heroSub">Six layers of foam. 212 grams.</p>
+          <div class="shoe-stage">
+            <div class="sole-shadow" aria-hidden="true"></div>
+            <div class="sole-lime-streak" aria-hidden="true"></div>
+            <img src="assets/strata-shoe.png" alt="STRATA 6 heather-violet knit running shoe with glowing electric lime midsole layer" class="shoe-img" />
+          </div>
+        </div>
+
+        <div class="hero-footer">
+          <button class="film-btn" id="openFilmBtn" type="button">
+            <span class="film-circle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M2.5 7H11.5M11.5 7L7.5 3M11.5 7L7.5 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span>WATCH THE FILM</span>
+          </button>
+
+          <button class="slide-counter" id="cycleSlideBtn" type="button" aria-label="Cycle edition telemetry">
+            <span id="slideNum">01</span> / 04
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+</html>
