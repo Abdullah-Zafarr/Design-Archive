@@ -94,6 +94,161 @@
       </div>
     </section>
 
+    <section class="section-navy" id="acoustics">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-index">01 / ACOUSTIC BENCH</p>
+            <h2>Calibrated response and hybrid isolation.</h2>
+          </div>
+
+          <div class="tablist" role="tablist" aria-label="EQ response presets">
+            <button class="tab-btn is-selected" role="tab" aria-selected="true" id="tab-flat" data-preset="flat" type="button">Reference Flat</button>
+            <button class="tab-btn" role="tab" aria-selected="false" id="tab-sub" data-preset="sub" tabindex="-1" type="button">Sub-Bass Studio</button>
+            <button class="tab-btn" role="tab" aria-selected="false" id="tab-vocal" data-preset="vocal" tabindex="-1" type="button">Vocal Air</button>
+            <button class="tab-btn" role="tab" aria-selected="false" id="tab-night" data-preset="night" tabindex="-1" type="button">Late Night</button>
+          </div>
+        </div>
+
+        <div class="bench-grid">
+          <div class="analyzer-slab reveal">
+            <div class="slab-top">
+              <div>
+                <span class="mono-label">20 HZ – 20 KHZ TARGET CURVE</span>
+                <h3 id="presetTitle">Reference Flat</h3>
+              </div>
+              <span class="preset-readout" id="presetDelta" aria-live="polite">±0.4 dB tolerance</span>
+            </div>
+
+            <div class="curve-stage">
+              <svg class="eq-svg" id="eqCurveSvg" viewBox="0 0 640 260" role="img" aria-labelledby="eqSvgTitle">
+                <title id="eqSvgTitle">Frequency response curve from 20 Hz to 20 kHz</title>
+                <g class="eq-grid">
+                  <line x1="52" y1="31" x2="616" y2="31" />
+                  <line x1="52" y1="61" x2="616" y2="61" />
+                  <line x1="52" y1="121" x2="616" y2="121" class="eq-zero" />
+                  <line x1="52" y1="181" x2="616" y2="181" />
+                  <line x1="52" y1="211" x2="616" y2="211" />
+                  <line x1="52" y1="26" x2="52" y2="216" />
+                  <line x1="183" y1="26" x2="183" y2="216" />
+                  <line x1="371" y1="26" x2="371" y2="216" />
+                  <line x1="503" y1="26" x2="503" y2="216" />
+                  <line x1="616" y1="26" x2="616" y2="216" />
+                </g>
+                <g class="eq-axis-labels">
+                  <text x="42" y="35" text-anchor="end">+9</text>
+                  <text x="42" y="65" text-anchor="end">+6</text>
+                  <text x="42" y="125" text-anchor="end">0 dB</text>
+                  <text x="42" y="185" text-anchor="end">-6</text>
+                  <text x="42" y="215" text-anchor="end">-9</text>
+                  <text x="52" y="240" text-anchor="start">20 Hz</text>
+                  <text x="183" y="240" text-anchor="middle">100 Hz</text>
+                  <text x="371" y="240" text-anchor="middle">1 kHz</text>
+                  <text x="503" y="240" text-anchor="middle">5 kHz</text>
+                  <text x="616" y="240" text-anchor="end">20 kHz</text>
+                </g>
+                <path class="eq-area" id="eqAreaPath" d="" />
+                <path class="eq-stroke" id="eqStrokePath" d="" />
+              </svg>
+            </div>
+
+            <p class="slab-note" id="presetNote">Neutral closed-back studio target measured at 94 dB SPL with zero artificial mid-bass bloom.</p>
+
+            <div class="anc-panel">
+              <div class="anc-head">
+                <div>
+                  <label class="mono-label" for="ancRange">HYBRID ANC ISOLATION</label>
+                  <p class="anc-desc">Four-microphone feed-forward and feedback seal</p>
+                </div>
+                <div class="anc-readout-group">
+                  <span class="anc-value" id="ancValue" aria-live="polite">-38 dB</span>
+                  <button class="audio-preview-btn btn-interactive" id="ancAudioBtn" type="button" aria-pressed="false">
+                    <span class="audio-btn-text">Preview Room Noise</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="anc-slider-row">
+                <span class="mono-tick">0 dB</span>
+                <input
+                  class="anc-range"
+                  id="ancRange"
+                  type="range"
+                  min="0"
+                  max="46"
+                  step="1"
+                  value="38"
+                  aria-label="Active noise cancellation depth in decibels"
+                />
+                <span class="mono-tick">-46 dB</span>
+              </div>
+
+              <div class="anc-metrics">
+                <span>Low-band floor attenuation: <strong id="ancLowBand">-38 dB</strong></span>
+                <span>Estimated battery at setting: <strong id="ancBattery">40 h</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="edition-slab reveal delay-1" aria-label="Studio One edition configurator">
+            <div class="edition-top">
+              <span class="mono-label" id="editionSku">HLC-01 · CHROME / CHERRY</span>
+              <span class="edition-price" id="editionPrice">$490</span>
+            </div>
+
+            <h3 id="editionName">Studio One, Chrome / Cherry</h3>
+            <p class="edition-copy" id="editionDesc">Mirror-finished cast aluminum yoke paired with cherry red memory-foam ear cushions and dual 50 mm beryllium drivers.</p>
+
+            <div class="edition-picker" role="group" aria-label="Select finish">
+              <button class="finish-btn is-selected" type="button" data-edition="chrome-cherry" aria-pressed="true">
+                <span class="finish-swatch swatch-cherry" aria-hidden="true"></span>
+                <span class="finish-meta">
+                  <span class="finish-title">Chrome / Cherry</span>
+                  <span class="finish-price">$490</span>
+                </span>
+              </button>
+
+              <button class="finish-btn" type="button" data-edition="brushed-navy" aria-pressed="false">
+                <span class="finish-swatch swatch-navy" aria-hidden="true"></span>
+                <span class="finish-meta">
+                  <span class="finish-title">Brushed Navy</span>
+                  <span class="finish-price">$490</span>
+                </span>
+              </button>
+
+              <button class="finish-btn" type="button" data-edition="ice-silver" aria-pressed="false">
+                <span class="finish-swatch swatch-ice" aria-hidden="true"></span>
+                <span class="finish-meta">
+                  <span class="finish-title">Ice Silver</span>
+                  <span class="finish-price">$510</span>
+                </span>
+              </button>
+            </div>
+
+            <dl class="edition-specs">
+              <div class="spec-row">
+                <dt>Connectivity</dt>
+                <dd>Bluetooth 5.4 · aptX Lossless · USB-C</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Cushions</dt>
+                <dd id="editionCushion">Cherry lambskin over slow-rebound foam</dd>
+              </div>
+              <div class="spec-row">
+                <dt>In the Case</dt>
+                <dd>Braided 1.5 m USB-C cable, 3.5 mm TRS lead</dd>
+              </div>
+            </dl>
+
+            <button class="add-bag-btn btn-interactive" id="addToBagBtn" type="button">
+              <span id="addBagLabel">Add to Bag · $490</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
 
 </main>
 </body>
