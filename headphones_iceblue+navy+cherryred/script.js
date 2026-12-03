@@ -143,5 +143,121 @@
     sections.forEach((section) => spyObserver.observe(section));
   }
 
+  // EQ Preset Switcher & Morphing SVG Curve
+  const tabButtons = Array.from(document.querySelectorAll('.tablist [role="tab"]'));
+  const presetTitle = document.getElementById('presetTitle');
+  const presetDelta = document.getElementById('presetDelta');
+  const presetNote = document.getElementById('presetNote');
+  const eqStrokePath = document.getElementById('eqStrokePath');
+  const eqAreaPath = document.getElementById('eqAreaPath');
+
+  let currentPoints = EQ_PRESETS.flat.points.slice();
+  let curveRaf = 0;
+
+  function buildSmoothPath(points) {
+    const coords = points.map((db, index) => ({
+      x: FREQ_X[index],
+      y: ZERO_Y - db * PX_PER_DB,
+    }));
+
+    let strokeD = `M ${coords[0].x.toFixed(1)} ${coords[0].y.toFixed(1)}`;
+    for (let i = 0; i < coords.length - 1; i += 1) {
+      const p0 = coords[Math.max(0, i - 1)];
+      const p1 = coords[i];
+      const p2 = coords[i + 1];
+      const p3 = coords[Math.min(coords.length - 1, i + 2)];
+
+      const cp1x = p1.x + (p2.x - p0.x) / 6;
+      const cp1y = p1.y + (p2.y - p0.y) / 6;
+      const cp2x = p2.x - (p3.x - p1.x) / 6;
+      const cp2y = p2.y - (p3.y - p1.y) / 6;
+
+      strokeD += ` C ${cp1x.toFixed(1)} ${cp1y.toFixed(1)}, ${cp2x.toFixed(1)} ${cp2y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+    }
+
+    const last = coords[coords.length - 1];
+    const areaD = `${strokeD} L ${last.x.toFixed(1)} ${BOTTOM_Y} L ${coords[0].x.toFixed(1)} ${BOTTOM_Y} Z`;
+    return { strokeD, areaD };
+  }
+
+  function renderCurve(points) {
+    const { strokeD, areaD } = buildSmoothPath(points);
+    eqStrokePath.setAttribute('d', strokeD);
+    eqAreaPath.setAttribute('d', areaD);
+  }
+
+  function animateCurveTo(targetPoints) {
+    if (curveRaf) {
+      window.cancelAnimationFrame(curveRaf);
+      curveRaf = 0;
+    }
+
+    if (reducedMotion) {
+      currentPoints = targetPoints.slice();
+      renderCurve(currentPoints);
+      return;
+    }
+
+    const startPoints = currentPoints.slice();
+    const duration = 260;
+    const startTime = performance.now();
+
+    function step(now) {
+      const t = Math.min(1, (now - startTime) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      currentPoints = startPoints.map((val, idx) => val + (targetPoints[idx] - val) * eased);
+      renderCurve(currentPoints);
+
+      if (t < 1) {
+        curveRaf = window.requestAnimationFrame(step);
+      } else {
+        currentPoints = targetPoints.slice();
+        curveRaf = 0;
+      }
+    }
+
+    curveRaf = window.requestAnimationFrame(step);
+  }
+
+  function selectPreset(presetKey, moveFocus = false) {
+    const preset = EQ_PRESETS[presetKey];
+    if (!preset) return;
+
+    tabButtons.forEach((btn) => {
+      const selected = btn.dataset.preset === presetKey;
+      btn.classList.toggle('is-selected', selected);
+      btn.setAttribute('aria-selected', String(selected));
+      btn.setAttribute('tabindex', selected ? '0' : '-1');
+      if (selected && moveFocus) {
+        btn.focus();
+      }
+    });
+
+    presetTitle.textContent = preset.title;
+    presetDelta.textContent = preset.delta;
+    presetNote.textContent = preset.note;
+    animateCurveTo(preset.points);
+  }
+
+  renderCurve(currentPoints);
+
+  tabButtons.forEach((btn, idx) => {
+    btn.addEventListener('click', () => {
+      selectPreset(btn.dataset.preset, false);
+    });
+
+    btn.addEventListener('keydown', (event) => {
+      let nextIdx = idx;
+      if (event.key === 'ArrowRight') nextIdx = (idx + 1) % tabButtons.length;
+      else if (event.key === 'ArrowLeft') nextIdx = (idx - 1 + tabButtons.length) % tabButtons.length;
+      else if (event.key === 'Home') nextIdx = 0;
+      else if (event.key === 'End') nextIdx = tabButtons.length - 1;
+      else return;
+
+      event.preventDefault();
+      selectPreset(tabButtons[nextIdx].dataset.preset, true);
+    });
+  });
+
 
 })();
