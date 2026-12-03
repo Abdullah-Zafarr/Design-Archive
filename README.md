@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 78 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 80 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Visual Showcase
 
@@ -1172,6 +1172,37 @@ Pistachio Green `#C0D991` · Ink Black `#10100C` · Raspberry `#C41D40` · [Open
 
 </details>
 
+
+### 79. YORU RAMEN — Ramen After Midnight
+Violet `#1E0427` · White `#EAF2FF` · Electric Cyan `#16E6FF` · [Open design folder](./ramenshop_violet+white+electriccyan/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./ramenshop_violet+white+electriccyan/screenshots/hero-desktop.webp" width="560" alt="YORU RAMEN Ramen After Midnight desktop hero" /> | <img src="./ramenshop_violet+white+electriccyan/screenshots/hero-mobile.webp" width="165" alt="YORU RAMEN Ramen After Midnight mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![YORU RAMEN Ramen After Midnight full desktop](./ramenshop_violet+white+electriccyan/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 80. HALCYON — Studio Sound, No Wires
+Ice Blue `#B8DDF2` · Navy `#14213D` · Cherry Red `#E01E3C` · [Open design folder](./headphones_iceblue+navy+cherryred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./headphones_iceblue+navy+cherryred/screenshots/hero-desktop.webp" width="560" alt="HALCYON Studio Sound, No Wires desktop hero" /> | <img src="./headphones_iceblue+navy+cherryred/screenshots/hero-mobile.webp" width="165" alt="HALCYON Studio Sound, No Wires mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![HALCYON Studio Sound, No Wires full desktop](./headphones_iceblue+navy+cherryred/screenshots/full-desktop.webp)
+
+</details>
+
+
 ---
 
 ## Flagship Index (`main` branch)
@@ -1258,6 +1289,8 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 76 | **POLARIS** Northern Time | Black, Ice White, Aurora Green | [watchbrand_black+icewhite+auroragreen](./watchbrand_black+icewhite+auroragreen/README.md) |
 | 77 | **GLIMRA** Mirrored Shield Sunglasses | Blush Pink, Deep Burgundy, Kelly Green | [sunglassesbrand_blushpink+burgundy+kellygreen](./sunglassesbrand_blushpink+burgundy+kellygreen/README.md) |
 | 78 | **Pallina Gelato** Gelato Made Daily | Pistachio Green, Ink Black, Raspberry | [gelateria_pistachio+black+raspberry](./gelateria_pistachio+black+raspberry/README.md) |
+| 79 | **YORU RAMEN** Ramen After Midnight | Violet, White, Electric Cyan | [ramenshop_violet+white+electriccyan](./ramenshop_violet+white+electriccyan/README.md) |
+| 80 | **HALCYON** Studio Sound, No Wires | Ice Blue, Navy, Cherry Red | [headphones_iceblue+navy+cherryred](./headphones_iceblue+navy+cherryred/README.md) |
 
 ---
 
