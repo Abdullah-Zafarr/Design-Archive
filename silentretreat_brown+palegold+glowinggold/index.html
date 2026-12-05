@@ -131,6 +131,87 @@
       </div>
     </section>
 
+    <section class="section-paper" id="silence">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-index">01 / SILENCE CADENCE</p>
+            <h2>Seven days arranged by light, bell, and breath.</h2>
+          </div>
+          <div class="tablist" role="tablist" aria-label="Seasonal sitting cohorts">
+            <button class="tab-btn is-selected" role="tab" aria-selected="true" data-cohort="spring" type="button">Spring Cedar</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-cohort="autumn" type="button">Autumn Maple</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-cohort="winter" type="button">Winter Snow</button>
+          </div>
+        </div>
+
+        <div class="silence-grid">
+          <div class="schedule-panel reveal">
+            <div class="cohort-meta">
+              <span class="cohort-tag" id="cohortSeason">APRIL 14 – 21</span>
+              <span class="cohort-spots" id="cohortAvailability">4 rooms open · JPY 240,000</span>
+            </div>
+            <p class="cohort-note" id="cohortNote">Morning mist over the cedar veranda, hand-whisked Uji tea at 06:00, and unhurried stillness around the dry moss basin.</p>
+
+            <dl class="bell-ledger" id="bellLedger">
+              <div class="bell-row">
+                <dt>05:30</dt>
+                <dd>First bronze bell and cold spring wash</dd>
+              </div>
+              <div class="bell-row">
+                <dt>06:15</dt>
+                <dd>Seated breath in the cedar hall</dd>
+              </div>
+              <div class="bell-row">
+                <dt>12:00</dt>
+                <dd>Silent shojin broth and sesame rice</dd>
+              </div>
+              <div class="bell-row">
+                <dt>16:30</dt>
+                <dd>Origami study and ink brush notes</dd>
+              </div>
+              <div class="bell-row">
+                <dt>20:45</dt>
+                <dd>Lantern walk and final ember gong</dd>
+              </div>
+            </dl>
+
+            <div class="cohort-actions">
+              <button class="btn-solid btn-interactive" id="addCohortBtn" type="button">
+                <span>Add sitting to satchel</span>
+                <svg width="14" height="12" viewBox="0 0 14 12" fill="none" aria-hidden="true">
+                  <path d="M1 6H12.5M12.5 6L8.5 2M12.5 6L8.5 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <span class="live-status" id="satchelLive" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="pacer-panel reveal">
+            <div class="pacer-head">
+              <span class="section-index">STILLNESS PACER</span>
+              <span class="pacer-cadence">4 · 4 · 6 · 2 s</span>
+            </div>
+            <div class="pacer-ring-wrap">
+              <svg class="pacer-svg" viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="84" stroke="rgba(96,62,30,0.16)" stroke-width="1.5" fill="none" />
+                <circle class="pacer-progress" id="pacerCircle" cx="100" cy="100" r="84" stroke="#603E1E" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="527.79" stroke-dashoffset="527.79" transform="rotate(-90 100 100)" />
+              </svg>
+              <div class="pacer-readout">
+                <span class="pacer-phase" id="pacerPhase">Ready</span>
+                <span class="pacer-seconds" id="pacerSeconds">04.0</span>
+                <span class="pacer-cycles" id="pacerCycles">0 cycles</span>
+              </div>
+            </div>
+            <div class="pacer-controls">
+              <button class="btn-outline-dark btn-interactive" id="pacerToggle" type="button">Start cycle</button>
+              <button class="btn-outline-dark btn-interactive" id="pacerReset" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
   </main>
 </body>
