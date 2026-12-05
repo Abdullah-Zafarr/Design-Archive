@@ -416,3 +416,210 @@ textarea {
   display: block;
 }
 
+/* Section 01: Paper */
+.section-paper {
+  background-color: var(--paper);
+  color: var(--ink);
+  padding-block: clamp(68px, 8vw, 108px);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 44px;
+}
+
+.section-index {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--brown);
+}
+
+.section-index--light {
+  color: var(--glow-gold);
+}
+
+.section-index--ink {
+  color: var(--ink);
+}
+
+.section-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.08;
+  max-width: 18ch;
+}
+
+.tablist {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab-btn {
+  padding: 10px 18px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 200ms var(--ease), color 200ms var(--ease), border-color 200ms var(--ease);
+}
+
+.tab-btn.is-selected,
+.tab-btn:hover {
+  background-color: var(--brown);
+  border-color: var(--brown);
+  color: var(--paper);
+}
+
+.silence-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.schedule-panel,
+.pacer-panel {
+  border: 1px solid var(--hairline-dark);
+  border-radius: 20px;
+  padding: clamp(24px, 3vw, 36px);
+  background-color: rgba(255, 255, 255, 0.36);
+}
+
+.cohort-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--brown);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.cohort-note {
+  margin: 18px 0 24px;
+  max-width: 52ch;
+  color: rgba(38, 22, 10, 0.84);
+}
+
+.bell-ledger {
+  margin: 0;
+}
+
+.bell-row {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 16px;
+  padding-block: 12px;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.bell-row dt {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--brown);
+  font-variant-numeric: tabular-nums;
+}
+
+.bell-row dd {
+  margin: 0;
+  font-size: 15px;
+}
+
+.cohort-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.live-status {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--brown);
+}
+
+.pacer-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.pacer-head {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pacer-cadence {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--brown);
+  font-variant-numeric: tabular-nums;
+}
+
+.pacer-ring-wrap {
+  position: relative;
+  width: 204px;
+  height: 204px;
+  margin-block: 16px;
+}
+
+.pacer-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.pacer-readout {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.pacer-phase {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.pacer-seconds {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+  color: var(--brown);
+}
+
+.pacer-cycles {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(38, 22, 10, 0.7);
+  font-variant-numeric: tabular-nums;
+}
+
+.pacer-controls {
+  display: flex;
+  gap: 12px;
+}
+
