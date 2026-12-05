@@ -623,3 +623,99 @@ textarea {
   gap: 12px;
 }
 
+/* Section 02: Umber Ledger */
+.section-umber {
+  background-color: var(--brown-deep);
+  color: var(--pale-gold);
+  padding-block: clamp(68px, 8vw, 108px);
+}
+
+.spec-ledger {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--hairline-light);
+  border-left: 1px solid var(--hairline-light);
+  margin: 0 0 36px;
+}
+
+.spec-row {
+  padding: 24px;
+  border-right: 1px solid var(--hairline-light);
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.spec-row dt {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(241, 217, 168, 0.72);
+  margin-bottom: 8px;
+}
+
+.spec-row dd {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 2.8vw, 2.5rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.spec-row dd.pop {
+  color: var(--glow-gold);
+}
+
+.ritual-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.ritual-card {
+  border: 1px solid var(--hairline-light);
+  border-radius: 18px;
+  padding: 28px;
+  background-color: rgba(38, 22, 10, 0.42);
+  transition: background-color 220ms var(--ease), color 220ms var(--ease), border-color 220ms var(--ease);
+}
+
+.ritual-card h3 {
+  margin: 14px 0 10px;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 500;
+  transition: transform 220ms var(--ease);
+}
+
+.ritual-card p {
+  margin: 0 0 20px;
+  color: rgba(241, 217, 168, 0.8);
+}
+
+.card-num,
+.card-metric {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-metric.pop {
+  color: var(--glow-gold);
+}
+
+.fill-hover:hover,
+.fill-hover:focus-within {
+  background-color: var(--glow-gold);
+  border-color: var(--glow-gold);
+  color: var(--ink);
+}
+
+.fill-hover:hover h3,
+.fill-hover:focus-within h3 {
+  transform: translateX(4px);
+}
+
+.fill-hover:hover p,
+.fill-hover:focus-within p,
+.fill-hover:hover .pop,
+.fill-hover:focus-within .pop {
+  color: var(--ink);
+}
+
