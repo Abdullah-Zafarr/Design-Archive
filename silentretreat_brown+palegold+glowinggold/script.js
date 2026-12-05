@@ -111,4 +111,76 @@
     });
   });
 
+  // Wall-clock Date.now() 4-4-6-2 breath pacer
+  const PHASES = [
+    { name: 'Inhale', ms: 4000 },
+    { name: 'Hold', ms: 4000 },
+    { name: 'Exhale', ms: 6000 },
+    { name: 'Rest', ms: 2000 },
+  ];
+  const TOTAL_CYCLE = 16000;
+  const CIRC = 2 * Math.PI * 84;
+  const pacerCircle = document.getElementById('pacerCircle');
+  const pacerPhase = document.getElementById('pacerPhase');
+  const pacerSeconds = document.getElementById('pacerSeconds');
+  const pacerCycles = document.getElementById('pacerCycles');
+  const pacerToggle = document.getElementById('pacerToggle');
+  const pacerReset = document.getElementById('pacerReset');
+
+  let pacerRunning = false;
+  let pacerStart = 0;
+  let pacerElapsedOffset = 0;
+  let rafId = 0;
+
+  function renderPacer() {
+    const now = pacerRunning ? Date.now() - pacerStart + pacerElapsedOffset : pacerElapsedOffset;
+    const cycleCount = Math.floor(now / TOTAL_CYCLE);
+    let pos = now % TOTAL_CYCLE;
+    let phase = PHASES[0];
+    for (const p of PHASES) {
+      if (pos < p.ms) {
+        phase = p;
+        break;
+      }
+      pos -= p.ms;
+    }
+    const rem = (phase.ms - pos) / 1000;
+    const frac = (now % TOTAL_CYCLE) / TOTAL_CYCLE;
+    pacerPhase.textContent = pacerRunning || pacerElapsedOffset > 0 ? phase.name : 'Ready';
+    pacerSeconds.textContent = rem.toFixed(1).padStart(4, '0');
+    pacerCycles.textContent = `${cycleCount} ${cycleCount === 1 ? 'cycle' : 'cycles'}`;
+    pacerCircle.style.strokeDashoffset = String(CIRC * (1 - frac));
+    if (pacerRunning) rafId = requestAnimationFrame(renderPacer);
+  }
+
+  pacerToggle.addEventListener('click', () => {
+    if (!pacerRunning) {
+      pacerStart = Date.now();
+      pacerRunning = true;
+      pacerToggle.textContent = 'Pause';
+      rafId = requestAnimationFrame(renderPacer);
+    } else {
+      pacerElapsedOffset += Date.now() - pacerStart;
+      pacerRunning = false;
+      pacerToggle.textContent = 'Resume';
+      cancelAnimationFrame(rafId);
+      renderPacer();
+    }
+  });
+
+  pacerReset.addEventListener('click', () => {
+    pacerRunning = false;
+    pacerElapsedOffset = 0;
+    cancelAnimationFrame(rafId);
+    pacerToggle.textContent = 'Start cycle';
+    pacerPhase.textContent = 'Ready';
+    pacerSeconds.textContent = '04.0';
+    pacerCycles.textContent = '0 cycles';
+    pacerCircle.style.strokeDashoffset = String(CIRC);
+  });
+
+  document.addEventListener('visibilitychange', () => {
+    if (pacerRunning && !document.hidden) renderPacer();
+  });
+
 })();
