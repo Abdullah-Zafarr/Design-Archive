@@ -183,4 +183,237 @@
     if (pacerRunning && !document.hidden) renderPacer();
   });
 
+  // Persistent Satchel Drawer
+  const openBagBtn = document.getElementById('openBagBtn');
+  const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+  const drawerBackdrop = document.getElementById('drawerBackdrop');
+  const satchelDrawer = document.getElementById('satchelDrawer');
+  const drawerBody = document.getElementById('drawerBody');
+  const drawerTotal = document.getElementById('drawerTotal');
+  const bagCountBadge = document.getElementById('bagCountBadge');
+  const addCohortBtn = document.getElementById('addCohortBtn');
+  const proceedInquiryBtn = document.getElementById('proceedInquiryBtn');
+  let lastTrigger = null;
+
+  function loadSatchel() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_SATCHEL) || '[]');
+    } catch {
+      return [];
+    }
+  }
+
+  function saveSatchel(items) {
+    try {
+      localStorage.setItem(STORAGE_SATCHEL, JSON.stringify(items));
+    } catch {}
+    renderSatchel();
+  }
+
+  function renderSatchel() {
+    const items = loadSatchel();
+    const qty = items.reduce((sum, i) => sum + i.qty, 0);
+    bagCountBadge.textContent = String(qty);
+    bagCountBadge.hidden = qty === 0;
+
+    if (items.length === 0) {
+      drawerBody.innerHTML = '<p style="opacity:0.75">Your retreat satchel is empty. Select a cohort to hold dates.</p>';
+      drawerTotal.textContent = 'JPY 0';
+      return;
+    }
+
+    let total = 0;
+    drawerBody.innerHTML = items.map((item) => {
+      total += item.price * item.qty;
+      return `
+        <div class="drawer-item">
+          <div>
+            <strong>${item.title}</strong>
+            <div style="font-size:12px;opacity:0.75">${item.season}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <button class="icon-btn" data-qty="${item.key}:-1" type="button" aria-label="Decrease guests">−</button>
+            <span style="font-family:var(--font-mono);font-variant-numeric:tabular-nums">${item.qty}</span>
+            <button class="icon-btn" data-qty="${item.key}:1" type="button" aria-label="Increase guests">+</button>
+          </div>
+        </div>`;
+    }).join('');
+    drawerTotal.textContent = `JPY ${total.toLocaleString('en-US')}`;
+
+    drawerBody.querySelectorAll('[data-qty]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const [k, delta] = btn.dataset.qty.split(':');
+        const next = loadSatchel()
+          .map((it) => it.key === k ? { ...it, qty: it.qty + Number(delta) } : it)
+          .filter((it) => it.qty > 0);
+        saveSatchel(next);
+      });
+    });
+  }
+
+  function openDrawer(trigger) {
+    lastTrigger = trigger;
+    drawerBackdrop.hidden = false;
+    satchelDrawer.hidden = false;
+    closeDrawerBtn.focus();
+  }
+
+  function closeDrawer() {
+    drawerBackdrop.hidden = true;
+    satchelDrawer.hidden = true;
+    lastTrigger?.focus();
+  }
+
+  addCohortBtn.addEventListener('click', () => {
+    const data = COHORTS[activeCohort];
+    const items = loadSatchel();
+    const existing = items.find((i) => i.key === activeCohort);
+    if (existing) existing.qty += 1;
+    else items.push({ key: activeCohort, title: data.title, season: data.season, price: data.price, qty: 1 });
+    saveSatchel(items);
+    satchelLive.textContent = `${data.title} held in satchel.`;
+  });
+
+  openBagBtn.addEventListener('click', () => openDrawer(openBagBtn));
+  closeDrawerBtn.addEventListener('click', closeDrawer);
+  drawerBackdrop.addEventListener('click', closeDrawer);
+  proceedInquiryBtn.addEventListener('click', () => {
+    closeDrawer();
+    document.getElementById('reserve').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // Detail & Search Modals
+  const modalBackdrop = document.getElementById('modalBackdrop');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalBody = document.getElementById('modalBody');
+  const closeModalBtn = document.getElementById('closeModalBtn');
+
+  function openModal(title, html, trigger) {
+    lastTrigger = trigger;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalBackdrop.hidden = false;
+    closeModalBtn.focus();
+  }
+
+  function closeModal() {
+    modalBackdrop.hidden = true;
+    lastTrigger?.focus();
+  }
+
+  document.getElementById('openDetailModal').addEventListener('click', (e) => {
+    openModal(
+      'Echizen Gold-Leaf Study',
+      '<p style="margin:14px 0 0;opacity:0.84">Hand-beaten gold leaf pressed onto 120 gsm kozo paper. Each guest folds one crane on the fourth afternoon of silence.</p><img src="assets/heron-fold-detail.jpg" alt="Close-up of golden origami paper folds" />',
+      e.currentTarget
+    );
+  });
+
+  document.getElementById('searchToggle').addEventListener('click', (e) => {
+    openModal(
+      'Sanctuary Index',
+      `<div class="search-list">
+        <a class="search-link" href="#silence"><span>01 / Seven-Day Cadence & Breath Pacer</span><span>→</span></a>
+        <a class="search-link" href="#sanctuary"><span>02 / Kyoto Sanctuary Ledger</span><span>→</span></a>
+        <a class="search-link" href="#reserve"><span>03 / Private Sitting Request</span><span>→</span></a>
+      </div>`,
+      e.currentTarget
+    );
+    modalBody.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeModal));
+  });
+
+  closeModalBtn.addEventListener('click', closeModal);
+  modalBackdrop.addEventListener('click', (e) => {
+    if (e.target === modalBackdrop) closeModal();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (!satchelDrawer.hidden) closeDrawer();
+      if (!modalBackdrop.hidden) closeModal();
+    }
+  });
+
+  // Form validation & draft persistence
+  const form = document.getElementById('retreatForm');
+  const formConfirm = document.getElementById('formConfirm');
+  const formError = document.getElementById('formError');
+  const guestName = document.getElementById('guestName');
+  const guestEmail = document.getElementById('guestEmail');
+  const guestCohort = document.getElementById('guestCohort');
+  const guestNotes = document.getElementById('guestNotes');
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_DRAFT) || '{}');
+    if (saved.name) guestName.value = saved.name;
+    if (saved.email) guestEmail.value = saved.email;
+    if (saved.cohort) guestCohort.value = saved.cohort;
+    if (saved.notes) guestNotes.value = saved.notes;
+  } catch {}
+
+  [guestName, guestEmail, guestCohort, guestNotes].forEach((el) => {
+    el.addEventListener('input', () => {
+      try {
+        localStorage.setItem(STORAGE_DRAFT, JSON.stringify({
+          name: guestName.value,
+          email: guestEmail.value,
+          cohort: guestCohort.value,
+          notes: guestNotes.value,
+        }));
+      } catch {}
+    });
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = guestName.value.trim();
+    const email = guestEmail.value.trim();
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      formError.textContent = 'Enter your name and a valid email address.';
+      formError.hidden = false;
+      return;
+    }
+    formError.hidden = true;
+    document.getElementById('confirmName').textContent = name;
+    document.getElementById('confirmDetails').textContent = `${guestCohort.value} · Confirmation copy queued for ${email}.`;
+    form.hidden = true;
+    formConfirm.hidden = false;
+  });
+
+  document.getElementById('printSlipBtn').addEventListener('click', () => window.print());
+  document.getElementById('resetFormBtn').addEventListener('click', () => {
+    form.reset();
+    formConfirm.hidden = true;
+    form.hidden = false;
+    try { localStorage.removeItem(STORAGE_DRAFT); } catch {}
+  });
+
+  // Scroll-spy & reveals
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+  document.querySelectorAll('.reveal').forEach((el) => revealObs.observe(el));
+
+  const navLinks = [...document.querySelectorAll('.main-nav a')];
+  const spyObs = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach((a) => a.classList.toggle('is-active', a.dataset.nav === id));
+      }
+    });
+  }, { rootMargin: '-35% 0px -55% 0px' });
+
+  ['top', 'silence', 'sanctuary', 'reserve', 'footer'].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) spyObs.observe(el);
+  });
+
+  renderSatchel();
 })();
