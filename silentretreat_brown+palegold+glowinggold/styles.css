@@ -895,3 +895,237 @@ textarea {
   text-align: center;
 }
 
+/* Drawer & Modal */
+.drawer-backdrop,
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(18, 10, 4, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+.satchel-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 70;
+  width: min(400px, 100vw);
+  background-color: var(--void);
+  border-left: 1px solid var(--hairline-light);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.drawer-head,
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.drawer-head h2,
+.modal-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding-block: 18px;
+}
+
+.drawer-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.drawer-foot {
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline-light);
+}
+
+.drawer-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.modal-backdrop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-card {
+  width: min(520px, 100%);
+  background-color: var(--void);
+  border: 1px solid var(--hairline-light);
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.modal-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 16px;
+  display: block;
+}
+
+.search-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.search-link {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border: 1px solid var(--hairline-light);
+  border-radius: 10px;
+  color: var(--pale-gold);
+  text-decoration: none;
+}
+
+.search-link:hover {
+  background-color: var(--glow-gold);
+  color: var(--ink);
+}
+
+/* Reveals */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 440ms var(--ease-out), transform 440ms var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (min-width: 901px) {
+  ::-webkit-scrollbar {
+    width: 16px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--void);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--brown);
+    border: 3px solid var(--void);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:active {
+    background: var(--glow-gold);
+  }
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .main-nav {
+    display: none;
+  }
+  .menu-btn {
+    display: inline-flex;
+  }
+  .hero {
+    height: auto;
+    min-height: 100dvh;
+  }
+  .hero-img {
+    object-position: 64% 38%;
+  }
+  .hero-stage {
+    flex-direction: column;
+    gap: 28px;
+    padding-top: 98px;
+    padding-bottom: 36px;
+  }
+  .hero-left {
+    gap: 28px;
+    padding-top: 4px;
+  }
+  .hero-title {
+    font-size: clamp(3rem, 13vw, 4.2rem);
+  }
+  .title-flourish {
+    left: 12%;
+    width: 96%;
+  }
+  .hero-rail {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+  }
+  .rail-index {
+    display: none;
+  }
+  .detail-thumb {
+    width: 78px;
+    height: 78px;
+  }
+  .silence-grid,
+  .reserve-grid,
+  .ritual-grid {
+    grid-template-columns: 1fr;
+  }
+  .spec-ledger {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .btn-interactive,
+  .ritual-card,
+  .hero-pill {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .hero-pill,
+  .btn-solid,
+  .btn-dark,
+  .ritual-card {
+    border: 1px solid ButtonText;
+  }
+}
+
+@media print {
+  .site-header,
+  .satchel-drawer,
+  .modal-backdrop,
+  .pacer-controls {
+    display: none !important;
+  }
+}
