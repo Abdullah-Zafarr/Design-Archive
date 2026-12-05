@@ -1,0 +1,222 @@
+:root {
+  --brown: #603E1E;
+  --brown-deep: #3E2613;
+  --void: #26160A;
+  --pale-gold: #F1D9A8;
+  --paper: #F6E9CE;
+  --glow-gold: #FFC34D;
+  --ink: #26160A;
+  --hairline-light: rgba(241, 217, 168, 0.24);
+  --hairline-dark: rgba(38, 22, 10, 0.16);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--void);
+  color: var(--pale-gold);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: var(--brown);
+  color: var(--pale-gold);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--glow-gold);
+  outline-offset: 3px;
+}
+
+.section-paper :focus-visible,
+.section-gold :focus-visible {
+  outline-color: var(--ink);
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 52px);
+}
+
+/* Header */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  transition: background-color 240ms var(--ease), border-color 240ms var(--ease);
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(38, 22, 10, 0.88);
+  backdrop-filter: blur(12px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+  border-bottom: 1px solid var(--hairline-light);
+  transition: height 240ms var(--ease);
+}
+
+.site-header.is-scrolled .header-inner {
+  height: 62px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: clamp(28px, 5vw, 68px);
+}
+
+.brand {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--pale-gold);
+  text-decoration: none;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3vw, 44px);
+}
+
+.main-nav a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 76px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: rgba(241, 217, 168, 0.72);
+  text-decoration: none;
+  transition: color 200ms var(--ease);
+}
+
+.site-header.is-scrolled .main-nav a {
+  height: 62px;
+}
+
+.main-nav a:hover,
+.main-nav a.is-active {
+  color: var(--pale-gold);
+}
+
+.main-nav a.is-active::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--pale-gold);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(241, 217, 168, 0.24);
+  border-radius: 50%;
+  background: rgba(38, 22, 10, 0.45);
+  color: var(--pale-gold);
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+  transition: background-color 200ms var(--ease), color 200ms var(--ease), border-color 200ms var(--ease);
+}
+
+.icon-btn:hover {
+  background-color: var(--glow-gold);
+  border-color: var(--glow-gold);
+  color: var(--ink);
+}
+
+.bag-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding-inline: 4px;
+  border-radius: 999px;
+  background-color: var(--glow-gold);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.bag-count[hidden] {
+  display: none;
+}
+
+.menu-btn {
+  display: none;
+}
+
+.mobile-drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px clamp(20px, 4vw, 52px) 24px;
+  background-color: rgba(38, 22, 10, 0.96);
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.mobile-drawer a {
+  color: var(--pale-gold);
+  text-decoration: none;
+  font-size: 16px;
+  padding-block: 6px;
+}
+
