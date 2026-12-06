@@ -198,3 +198,99 @@ select {
   padding-block: 6px;
 }
 
+/* Hero */
+.hero {
+  position: relative;
+  height: clamp(720px, 100dvh, 900px);
+  min-height: 720px;
+  background-color: var(--lime);
+  color: var(--ink);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 74px;
+}
+
+.hero-type-wrap {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding-top: clamp(4px, 1vh, 14px);
+}
+
+.hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(3.6rem, 11.4vw, 10.6rem);
+  line-height: 0.85;
+  letter-spacing: -0.015em;
+  color: #090A07;
+}
+
+.hero-title span {
+  display: block;
+}
+
+.hero-cutout-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.hero-cutout {
+  width: min(100vw, 1340px);
+  height: auto;
+  max-height: 79vh;
+  object-fit: contain;
+  object-position: center bottom;
+  display: block;
+}
+
+.confetti-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.confetti {
+  position: absolute;
+  display: block;
+  background-color: var(--pink);
+  border-radius: 2px;
+  opacity: 0.88;
+}
+
+.c1 { width: 32px; height: 14px; left: 7%; top: 44%; transform: rotate(-28deg); }
+.c2 { width: 22px; height: 10px; left: 16%; top: 58%; transform: rotate(19deg); }
+.c3 { width: 42px; height: 16px; left: 10%; bottom: 16%; transform: rotate(-42deg); filter: blur(1px); }
+.c4 { width: 28px; height: 12px; right: 14%; top: 42%; transform: rotate(-18deg); }
+.c5 { width: 46px; height: 18px; right: 4%; top: 61%; transform: rotate(-31deg); filter: blur(1.2px); }
+.c6 { width: 24px; height: 11px; right: 24%; bottom: 14%; transform: rotate(24deg); }
+
+.hero-footer {
+  position: relative;
+  z-index: 4;
+  margin-top: auto;
+  padding-bottom: 24px;
+}
+
+.hero-meta {
+  display: inline-block;
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: rgba(201, 239, 53, 0.92);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
