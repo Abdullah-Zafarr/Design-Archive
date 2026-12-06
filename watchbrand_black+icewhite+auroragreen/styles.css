@@ -376,3 +376,288 @@ select {
   color: rgba(232, 238, 242, 0.7);
 }
 
+/* Section 01: Ice White Bench */
+.section-ice {
+  background-color: var(--ice);
+  color: var(--ink);
+  padding-block: clamp(68px, 8vw, 108px);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.section-index {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #075933;
+}
+
+.section-index--aurora {
+  color: var(--aurora);
+}
+
+.section-index--ink {
+  color: var(--ink);
+}
+
+.section-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  line-height: 1.08;
+  max-width: 19ch;
+}
+
+.tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab-btn {
+  padding: 10px 18px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 200ms var(--ease), color 200ms var(--ease), border-color 200ms var(--ease);
+}
+
+.tab-btn.is-selected,
+.tab-btn:hover {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--ice);
+}
+
+.bench-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 28px;
+}
+
+.ref-card,
+.barrel-card {
+  border: 1px solid var(--hairline-dark);
+  border-radius: 20px;
+  padding: clamp(24px, 3vw, 36px);
+  background-color: rgba(255, 255, 255, 0.62);
+}
+
+.ref-top,
+.barrel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hairline-dark);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ref-card h3 {
+  margin: 18px 0 10px;
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.ref-card p {
+  margin: 0 0 24px;
+  color: rgba(0, 4, 18, 0.78);
+  max-width: 48ch;
+}
+
+.ref-specs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-block: 18px;
+  border-top: 1px solid var(--hairline-dark);
+  border-bottom: 1px solid var(--hairline-dark);
+  margin: 0 0 24px;
+}
+
+.ref-spec-item dt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(0, 4, 18, 0.65);
+  margin-bottom: 4px;
+}
+
+.ref-spec-item dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.ref-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.live-msg {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #075933;
+}
+
+.barrel-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.beat-rate {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(0, 4, 18, 0.7);
+}
+
+.torque-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.barrel-readout {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.readout-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(0, 4, 18, 0.65);
+}
+
+.readout-val {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.barrel-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Section 02: Manufacture Slab */
+.section-slate {
+  background-color: var(--slate);
+  color: var(--ice);
+  padding-block: clamp(68px, 8vw, 108px);
+}
+
+.calibre-ledger {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--hairline-light);
+  border-left: 1px solid var(--hairline-light);
+  margin: 0 0 36px;
+}
+
+.calibre-cell {
+  padding: 24px;
+  border-right: 1px solid var(--hairline-light);
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.calibre-cell dt {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(232, 238, 242, 0.7);
+  margin-bottom: 8px;
+}
+
+.calibre-cell dd {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 2.8vw, 2.5rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.calibre-cell dd.pop {
+  color: var(--aurora);
+}
+
+.craft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.craft-card {
+  border: 1px solid var(--hairline-light);
+  border-radius: 18px;
+  padding: 28px;
+  background-color: rgba(0, 4, 18, 0.45);
+  transition: background-color 220ms var(--ease), color 220ms var(--ease), border-color 220ms var(--ease);
+}
+
+.craft-card h3 {
+  margin: 14px 0 10px;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 500;
+  transition: transform 220ms var(--ease);
+}
+
+.craft-card p {
+  margin: 0 0 20px;
+  color: rgba(232, 238, 242, 0.8);
+}
+
+.card-num,
+.card-metric {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-metric.pop {
+  color: var(--aurora);
+}
+
+.fill-hover:hover,
+.fill-hover:focus-within {
+  background-color: var(--aurora);
+  border-color: var(--aurora);
+  color: var(--ink);
+}
+
+.fill-hover:hover h3,
+.fill-hover:focus-within h3 {
+  transform: translateX(4px);
+}
+
+.fill-hover:hover p,
+.fill-hover:focus-within p,
+.fill-hover:hover .pop,
+.fill-hover:focus-within .pop {
+  color: var(--ink);
+}
+
