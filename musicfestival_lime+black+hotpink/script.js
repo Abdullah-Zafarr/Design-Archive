@@ -154,4 +154,151 @@
     });
   });
 
+  // Ticket Bag Drawer
+  const openBagBtn = document.getElementById('openBagBtn');
+  const closeBagBtn = document.getElementById('closeBagBtn');
+  const drawerBackdrop = document.getElementById('drawerBackdrop');
+  const bagDrawer = document.getElementById('bagDrawer');
+  const bagBody = document.getElementById('bagBody');
+  const bagTotal = document.getElementById('bagTotal');
+  const bagCountBadge = document.getElementById('bagCountBadge');
+  let lastTrigger = null;
+
+  function loadBag() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_BAG) || '[]');
+    } catch {
+      return [];
+    }
+  }
+
+  function saveBag(items) {
+    try {
+      localStorage.setItem(STORAGE_BAG, JSON.stringify(items));
+    } catch {}
+    renderBag();
+  }
+
+  function renderBag() {
+    const items = loadBag();
+    const count = items.reduce((sum, i) => sum + i.qty, 0);
+    bagCountBadge.textContent = String(count);
+    bagCountBadge.hidden = count === 0;
+
+    if (items.length === 0) {
+      bagBody.innerHTML = '<p style="opacity:0.75">No festival passes in your bag yet.</p>';
+      bagTotal.textContent = 'EUR 0';
+      return;
+    }
+
+    let total = 0;
+    bagBody.innerHTML = items.map((item) => {
+      total += item.price * item.qty;
+      return `
+        <div class="drawer-item">
+          <div>
+            <strong>${item.title}</strong>
+            <div style="font-size:12px;opacity:0.75">EUR ${item.price}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <button class="icon-close" data-qty="${item.key}:-1" type="button" aria-label="Decrease quantity">−</button>
+            <span style="font-family:var(--font-mono);font-variant-numeric:tabular-nums">${item.qty}</span>
+            <button class="icon-close" data-qty="${item.key}:1" type="button" aria-label="Increase quantity">+</button>
+          </div>
+        </div>`;
+    }).join('');
+    bagTotal.textContent = `EUR ${total}`;
+
+    bagBody.querySelectorAll('[data-qty]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const [k, delta] = btn.dataset.qty.split(':');
+        const next = loadBag()
+          .map((it) => it.key === k ? { ...it, qty: it.qty + Number(delta) } : it)
+          .filter((it) => it.qty > 0);
+        saveBag(next);
+      });
+    });
+  }
+
+  function openBag(trigger) {
+    lastTrigger = trigger;
+    drawerBackdrop.hidden = false;
+    bagDrawer.hidden = false;
+    closeBagBtn.focus();
+  }
+
+  function closeBag() {
+    drawerBackdrop.hidden = true;
+    bagDrawer.hidden = true;
+    lastTrigger?.focus();
+  }
+
+  document.querySelectorAll('.btn-pass').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.dataset.pass;
+      const p = PASSES[key];
+      const items = loadBag();
+      const found = items.find((i) => i.key === key);
+      if (found) found.qty += 1;
+      else items.push({ key, title: p.title, price: p.price, qty: 1 });
+      saveBag(items);
+      openBag(btn);
+    });
+  });
+
+  openBagBtn.addEventListener('click', () => openBag(openBagBtn));
+  closeBagBtn.addEventListener('click', closeBag);
+  drawerBackdrop.addEventListener('click', closeBag);
+  document.getElementById('checkoutBtn').addEventListener('click', () => {
+    closeBag();
+    document.getElementById('drop').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !bagDrawer.hidden) closeBag();
+  });
+
+  // Form
+  const dropForm = document.getElementById('dropForm');
+  const dropConfirm = document.getElementById('dropConfirm');
+  const dropError = document.getElementById('dropError');
+
+  dropForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('crewName').value.trim();
+    const email = document.getElementById('crewEmail').value.trim();
+    const tier = document.getElementById('crewTier').value;
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      dropError.textContent = 'Enter a crew name and valid email address.';
+      dropError.hidden = false;
+      return;
+    }
+    dropError.hidden = true;
+    document.getElementById('dropConfirmName').textContent = name;
+    document.getElementById('dropConfirmMeta').textContent = `${tier} · Early access dispatch sent to ${email}.`;
+    dropForm.hidden = true;
+    dropConfirm.hidden = false;
+  });
+
+  document.getElementById('dropResetBtn').addEventListener('click', () => {
+    dropForm.reset();
+    dropConfirm.hidden = true;
+    dropForm.hidden = false;
+  });
+
+  // Scroll reveals
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+  document.querySelectorAll('.reveal').forEach((el) => obs.observe(el));
+
+  renderLineup();
+  updatePlannerSummary();
+  renderBag();
 })();
