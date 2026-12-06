@@ -173,4 +173,199 @@
     });
   });
 
+  // Barrel Power Reserve Bench
+  let reserve = 72;
+  const reserveHoursEl = document.getElementById('reserveHours');
+  const amplitudeDegEl = document.getElementById('amplitudeDeg');
+  const torqueDot = document.getElementById('torqueDot');
+
+  function renderBarrel() {
+    reserveHoursEl.textContent = `${reserve} h`;
+    const amp = Math.round(235 + (reserve / 72) * 63);
+    amplitudeDegEl.textContent = `${amp}°`;
+    const x = 20 + ((72 - reserve) / 72) * 240;
+    const t = (72 - reserve) / 72;
+    const y = 82 - Math.sin((1 - t * 0.72) * Math.PI * 0.5) * 44;
+    torqueDot.setAttribute('cx', String(Math.round(x)));
+    torqueDot.setAttribute('cy', String(Math.round(y)));
+  }
+
+  document.getElementById('windBtn').addEventListener('click', () => {
+    reserve = Math.min(72, reserve + 12);
+    renderBarrel();
+  });
+  document.getElementById('runDownBtn').addEventListener('click', () => {
+    reserve = Math.max(0, reserve - 12);
+    renderBarrel();
+  });
+  renderBarrel();
+
+  // Persistent Dossier Drawer
+  const openDossierBtn = document.getElementById('openDossierBtn');
+  const closeDossierBtn = document.getElementById('closeDossierBtn');
+  const drawerBackdrop = document.getElementById('drawerBackdrop');
+  const dossierDrawer = document.getElementById('dossierDrawer');
+  const dossierBody = document.getElementById('dossierBody');
+  const dossierTotal = document.getElementById('dossierTotal');
+  const dossierCountBadge = document.getElementById('dossierCountBadge');
+  let lastTrigger = null;
+
+  function loadDossier() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_DOSSIER) || '[]');
+    } catch {
+      return [];
+    }
+  }
+
+  function saveDossier(items) {
+    try {
+      localStorage.setItem(STORAGE_DOSSIER, JSON.stringify(items));
+    } catch {}
+    renderDossier();
+  }
+
+  function renderDossier() {
+    const items = loadDossier();
+    const count = items.reduce((s, i) => s + i.qty, 0);
+    dossierCountBadge.textContent = String(count);
+    dossierCountBadge.hidden = count === 0;
+
+    if (items.length === 0) {
+      dossierBody.innerHTML = '<p style="opacity:0.75">No references saved in your allocation dossier yet.</p>';
+      dossierTotal.textContent = 'CHF 0';
+      return;
+    }
+
+    let total = 0;
+    dossierBody.innerHTML = items.map((item) => {
+      total += item.price * item.qty;
+      return `
+        <div class="drawer-item">
+          <div>
+            <strong>${item.name}</strong>
+            <div style="font-size:12px;opacity:0.75">Ref. ${item.key} · CHF ${item.price.toLocaleString('en-US')}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <button class="icon-close" data-qty="${item.key}:-1" type="button" aria-label="Remove one">−</button>
+            <span style="font-family:var(--font-mono);font-variant-numeric:tabular-nums">${item.qty}</span>
+            <button class="icon-close" data-qty="${item.key}:1" type="button" aria-label="Add one">+</button>
+          </div>
+        </div>`;
+    }).join('');
+    dossierTotal.textContent = `CHF ${total.toLocaleString('en-US')}`;
+
+    dossierBody.querySelectorAll('[data-qty]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const [k, delta] = btn.dataset.qty.split(':');
+        const next = loadDossier()
+          .map((it) => it.key === k ? { ...it, qty: it.qty + Number(delta) } : it)
+          .filter((it) => it.qty > 0);
+        saveDossier(next);
+      });
+    });
+  }
+
+  function openDossier(trigger) {
+    lastTrigger = trigger;
+    drawerBackdrop.hidden = false;
+    dossierDrawer.hidden = false;
+    closeDossierBtn.focus();
+  }
+
+  function closeDossier() {
+    drawerBackdrop.hidden = true;
+    dossierDrawer.hidden = true;
+    lastTrigger?.focus();
+  }
+
+  document.getElementById('addDossierBtn').addEventListener('click', () => {
+    const r = REFS[activeRef];
+    const items = loadDossier();
+    const found = items.find((i) => i.key === activeRef);
+    if (found) found.qty += 1;
+    else items.push({ key: activeRef, name: r.name, price: r.price, qty: 1 });
+    saveDossier(items);
+    dossierLive.textContent = `${r.name} saved to dossier.`;
+  });
+
+  openDossierBtn.addEventListener('click', () => openDossier(openDossierBtn));
+  closeDossierBtn.addEventListener('click', closeDossier);
+  drawerBackdrop.addEventListener('click', closeDossier);
+  document.getElementById('goToAllocBtn').addEventListener('click', () => {
+    closeDossier();
+    document.getElementById('allocation').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !dossierDrawer.hidden) closeDossier();
+  });
+
+  // Form validation & draft persistence
+  const allocForm = document.getElementById('allocForm');
+  const allocConfirm = document.getElementById('allocConfirm');
+  const allocError = document.getElementById('allocError');
+  const clientName = document.getElementById('clientName');
+  const clientEmail = document.getElementById('clientEmail');
+  const clientRef = document.getElementById('clientRef');
+  const clientSalon = document.getElementById('clientSalon');
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_DRAFT) || '{}');
+    if (saved.name) clientName.value = saved.name;
+    if (saved.email) clientEmail.value = saved.email;
+    if (saved.ref) clientRef.value = saved.ref;
+    if (saved.salon) clientSalon.value = saved.salon;
+  } catch {}
+
+  [clientName, clientEmail, clientRef, clientSalon].forEach((el) => {
+    el.addEventListener('input', () => {
+      try {
+        localStorage.setItem(STORAGE_DRAFT, JSON.stringify({
+          name: clientName.value,
+          email: clientEmail.value,
+          ref: clientRef.value,
+          salon: clientSalon.value,
+        }));
+      } catch {}
+    });
+  });
+
+  allocForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = clientName.value.trim();
+    const email = clientEmail.value.trim();
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      allocError.textContent = 'Enter your name and a valid email address.';
+      allocError.hidden = false;
+      return;
+    }
+    allocError.hidden = true;
+    document.getElementById('confirmClient').textContent = name;
+    document.getElementById('confirmMeta').textContent = `${clientRef.value} · ${clientSalon.value} salon · Copy sent to ${email}.`;
+    allocForm.hidden = true;
+    allocConfirm.hidden = false;
+  });
+
+  document.getElementById('printDossierBtn').addEventListener('click', () => window.print());
+  document.getElementById('resetAllocBtn').addEventListener('click', () => {
+    allocForm.reset();
+    allocConfirm.hidden = true;
+    allocForm.hidden = false;
+    try { localStorage.removeItem(STORAGE_DRAFT); } catch {}
+  });
+
+  // Scroll reveals
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+  document.querySelectorAll('.reveal').forEach((el) => obs.observe(el));
+
+  renderDossier();
 })();
