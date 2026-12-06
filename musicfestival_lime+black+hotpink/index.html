@@ -187,7 +187,74 @@
       </div>
     </section>
 
+    <section class="section-pink" id="drop">
+      <div class="wrap drop-grid">
+        <div class="drop-copy reveal">
+          <p class="section-index section-index--ink">03 / GROUP & EARLY ENTRY</p>
+          <h2>Lock early shuttle slots and crew passes.</h2>
+          <p>Register your crew email for gate transfer codes and late-night Tagus shuttle windows.</p>
+        </div>
 
+        <div class="drop-form-wrap reveal">
+          <form id="dropForm" novalidate>
+            <div class="form-row">
+              <label for="crewName">Crew lead name</label>
+              <input id="crewName" type="text" placeholder="Mateus Silva" required />
+            </div>
+            <div class="form-row">
+              <label for="crewEmail">Email address</label>
+              <input id="crewEmail" type="email" placeholder="crew@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="crewTier">Preferred wristband</label>
+              <select id="crewTier">
+                <option value="Weekend + Camp">Weekend + Camp (EUR 249)</option>
+                <option value="3-Day Weekend">3-Day Weekend (EUR 189)</option>
+                <option value="Single Day">Single Day (EUR 79)</option>
+              </select>
+            </div>
+            <p class="form-error" id="dropError" role="alert" hidden></p>
+            <button class="btn-ink btn-interactive" type="submit">Claim early access code</button>
+          </form>
+
+          <div class="drop-confirm" id="dropConfirm" hidden>
+            <p class="section-index section-index--ink">CODE ISSUED</p>
+            <h3>Pass code queued for <span id="dropConfirmName"></span>.</h3>
+            <p id="dropConfirmMeta"></p>
+            <button class="btn-ink btn-interactive" id="dropResetBtn" type="button">Register another crew</button>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <p>Parque Tejo, Lisbon · tickets@loudhouse-lisbon.example</p>
+        <p>18–20 July 2026 · Gates 14:00–03:00</p>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">LOUDHOUSE</p>
+    </div>
+  </footer>
+
+  <!-- Ticket Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+    <div class="drawer-head">
+      <h2 id="bagTitle">Ticket Bag</h2>
+      <button class="icon-close" id="closeBagBtn" type="button" aria-label="Close ticket bag">×</button>
+    </div>
+    <div class="drawer-body" id="bagBody"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total">
+        <span>Total</span>
+        <strong id="bagTotal">EUR 0</strong>
+      </div>
+      <button class="btn-lime btn-interactive" id="checkoutBtn" type="button">Continue to crew drop</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
 </body>
 </html>
