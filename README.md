@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 73 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 76 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Visual Showcase
 
@@ -1097,6 +1097,51 @@ Obsidian `#070506` · Warm Gold `#F2D27A` · Crimson Red `#E33339` · [Open desi
 
 </details>
 
+
+### 74. Hush — Still Waters
+Brown `#603E1E` · Pale Gold `#F1D9A8` · Glowing Gold `#FFC34D` · [Open design folder](./silentretreat_brown+palegold+glowinggold/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./silentretreat_brown+palegold+glowinggold/screenshots/hero-desktop.webp" width="560" alt="Hush Still Waters desktop hero" /> | <img src="./silentretreat_brown+palegold+glowinggold/screenshots/hero-mobile.webp" width="165" alt="Hush Still Waters mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Hush Still Waters full desktop](./silentretreat_brown+palegold+glowinggold/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 75. LOUDHOUSE — Three Days Louder
+Lime `#C9EF35` · Black `#111111` · Hot Pink `#FF2E93` · [Open design folder](./musicfestival_lime+black+hotpink/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./musicfestival_lime+black+hotpink/screenshots/hero-desktop.webp" width="560" alt="LOUDHOUSE Three Days Louder desktop hero" /> | <img src="./musicfestival_lime+black+hotpink/screenshots/hero-mobile.webp" width="165" alt="LOUDHOUSE Three Days Louder mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![LOUDHOUSE Three Days Louder full desktop](./musicfestival_lime+black+hotpink/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 76. POLARIS — Northern Time
+Black `#000412` · Ice White `#E8EEF2` · Aurora Green `#2BF08A` · [Open design folder](./watchbrand_black+icewhite+auroragreen/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./watchbrand_black+icewhite+auroragreen/screenshots/hero-desktop.webp" width="560" alt="POLARIS Northern Time desktop hero" /> | <img src="./watchbrand_black+icewhite+auroragreen/screenshots/hero-mobile.webp" width="165" alt="POLARIS Northern Time mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![POLARIS Northern Time full desktop](./watchbrand_black+icewhite+auroragreen/screenshots/full-desktop.webp)
+
+</details>
+
 ---
 
 ## Flagship Index (`main` branch)
@@ -1178,6 +1223,9 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 71 | **Ventura** Strategy Firm | Void Black, Crisp White, Chromatic Spectrum | [strategyfirm_voidblack+white+chromaticspectrum](./strategyfirm_voidblack+white+chromaticspectrum/README.md) |
 | 72 | **SIDE A SOCIETY** Vinyl Club | Dusty Purple, Charcoal, Gold | [vinylclub_dustypurple+charcoal+gold](./vinylclub_dustypurple+charcoal+gold/README.md) |
 | 73 | **FROMZER(O)** Interactive Web Studio | Obsidian, Warm Gold, Crimson Red | [webstudio_obsidian+warmgold+crimsonred](./webstudio_obsidian+warmgold+crimsonred/README.md) |
+| 74 | **Hush** Still Waters | Brown, Pale Gold, Glowing Gold | [silentretreat_brown+palegold+glowinggold](./silentretreat_brown+palegold+glowinggold/README.md) |
+| 75 | **LOUDHOUSE** Three Days Louder | Lime, Black, Hot Pink | [musicfestival_lime+black+hotpink](./musicfestival_lime+black+hotpink/README.md) |
+| 76 | **POLARIS** Northern Time | Black, Ice White, Aurora Green | [watchbrand_black+icewhite+auroragreen](./watchbrand_black+icewhite+auroragreen/README.md) |
 
 ---
 
