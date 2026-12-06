@@ -95,6 +95,134 @@
       </div>
     </section>
 
+    <section class="section-ice" id="references">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-index">01 / HOROLOGY BENCH</p>
+            <h2>Calibre P-01 and the Aurora Dial family.</h2>
+          </div>
+          <div class="tablist" role="tablist" aria-label="Reference selection">
+            <button class="tab-btn is-selected" role="tab" aria-selected="true" data-ref="41-01" type="button">Ref. 41-01 Aurora</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-ref="41-02" type="button">Ref. 41-02 Polar Night</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-ref="39-04" type="button">Ref. 39-04 Glacier</button>
+          </div>
+        </div>
+
+        <div class="bench-grid">
+          <div class="ref-card reveal">
+            <div class="ref-top">
+              <span class="ref-code" id="refCode">REF. 41-01 · BIEL</span>
+              <span class="ref-price" id="refPrice">CHF 12,400</span>
+            </div>
+            <h3 id="refName">Aurora Wave Steel</h3>
+            <p id="refDesc">Hand-applied emerald luminous ribbon embedded beneath mirror-black lacquer inside a 904L brushed steel case.</p>
+
+            <dl class="ref-specs">
+              <div class="ref-spec-item">
+                <dt>Case Diameter</dt>
+                <dd id="refCase">41.0 × 9.4 mm</dd>
+              </div>
+              <div class="ref-spec-item">
+                <dt>Crystal</dt>
+                <dd id="refCrystal">Box Sapphire AR</dd>
+              </div>
+              <div class="ref-spec-item">
+                <dt>Water Resistance</dt>
+                <dd id="refWater">100 m / 10 ATM</dd>
+              </div>
+            </dl>
+
+            <div class="ref-actions">
+              <button class="btn-dark btn-interactive" id="addDossierBtn" type="button">Add reference to dossier</button>
+              <span class="live-msg" id="dossierLive" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="barrel-card reveal">
+            <div class="barrel-head">
+              <span class="section-index">BARREL TORQUE BENCH</span>
+              <span class="beat-rate">28,800 vph · 4 Hz</span>
+            </div>
+
+            <div class="barrel-visual">
+              <svg viewBox="0 0 280 120" class="torque-svg" aria-hidden="true">
+                <line x1="20" y1="96" x2="260" y2="96" stroke="rgba(0,4,18,0.18)" stroke-width="1" />
+                <path id="torquePath" d="M20 82 Q 95 26, 190 36 T 260 44" stroke="#000412" stroke-width="2.5" fill="none" />
+                <circle id="torqueDot" cx="20" cy="82" r="5.5" fill="#2BF08A" stroke="#000412" stroke-width="1.5" />
+              </svg>
+              <div class="barrel-readout">
+                <div>
+                  <span class="readout-label">Reserve</span>
+                  <strong class="readout-val" id="reserveHours">72 h</strong>
+                </div>
+                <div>
+                  <span class="readout-label">Amplitude</span>
+                  <strong class="readout-val" id="amplitudeDeg">298°</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="barrel-controls">
+              <button class="btn-outline btn-interactive" id="windBtn" type="button">Wind crown +12 h</button>
+              <button class="btn-outline btn-interactive" id="runDownBtn" type="button">Step down −12 h</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-slate" id="manufacture">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-index section-index--aurora">02 / BIEL MANUFACTURE</p>
+            <h2>Regulated across six positions before leaving Switzerland.</h2>
+          </div>
+        </div>
+
+        <dl class="calibre-ledger reveal">
+          <div class="calibre-cell">
+            <dt>Calibre</dt>
+            <dd class="pop">P-01</dd>
+          </div>
+          <div class="calibre-cell">
+            <dt>Twin Barrel Reserve</dt>
+            <dd>72 Hours</dd>
+          </div>
+          <div class="calibre-cell">
+            <dt>Balance Frequency</dt>
+            <dd>28,800 vph</dd>
+          </div>
+          <div class="calibre-cell">
+            <dt>Daily Tolerance</dt>
+            <dd>±1.5 s/d</dd>
+          </div>
+        </dl>
+
+        <div class="craft-grid">
+          <article class="craft-card fill-hover reveal" tabindex="0">
+            <span class="card-num">01</span>
+            <h3>Lacquer & Glow</h3>
+            <p>Seven cured coats of deep obsidian lacquer ground flat before setting the aurora ribbon.</p>
+            <span class="card-metric pop">Ra 0.04 µm Polish</span>
+          </article>
+          <article class="craft-card fill-hover reveal" tabindex="0">
+            <span class="card-num">02</span>
+            <h3>904L Steel Links</h3>
+            <p>Each solid bracelet link is satin-brushed along a 12-degree grain with diamond-beveled chamfers.</p>
+            <span class="card-metric pop">31 Hand Finishes</span>
+          </article>
+          <article class="craft-card fill-hover reveal" tabindex="0">
+            <span class="card-num">03</span>
+            <h3>Free-Sprung Balance</h3>
+            <p>Four white-gold inertia weights regulate timing stability across cold northern temperatures.</p>
+            <span class="card-metric pop">−10 °C to +45 °C</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
 
   </main>
 </body>
