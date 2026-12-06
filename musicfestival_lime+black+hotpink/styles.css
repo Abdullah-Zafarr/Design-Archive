@@ -294,3 +294,274 @@ select {
   color: var(--ink);
 }
 
+/* Section 01: Black Timetable */
+.section-black {
+  background-color: var(--black);
+  color: var(--paper);
+  padding-block: clamp(68px, 8vw, 108px);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.section-index {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--lime);
+}
+
+.section-index--dark,
+.section-index--ink {
+  color: var(--ink);
+}
+
+.section-head h2 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.3vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  max-width: 19ch;
+}
+
+.filter-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.tablist,
+.stage-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab-btn,
+.stage-btn {
+  padding: 9px 16px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.tab-btn.is-selected,
+.tab-btn:hover {
+  background-color: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
+}
+
+.stage-btn.is-selected,
+.stage-btn:hover {
+  background-color: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.planner-status {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 14px;
+  background-color: var(--black-slab);
+  margin-bottom: 24px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.clash-alert {
+  color: var(--pink);
+}
+
+.lineup-ledger {
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.act-row {
+  display: grid;
+  grid-template-columns: 120px 1.3fr 1fr 140px;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 16px;
+  border-bottom: 1px solid var(--hairline-dark);
+  transition: background-color 200ms var(--ease), color 200ms var(--ease);
+}
+
+.act-time {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--lime);
+  font-variant-numeric: tabular-nums;
+}
+
+.act-name {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.act-stage {
+  font-size: 14px;
+  color: rgba(247, 247, 240, 0.72);
+}
+
+.save-set-btn {
+  justify-self: end;
+  padding: 8px 16px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-set-btn.is-saved {
+  background-color: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.fill-hover:hover,
+.fill-hover:focus-within {
+  background-color: var(--lime);
+  color: var(--ink);
+}
+
+.fill-hover:hover .act-time,
+.fill-hover:hover .act-stage,
+.fill-hover:hover .pop,
+.fill-hover:focus-within .pop {
+  color: var(--ink);
+}
+
+.fill-hover:hover .save-set-btn:not(.is-saved) {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* Section 02: Paper Passes */
+.section-paper {
+  background-color: var(--paper);
+  color: var(--ink);
+  padding-block: clamp(68px, 8vw, 108px);
+}
+
+.fest-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--hairline-light);
+  border-left: 1px solid var(--hairline-light);
+  margin: 0 0 36px;
+}
+
+.stat-cell {
+  padding: 22px;
+  border-right: 1px solid var(--hairline-light);
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.stat-cell dt {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(17, 17, 17, 0.68);
+  margin-bottom: 8px;
+}
+
+.stat-cell dd {
+  margin: 0;
+  font-size: clamp(1.8rem, 2.7vw, 2.4rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-cell dd.pop {
+  color: #111111;
+  background-color: var(--lime);
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 8px;
+}
+
+.pass-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.pass-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px;
+  border: 1px solid var(--hairline-light);
+  border-radius: 18px;
+  background-color: #FFFFFF;
+  transition: background-color 200ms var(--ease), color 200ms var(--ease);
+}
+
+.pass-code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(17, 17, 17, 0.65);
+}
+
+.pass-card h3 {
+  margin: 12px 0 10px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.pass-card p {
+  margin: 0;
+  color: rgba(17, 17, 17, 0.78);
+}
+
+.pass-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 18px;
+  border-top: 1px solid var(--hairline-light);
+}
+
+.pass-price {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-pass {
+  padding: 10px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background-color: var(--ink);
+  color: var(--lime);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
