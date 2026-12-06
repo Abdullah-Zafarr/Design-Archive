@@ -88,6 +88,105 @@
       </div>
     </section>
 
+    <section class="section-black" id="lineup">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-index">01 / CLASH-FREE TIMETABLE</p>
+            <h2>Bookmark sets across three riverside stages.</h2>
+          </div>
+          <div class="filter-bar">
+            <div class="tablist" role="tablist" aria-label="Festival day filter">
+              <button class="tab-btn is-selected" role="tab" aria-selected="true" data-day="fri" type="button">FRI 18 JUL</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-day="sat" type="button">SAT 19 JUL</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-day="sun" type="button">SUN 20 JUL</button>
+            </div>
+            <div class="stage-pills" role="group" aria-label="Stage filter">
+              <button class="stage-btn is-selected" data-stage="all" type="button">All stages</button>
+              <button class="stage-btn" data-stage="Main Bowl" type="button">Main Bowl</button>
+              <button class="stage-btn" data-stage="Warehouse 04" type="button">Warehouse 04</button>
+              <button class="stage-btn" data-stage="River Deck" type="button">River Deck</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="planner-status" aria-live="polite" id="plannerStatus">
+          <span id="savedCountLabel">0 sets saved to your weekend plan</span>
+          <span id="clashWarning" class="clash-alert" hidden></span>
+        </div>
+
+        <div class="lineup-ledger" id="lineupLedger"></div>
+      </div>
+    </section>
+
+    <section class="section-paper" id="passes">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-index section-index--dark">02 / PASSES & RIVERSIDE CAMPING</p>
+            <h2>Tagus riverfront tents and three nights of sound.</h2>
+          </div>
+        </div>
+
+        <dl class="fest-stats reveal">
+          <div class="stat-cell">
+            <dt>Duration</dt>
+            <dd class="pop">3 Days</dd>
+          </div>
+          <div class="stat-cell">
+            <dt>Confirmed Artists</dt>
+            <dd>42 Acts</dd>
+          </div>
+          <div class="stat-cell">
+            <dt>Sound Systems</dt>
+            <dd>3 Stages</dd>
+          </div>
+          <div class="stat-cell">
+            <dt>Lisbon Site</dt>
+            <dd>Parque Tejo</dd>
+          </div>
+        </dl>
+
+        <div class="pass-grid">
+          <article class="pass-card fill-hover reveal">
+            <div>
+              <span class="pass-code">TIER 01</span>
+              <h3>Single Day</h3>
+              <p>Full access to any one festival day from gates open at 14:00 until 03:00.</p>
+            </div>
+            <div class="pass-foot">
+              <span class="pass-price pop">EUR 79</span>
+              <button class="btn-pass btn-interactive" data-pass="single" type="button">Add pass</button>
+            </div>
+          </article>
+
+          <article class="pass-card fill-hover reveal">
+            <div>
+              <span class="pass-code">TIER 02</span>
+              <h3>3-Day Weekend</h3>
+              <p>Wristband covering Friday through Sunday across Main Bowl, Warehouse 04, and River Deck.</p>
+            </div>
+            <div class="pass-foot">
+              <span class="pass-price pop">EUR 189</span>
+              <button class="btn-pass btn-interactive" data-pass="weekend" type="button">Add pass</button>
+            </div>
+          </article>
+
+          <article class="pass-card fill-hover reveal">
+            <div>
+              <span class="pass-code">TIER 03</span>
+              <h3>Weekend + Camp</h3>
+              <p>Three-day wristband plus shaded riverside pitch, hot showers, and 24-hour locker access.</p>
+            </div>
+            <div class="pass-foot">
+              <span class="pass-price pop">EUR 249</span>
+              <button class="btn-pass btn-interactive" data-pass="camp" type="button">Add pass</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
 
   </main>
 </body>
