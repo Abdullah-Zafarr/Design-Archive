@@ -223,7 +223,86 @@
       </div>
     </section>
 
+    <section class="section-aurora" id="allocation">
+      <div class="wrap alloc-grid">
+        <div class="alloc-copy reveal">
+          <p class="section-index section-index--ink">03 / SALON ALLOCATION</p>
+          <h2>Arrange a private viewing in Biel, Zurich, or Tokyo.</h2>
+          <p>Specify your preferred reference and city salon. Our watchmaker prepares the piece in advance.</p>
+        </div>
 
+        <div class="alloc-form-wrap reveal">
+          <form id="allocForm" novalidate>
+            <div class="form-row">
+              <label for="clientName">Collector name</label>
+              <input id="clientName" type="text" placeholder="Lukas Meyer" required />
+            </div>
+            <div class="form-row">
+              <label for="clientEmail">Email address</label>
+              <input id="clientEmail" type="email" placeholder="collector@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="clientRef">Reference</label>
+              <select id="clientRef">
+                <option value="Ref. 41-01 Aurora Wave">Ref. 41-01 Aurora Wave (CHF 12,400)</option>
+                <option value="Ref. 41-02 Polar Night">Ref. 41-02 Polar Night (CHF 13,100)</option>
+                <option value="Ref. 39-04 Glacier Steel">Ref. 39-04 Glacier Steel (CHF 11,800)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="clientSalon">Salon</label>
+              <select id="clientSalon">
+                <option value="Biel/Bienne">Biel/Bienne Atelier</option>
+                <option value="Zurich">Zurich Bahnhofstrasse</option>
+                <option value="Geneva">Geneva Rue du Rhône</option>
+                <option value="Tokyo">Tokyo Ginza</option>
+              </select>
+            </div>
+            <p class="form-error" id="allocError" role="alert" hidden></p>
+            <button class="btn-dark btn-interactive" type="submit">Request private viewing</button>
+          </form>
+
+          <div class="alloc-confirm" id="allocConfirm" hidden>
+            <p class="section-index section-index--ink">VIEWING CONFIRMED</p>
+            <h3>Appointment logged for <span id="confirmClient"></span>.</h3>
+            <p id="confirmMeta"></p>
+            <div class="confirm-actions">
+              <button class="btn-outline btn-interactive" id="printDossierBtn" type="button">Print dossier</button>
+              <button class="btn-dark btn-interactive" id="resetAllocBtn" type="button">New request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <p>Seevorstadt, Biel/Bienne · atelier@polaris-biel.example</p>
+        <p>Calibre P-01 · 72-Hour Reserve · Swiss Mechanical</p>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">POLARIS</p>
+    </div>
+  </footer>
+
+  <!-- Allocation Dossier Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="dossier-drawer" id="dossierDrawer" role="dialog" aria-modal="true" aria-labelledby="dossierTitle" hidden>
+    <div class="drawer-head">
+      <h2 id="dossierTitle">Allocation Dossier</h2>
+      <button class="icon-close" id="closeDossierBtn" type="button" aria-label="Close dossier">×</button>
+    </div>
+    <div class="drawer-body" id="dossierBody"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total">
+        <span>Total valuation</span>
+        <strong id="dossierTotal">CHF 0</strong>
+      </div>
+      <button class="btn-aurora btn-interactive" id="goToAllocBtn" type="button">Proceed to salon request</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
 </body>
 </html>
