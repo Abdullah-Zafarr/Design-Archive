@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#C9EF35" />
+  <title>LOUDHOUSE — Three Days Louder | Lisbon Music Festival</title>
+  <meta name="description" content="Three days of live electronic, post-punk, and brass bands at Parque Tejo, Lisbon, 18–20 July." />
+  <meta property="og:title" content="LOUDHOUSE — Three Days Louder" />
+  <meta property="og:description" content="Music Festival · 18–20 July · Parque Tejo, Lisbon." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicEvent",
+      "name": "LOUDHOUSE — Three Days Louder",
+      "startDate": "2026-07-18",
+      "endDate": "2026-07-20",
+      "location": {
+        "@type": "Place",
+        "name": "Parque Tejo",
+        "address": "Lisbon, Portugal"
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <a href="#top" class="brand">LOUDHOUSE</a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#lineup">LINE-UP</a>
+        <a href="#passes">TICKETS</a>
+        <a href="#passes">CAMPING</a>
+      </nav>
+      <div class="header-actions">
+        <button class="pill-cta btn-interactive" id="openBagBtn" type="button">
+          <span>BUY TICKETS</span>
+          <span class="bag-count" id="bagCountBadge" hidden>0</span>
+          <svg width="13" height="11" viewBox="0 0 13 11" fill="none" aria-hidden="true">
+            <path d="M1 5.5H11.5M11.5 5.5L7.5 1.5M11.5 5.5L7.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button class="menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+            <line x1="0" y1="2" x2="20" y2="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <line x1="0" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <line x1="0" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#lineup">Line-Up</a>
+      <a href="#passes">Tickets & Camping</a>
+      <a href="#drop">Early Access</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-type-wrap wrap">
+        <h1 class="hero-title">
+          <span>THREE DAYS</span>
+          <span>LOUDER</span>
+        </h1>
+      </div>
+
+      <div class="hero-cutout-wrap" aria-hidden="true">
+        <img src="assets/crowdsurfer-cutout.png" alt="Laughing festival goer crowd-surfing above raised hands with hot pink confetti" class="hero-cutout" />
+      </div>
+
+      <div class="confetti-layer" aria-hidden="true">
+        <span class="confetti c1"></span>
+        <span class="confetti c2"></span>
+        <span class="confetti c3"></span>
+        <span class="confetti c4"></span>
+        <span class="confetti c5"></span>
+        <span class="confetti c6"></span>
+      </div>
+
+      <div class="hero-footer wrap">
+        <p class="hero-meta">MUSIC FESTIVAL • 18–20 JULY • LISBON</p>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+</html>
