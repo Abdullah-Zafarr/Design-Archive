@@ -133,5 +133,145 @@
   const printPassBtn = document.getElementById("printPassBtn");
   const resetBookingBtn = document.getElementById("resetBookingBtn");
 
+  // Telemetry math for torque (Nm) and acoustic dB across 0..200 km/h
+  function computeTorqueNm(model, speed) {
+    const t = speed / 200;
+    // Flat axial-flux plateau up to ~110 km/h, then smooth power-limited taper
+    const plateau = speed <= 110 ? 1 : 1 - Math.pow((speed - 110) / 90, 1.55) * 0.34;
+    const launchBoost = 0.94 + Math.min(speed / 35, 1) * 0.06 - t * 0.02;
+    return model.baseTorque * plateau * launchBoost;
+  }
+
+  function computeAcousticDb(model, speed) {
+    const t = speed / 200;
+    const baseAmbient = 31.8;
+    const span = model.noiseCeiling - baseAmbient;
+    return baseAmbient + span * Math.pow(t, 0.88);
+  }
+
+  function mapX(speed) {
+    return CHART.xMin + (speed / 200) * (CHART.xMax - CHART.xMin);
+  }
+
+  function mapTorqueY(torqueNm) {
+    const normalized = Math.max(0, Math.min(1, (torqueNm - 110) / 160));
+    return CHART.yBottom - normalized * (CHART.yBottom - CHART.yTop);
+  }
+
+  function mapNoiseY(db) {
+    const normalized = Math.max(0, Math.min(1, (db - 28) / 48));
+    return CHART.yBottom - normalized * (CHART.yBottom - CHART.yTop);
+  }
+
+  function renderTelemetry() {
+    const model = MODELS[activeModelKey];
+    const torquePts = [];
+    const noisePts = [];
+
+    for (let s = 0; s <= 200; s += 10) {
+      const x = mapX(s).toFixed(1);
+      const ty = mapTorqueY(computeTorqueNm(model, s)).toFixed(1);
+      const ny = mapNoiseY(computeAcousticDb(model, s)).toFixed(1);
+      torquePts.push((s === 0 ? "M" : "L") + x + " " + ty);
+      noisePts.push((s === 0 ? "M" : "L") + x + " " + ny);
+    }
+
+    torqueCurve.setAttribute("d", torquePts.join(" "));
+    noiseCurve.setAttribute("d", noisePts.join(" "));
+
+    const cursorX = mapX(currentSpeed).toFixed(1);
+    const activeTorqueY = mapTorqueY(computeTorqueNm(model, currentSpeed)).toFixed(1);
+    const activeDb = computeAcousticDb(model, currentSpeed);
+    const activeNoiseY = mapNoiseY(activeDb).toFixed(1);
+
+    laserCursor.setAttribute("x1", cursorX);
+    laserCursor.setAttribute("x2", cursorX);
+    torqueMarker.setAttribute("cx", cursorX);
+    torqueMarker.setAttribute("cy", activeTorqueY);
+    noiseMarker.setAttribute("cx", cursorX);
+    noiseMarker.setAttribute("cy", activeNoiseY);
+
+    scrubSpeedReadout.textContent = currentSpeed + " km/h";
+    readoutZeroHundred.textContent = model.zeroHundred;
+    readoutPeakKw.textContent = model.peakKw + " kW";
+    readoutAcousticDb.textContent = activeDb.toFixed(1) + " dB";
+    readoutWltpKm.textContent = model.wltpKm + " km";
+    modelSummaryCopy.textContent = model.summary;
+  }
+
+  function getActivePrice() {
+    const base = MODELS[activeModelKey].price;
+    const surcharge = FINISH_OPTIONS[activeFinish] ? FINISH_OPTIONS[activeFinish].surcharge : 0;
+    return base + surcharge;
+  }
+
+  function renderBuildSummary() {
+    const model = MODELS[activeModelKey];
+    activeBuildLabel.textContent = model.name + " · " + activeFinish + " · " + formatEuro(getActivePrice());
+  }
+
+  function selectModelTab(tabEl, focusTab) {
+    const key = tabEl.getAttribute("data-model");
+    if (!MODELS[key]) return;
+    activeModelKey = key;
+
+    modelTabs.forEach((btn) => {
+      const selected = btn === tabEl;
+      btn.classList.toggle("is-active", selected);
+      btn.setAttribute("aria-selected", selected ? "true" : "false");
+      btn.setAttribute("tabindex", selected ? "0" : "-1");
+    });
+
+    telemetryPanel.setAttribute("aria-labelledby", tabEl.id);
+    if (focusTab) {
+      tabEl.focus();
+    }
+    renderBuildSummary();
+    renderTelemetry();
+  }
+
+  modelTabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => selectModelTab(tab, false));
+
+    tab.addEventListener("keydown", (event) => {
+      let nextIndex = null;
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+        nextIndex = (index + 1) % modelTabs.length;
+      } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+        nextIndex = (index - 1 + modelTabs.length) % modelTabs.length;
+      } else if (event.key === "Home") {
+        nextIndex = 0;
+      } else if (event.key === "End") {
+        nextIndex = modelTabs.length - 1;
+      }
+
+      if (nextIndex !== null) {
+        event.preventDefault();
+        selectModelTab(modelTabs[nextIndex], true);
+      }
+    });
+  });
+
+  finishChips.forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const finish = chip.getAttribute("data-finish");
+      if (!FINISH_OPTIONS[finish]) return;
+      activeFinish = finish;
+
+      finishChips.forEach((btn) => {
+        const pressed = btn === chip;
+        btn.classList.toggle("is-active", pressed);
+        btn.setAttribute("aria-pressed", pressed ? "true" : "false");
+      });
+
+      renderBuildSummary();
+    });
+  });
+
+  speedScrubber.addEventListener("input", () => {
+    currentSpeed = Number(speedScrubber.value);
+    renderTelemetry();
+  });
+
 
 })();
