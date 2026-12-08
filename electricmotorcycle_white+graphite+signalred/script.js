@@ -426,5 +426,122 @@
     }
   });
 
+  // Track Session Form & Draft Persistence
+  function saveBookingDraft() {
+    writeStorage(DRAFT_STORAGE_KEY, {
+      venue: bookingVenue.value,
+      model: bookingModel.value,
+      license: bookingLicense.value,
+      date: bookingDate.value,
+      name: riderName.value,
+      email: riderEmail.value
+    });
+  }
 
+  function restoreBookingDraft() {
+    const draft = readStorage(DRAFT_STORAGE_KEY, null);
+    if (!draft) return;
+    if (draft.venue) bookingVenue.value = draft.venue;
+    if (draft.model) bookingModel.value = draft.model;
+    if (draft.license) bookingLicense.value = draft.license;
+    if (draft.date) bookingDate.value = draft.date;
+    if (draft.name) riderName.value = draft.name;
+    if (draft.email) riderEmail.value = draft.email;
+  }
+
+  [bookingVenue, bookingModel, bookingLicense, bookingDate, riderName, riderEmail].forEach((field) => {
+    field.addEventListener("input", saveBookingDraft);
+    field.addEventListener("change", saveBookingDraft);
+  });
+
+  trackBookingForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    bookingError.hidden = true;
+    bookingError.textContent = "";
+
+    const nameVal = riderName.value.trim();
+    const emailVal = riderEmail.value.trim();
+    const dateVal = bookingDate.value;
+
+    if (nameVal.length < 2) {
+      bookingError.textContent = "Enter the rider full name to register a paddock slot.";
+      bookingError.hidden = false;
+      riderName.focus();
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+      bookingError.textContent = "Enter a valid email address for paddock pass dispatch.";
+      bookingError.hidden = false;
+      riderEmail.focus();
+      return;
+    }
+
+    if (!dateVal) {
+      bookingError.textContent = "Select a preferred track session date.";
+      bookingError.hidden = false;
+      bookingDate.focus();
+      return;
+    }
+
+    const codeSuffix = String(Math.floor(100 + Math.random() * 900));
+    passRiderName.textContent = nameVal;
+    passCode.textContent = "TRN-" + dateVal.slice(0, 4) + "-" + codeSuffix;
+    passVenue.textContent = bookingVenue.value;
+    passModel.textContent = bookingModel.value;
+    passLicense.textContent = bookingLicense.value;
+    passDate.textContent = dateVal;
+    passEmail.textContent = emailVal;
+
+    trackBookingForm.hidden = true;
+    trackPassConfirm.hidden = false;
+  });
+
+  printPassBtn.addEventListener("click", () => {
+    window.print();
+  });
+
+  resetBookingBtn.addEventListener("click", () => {
+    trackPassConfirm.hidden = true;
+    trackBookingForm.hidden = false;
+    trackBookingForm.reset();
+    writeStorage(DRAFT_STORAGE_KEY, null);
+    bookingVenue.focus();
+  });
+
+  // Header Scroll & Scroll Reveal
+  function updateHeaderScroll() {
+    siteHeader.classList.toggle("is-scrolled", window.scrollY > 36);
+  }
+
+  window.addEventListener("scroll", updateHeaderScroll, { passive: true });
+  updateHeaderScroll();
+
+  const revealEls = Array.from(document.querySelectorAll(".reveal"));
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.14 }
+    );
+    revealEls.forEach((el) => observer.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  // Initialize state
+  savedSpecs = readStorage(SPEC_STORAGE_KEY, []);
+  if (!Array.isArray(savedSpecs)) {
+    savedSpecs = [];
+  }
+  restoreBookingDraft();
+  renderBuildSummary();
+  renderTelemetry();
+  renderSpecDrawer();
 })();
