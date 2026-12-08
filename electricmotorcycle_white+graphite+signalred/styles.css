@@ -1,0 +1,73 @@
+:root {
+  --white: #D0D3DA;
+  --cool: #ECEEF2;
+  --graphite: #24272C;
+  --void: #141619;
+  --slab: #1D2025;
+  --red: #E8322A;
+  --obsidian: #0A0B0D;
+  --hairline-dark: rgba(236, 238, 242, 0.14);
+  --hairline-light: rgba(20, 22, 25, 0.14);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-display: "Michroma", sans-serif;
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--void);
+  color: var(--cool);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  background-color: var(--void);
+  color: var(--cool);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+.section-cool :focus-visible,
+.hero :focus-visible,
+.site-header :focus-visible {
+  outline-color: var(--void);
+}
+
+.section-red :focus-visible {
+  outline-color: var(--obsidian);
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1380px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 52px);
+}
+
