@@ -273,5 +273,158 @@
     renderTelemetry();
   });
 
+  // Build Spec Drawer
+  function renderSpecDrawer() {
+    specDrawerBody.innerHTML = "";
+
+    if (savedSpecs.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "drawer-empty";
+      empty.textContent = "No build specifications saved yet. Select a model and finish, then save your configuration.";
+      specDrawerBody.appendChild(empty);
+      specCountBadge.hidden = true;
+      specCountBadge.textContent = "0";
+      specDrawerTotal.textContent = "€0";
+      return;
+    }
+
+    let total = 0;
+    savedSpecs.forEach((item, idx) => {
+      total += item.price;
+
+      const row = document.createElement("div");
+      row.className = "drawer-item";
+
+      const info = document.createElement("div");
+      const title = document.createElement("p");
+      title.className = "drawer-item-title";
+      title.textContent = item.modelName;
+
+      const meta = document.createElement("p");
+      meta.className = "drawer-item-meta";
+      meta.textContent = item.finish + " · " + item.peakKw + " kW · " + item.zeroHundred;
+
+      info.appendChild(title);
+      info.appendChild(meta);
+
+      const actions = document.createElement("div");
+      actions.className = "drawer-item-actions";
+
+      const price = document.createElement("span");
+      price.className = "drawer-item-price";
+      price.textContent = formatEuro(item.price);
+
+      const removeBtn = document.createElement("button");
+      removeBtn.type = "button";
+      removeBtn.className = "drawer-remove-btn";
+      removeBtn.textContent = "Remove";
+      removeBtn.setAttribute("aria-label", "Remove " + item.modelName + " " + item.finish);
+      removeBtn.addEventListener("click", () => {
+        savedSpecs.splice(idx, 1);
+        writeStorage(SPEC_STORAGE_KEY, savedSpecs);
+        renderSpecDrawer();
+        specLiveRegion.textContent = "Removed " + item.modelName + " from Build Spec.";
+      });
+
+      actions.appendChild(price);
+      actions.appendChild(removeBtn);
+
+      row.appendChild(info);
+      row.appendChild(actions);
+      specDrawerBody.appendChild(row);
+    });
+
+    specCountBadge.hidden = false;
+    specCountBadge.textContent = String(savedSpecs.length);
+    specDrawerTotal.textContent = formatEuro(total);
+  }
+
+  function openSpecDrawer(trigger) {
+    lastTriggerEl = trigger || document.activeElement;
+    drawerBackdrop.hidden = false;
+    specDrawer.hidden = false;
+    closeSpecDrawerBtn.focus();
+  }
+
+  function closeSpecDrawer() {
+    if (specDrawer.hidden) return;
+    specDrawer.hidden = true;
+    drawerBackdrop.hidden = true;
+    if (lastTriggerEl && typeof lastTriggerEl.focus === "function") {
+      lastTriggerEl.focus();
+    }
+  }
+
+  saveSpecBtn.addEventListener("click", () => {
+    const model = MODELS[activeModelKey];
+    const entry = {
+      id: Date.now(),
+      modelKey: activeModelKey,
+      modelName: model.name,
+      finish: activeFinish,
+      peakKw: model.peakKw,
+      zeroHundred: model.zeroHundred,
+      price: getActivePrice()
+    };
+    savedSpecs.push(entry);
+    writeStorage(SPEC_STORAGE_KEY, savedSpecs);
+    renderSpecDrawer();
+    specLiveRegion.textContent = "Saved " + entry.modelName + " (" + entry.finish + ") to Build Spec.";
+  });
+
+  openSpecDrawerBtn.addEventListener("click", () => openSpecDrawer(openSpecDrawerBtn));
+  closeSpecDrawerBtn.addEventListener("click", closeSpecDrawer);
+  drawerBackdrop.addEventListener("click", closeSpecDrawer);
+
+  clearSpecsBtn.addEventListener("click", () => {
+    savedSpecs = [];
+    writeStorage(SPEC_STORAGE_KEY, savedSpecs);
+    renderSpecDrawer();
+    specLiveRegion.textContent = "Cleared all saved configurations.";
+  });
+
+  proceedToTrackBtn.addEventListener("click", () => {
+    const chosenModel = savedSpecs.length > 0
+      ? savedSpecs[savedSpecs.length - 1].modelName
+      : MODELS[activeModelKey].name;
+    const matchingOption = Array.from(bookingModel.options).find((opt) => opt.value.startsWith(chosenModel));
+    if (matchingOption) {
+      bookingModel.value = matchingOption.value;
+      saveBookingDraft();
+    }
+    closeSpecDrawer();
+    document.getElementById("test-rides").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Mobile Menu
+  function closeMobileMenu(restoreFocus) {
+    if (mobileDrawer.hidden) return;
+    mobileDrawer.hidden = true;
+    menuToggle.setAttribute("aria-expanded", "false");
+    if (restoreFocus) {
+      menuToggle.focus();
+    }
+  }
+
+  menuToggle.addEventListener("click", () => {
+    const isHidden = mobileDrawer.hidden;
+    mobileDrawer.hidden = !isHidden;
+    menuToggle.setAttribute("aria-expanded", isHidden ? "true" : "false");
+  });
+
+  mobileDrawer.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => closeMobileMenu(false));
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      if (!specDrawer.hidden) {
+        closeSpecDrawer();
+      } else if (!mobileDrawer.hidden) {
+        closeMobileMenu(true);
+      }
+    }
+  });
+
 
 })();
