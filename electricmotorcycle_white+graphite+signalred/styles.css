@@ -1032,3 +1032,214 @@ select {
   width: auto;
 }
 
+/* Footer */
+.site-footer {
+  background-color: var(--void);
+  color: var(--white);
+  padding-top: 52px;
+  padding-bottom: 24px;
+  overflow: hidden;
+}
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 24px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(208, 211, 218, 0.8);
+}
+
+.footer-meta p {
+  margin: 0;
+}
+
+.footer-laser-rule {
+  width: 100%;
+  height: 2px;
+  background-color: var(--red);
+}
+
+.footer-wordmark {
+  margin: 20px 0 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(3rem, 14.5vw, 12rem);
+  line-height: 0.96;
+  padding-bottom: 0.06em;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  text-align: center;
+  -webkit-text-stroke: 0.025em currentColor;
+}
+
+/* Build Spec Slide-Over Drawer */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(20, 22, 25, 0.74);
+  backdrop-filter: blur(6px);
+}
+
+.spec-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 70;
+  width: min(420px, 100vw);
+  background-color: var(--slab);
+  border-left: 1px solid var(--hairline-dark);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--cool);
+}
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.drawer-kicker {
+  margin: 0 0 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.drawer-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.icon-close {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--hairline-dark);
+  background: transparent;
+  color: var(--cool);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.icon-close:hover {
+  background-color: var(--red);
+  border-color: var(--red);
+  color: var(--obsidian);
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding-block: 16px;
+}
+
+.drawer-empty {
+  margin: 24px 0;
+  font-size: 14px;
+  color: rgba(236, 238, 242, 0.72);
+}
+
+.drawer-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.drawer-item-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.drawer-item-meta {
+  margin: 4px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(236, 238, 242, 0.72);
+  font-variant-numeric: tabular-nums;
+}
+
+.drawer-item-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.drawer-item-price {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.drawer-remove-btn {
+  padding: 4px 10px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(236, 238, 242, 0.8);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.drawer-remove-btn:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.drawer-foot {
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.drawer-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.drawer-foot-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-clear-specs {
+  padding: 11px 16px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cool);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-clear-specs:hover {
+  border-color: var(--cool);
+}
+
