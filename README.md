@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 80 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 81 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Visual Showcase
 
@@ -1203,6 +1203,20 @@ Ice Blue `#B8DDF2` · Navy `#14213D` · Cherry Red `#E01E3C` · [Open design fol
 </details>
 
 
+### 81. VANTA — Silent At 200
+White `#D0D3DA` · Graphite `#24272C` · Signal Red `#E8322A` · [Open design folder](./electricmotorcycle_white+graphite+signalred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./electricmotorcycle_white+graphite+signalred/screenshots/hero-desktop.webp" width="560" alt="VANTA Silent At 200 desktop hero" /> | <img src="./electricmotorcycle_white+graphite+signalred/screenshots/hero-mobile.webp" width="165" alt="VANTA Silent At 200 mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![VANTA Silent At 200 full desktop](./electricmotorcycle_white+graphite+signalred/screenshots/full-desktop.webp)
+
+</details>
+
 ---
 
 ## Flagship Index (`main` branch)
@@ -1291,6 +1305,7 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 78 | **Pallina Gelato** Gelato Made Daily | Pistachio Green, Ink Black, Raspberry | [gelateria_pistachio+black+raspberry](./gelateria_pistachio+black+raspberry/README.md) |
 | 79 | **YORU RAMEN** Ramen After Midnight | Violet, White, Electric Cyan | [ramenshop_violet+white+electriccyan](./ramenshop_violet+white+electriccyan/README.md) |
 | 80 | **HALCYON** Studio Sound, No Wires | Ice Blue, Navy, Cherry Red | [headphones_iceblue+navy+cherryred](./headphones_iceblue+navy+cherryred/README.md) |
+| 81 | **VANTA** Silent At 200 | White, Graphite, Signal Red | [electricmotorcycle_white+graphite+signalred](./electricmotorcycle_white+graphite+signalred/README.md) |
 
 ---
 
