@@ -752,3 +752,283 @@ select {
   font-variant-numeric: tabular-nums;
 }
 
+/* Section 02: Turin Chassis & Aero Ledger */
+.spec-ledger {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0 0 clamp(32px, 4vw, 48px);
+  border-top: 1px solid var(--hairline-light);
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.spec-cell {
+  padding: 22px 18px 22px 0;
+  border-right: 1px solid var(--hairline-light);
+}
+
+.spec-cell:not(:first-child) {
+  padding-left: 18px;
+}
+
+.spec-cell:last-child {
+  border-right: 0;
+}
+
+.spec-cell dt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--graphite);
+}
+
+.spec-cell dd {
+  margin: 10px 0 0;
+  font-family: var(--font-mono);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 500;
+  color: var(--void);
+  font-variant-numeric: tabular-nums;
+}
+
+.engineering-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.eng-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;
+  padding: 28px;
+  border: 1px solid var(--hairline-light);
+  border-bottom: 2px solid var(--hairline-light);
+  background-color: #FFFFFF;
+  color: var(--void);
+  transition: background-color 220ms var(--ease), color 220ms var(--ease), border-color 220ms var(--ease);
+}
+
+.eng-card.fill-hover:hover,
+.eng-card.fill-hover:focus-visible {
+  background-color: var(--void);
+  color: #FFFFFF;
+  border-color: var(--void);
+  border-bottom: 2px solid var(--red);
+  transform: none;
+}
+
+.card-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--red);
+}
+
+.eng-card h3 {
+  margin: 18px 0 10px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.eng-card p {
+  margin: 0 0 24px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--graphite);
+  transition: color 220ms var(--ease);
+}
+
+.eng-card.fill-hover:hover p,
+.eng-card.fill-hover:focus-visible p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.card-metric {
+  display: inline-block;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--hairline-light);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 220ms var(--ease);
+}
+
+.eng-card.fill-hover:hover .card-metric,
+.eng-card.fill-hover:focus-visible .card-metric {
+  border-top-color: var(--hairline-dark);
+}
+
+/* Section 03: Reserve a Turin Track Session */
+.booking-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(28px, 4vw, 60px);
+  align-items: start;
+}
+
+.booking-copy p {
+  margin: 18px 0 0;
+  font-size: 16px;
+  color: var(--obsidian);
+  max-width: 520px;
+}
+
+.booking-notes {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(10, 11, 13, 0.25);
+}
+
+.booking-notes li {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(10, 11, 13, 0.25);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--obsidian);
+}
+
+.booking-form-wrap {
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid rgba(10, 11, 13, 0.28);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-row-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.form-row label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--obsidian);
+}
+
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(10, 11, 13, 0.38);
+  border-radius: 6px;
+  background-color: var(--cool);
+  color: var(--obsidian);
+  font-size: 15px;
+}
+
+.form-error {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: var(--obsidian);
+  color: var(--cool);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.btn-graphite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 22px;
+  border: 1px solid var(--graphite);
+  border-radius: 999px;
+  background-color: var(--graphite);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease);
+}
+
+.btn-graphite:hover {
+  background-color: var(--void);
+}
+
+.btn-obsidian-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 20px;
+  border: 1px solid var(--obsidian);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--obsidian);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.btn-obsidian-outline:hover {
+  background-color: var(--obsidian);
+  color: #FFFFFF;
+}
+
+.paddock-pass h3 {
+  margin: 0 0 18px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--obsidian);
+}
+
+.pass-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 22px;
+  padding: 16px;
+  border: 1px solid rgba(10, 11, 13, 0.28);
+  border-radius: 6px;
+  background-color: rgba(236, 238, 242, 0.55);
+}
+
+.pass-details dt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--graphite);
+}
+
+.pass-details dd {
+  margin: 4px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--obsidian);
+  font-variant-numeric: tabular-nums;
+}
+
+.pass-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pass-actions .btn-graphite {
+  flex: 1 1 200px;
+  width: auto;
+}
+
