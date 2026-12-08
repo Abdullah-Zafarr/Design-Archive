@@ -83,6 +83,173 @@
       </div>
     </section>
 
+    <section class="section-void" id="configure">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-index section-index--red">01 / POWERTRAIN &amp; ACOUSTIC TELEMETRY</p>
+          <h2>Axial-flux propulsion tuned for silent highway speed.</h2>
+        </div>
+
+        <div class="config-layout">
+          <div class="config-left reveal" id="models">
+            <p class="block-label">Select specification</p>
+            <div class="model-tablist" role="tablist" aria-label="VANTA model line">
+              <button
+                class="model-tab is-active"
+                type="button"
+                role="tab"
+                id="tab-r1"
+                aria-selected="true"
+                aria-controls="telemetryPanel"
+                tabindex="0"
+                data-model="r1"
+              >
+                <span class="tab-code">01</span>
+                <span class="tab-name">VANTA R1</span>
+                <span class="tab-price">€34,800</span>
+              </button>
+
+              <button
+                class="model-tab"
+                type="button"
+                role="tab"
+                id="tab-r1-track"
+                aria-selected="false"
+                aria-controls="telemetryPanel"
+                tabindex="-1"
+                data-model="r1-track"
+              >
+                <span class="tab-code">02</span>
+                <span class="tab-name">VANTA R1 Track</span>
+                <span class="tab-price">€41,500</span>
+              </button>
+
+              <button
+                class="model-tab"
+                type="button"
+                role="tab"
+                id="tab-corsa"
+                aria-selected="false"
+                aria-controls="telemetryPanel"
+                tabindex="-1"
+                data-model="corsa"
+              >
+                <span class="tab-code">03</span>
+                <span class="tab-name">VANTA Corsa</span>
+                <span class="tab-price">€48,900</span>
+              </button>
+            </div>
+
+            <div class="finish-block">
+              <p class="block-label">Fairing finish</p>
+              <div class="finish-grid" role="group" aria-label="Fairing finish">
+                <button class="finish-chip is-active" type="button" data-finish="Chalk White" aria-pressed="true">
+                  <span class="swatch swatch--chalk" aria-hidden="true"></span>
+                  <span>Chalk White</span>
+                </button>
+                <button class="finish-chip" type="button" data-finish="Raw Carbon" aria-pressed="false">
+                  <span class="swatch swatch--carbon" aria-hidden="true"></span>
+                  <span>Raw Carbon</span>
+                </button>
+                <button class="finish-chip" type="button" data-finish="Tunnel Silver" aria-pressed="false">
+                  <span class="swatch swatch--silver" aria-hidden="true"></span>
+                  <span>Tunnel Silver</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="build-action-bar">
+              <div class="active-summary">
+                <span class="summary-kicker">Current build</span>
+                <strong id="activeBuildLabel">VANTA R1 · Chalk White · €34,800</strong>
+              </div>
+              <button class="btn-signal" id="saveSpecBtn" type="button">Save Build Spec</button>
+            </div>
+            <p class="live-status" id="specLiveRegion" aria-live="polite"></p>
+          </div>
+
+          <div
+            class="telemetry-panel reveal"
+            id="telemetryPanel"
+            role="tabpanel"
+            aria-labelledby="tab-r1"
+            tabindex="0"
+          >
+            <div class="telemetry-top">
+              <div>
+                <p class="block-label">Torque &amp; wind-noise trace</p>
+                <p class="telemetry-caption" id="modelSummaryCopy">Single-stage helical drive eliminates gear lash and exhaust resonance across the speed band.</p>
+              </div>
+              <div class="speed-badge">
+                <span class="speed-badge-label">Tunnel speed</span>
+                <strong class="speed-badge-val" id="scrubSpeedReadout">120 km/h</strong>
+              </div>
+            </div>
+
+            <div class="svg-stage">
+              <svg id="telemetrySvg" viewBox="0 0 560 220" role="img" aria-labelledby="telemetryChartTitle">
+                <title id="telemetryChartTitle">Axial-flux torque and aerodynamic wind-noise trace from 0 to 200 km/h</title>
+                <g class="grid-lines" stroke="rgba(236, 238, 242, 0.1)" stroke-width="1">
+                  <line x1="40" y1="30" x2="536" y2="30" />
+                  <line x1="40" y1="80" x2="536" y2="80" />
+                  <line x1="40" y1="130" x2="536" y2="130" />
+                  <line x1="40" y1="180" x2="536" y2="180" />
+                  <line x1="164" y1="24" x2="164" y2="180" />
+                  <line x1="288" y1="24" x2="288" y2="180" />
+                  <line x1="412" y1="24" x2="412" y2="180" />
+                  <line x1="536" y1="24" x2="536" y2="180" />
+                </g>
+
+                <g fill="rgba(236, 238, 242, 0.62)" font-family="JetBrains Mono, monospace" font-size="11">
+                  <text x="40" y="202">0</text>
+                  <text x="152" y="202">50</text>
+                  <text x="274" y="202">100</text>
+                  <text x="398" y="202">150</text>
+                  <text x="498" y="202">200 km/h</text>
+                </g>
+
+                <path id="torqueCurve" fill="none" stroke="#ECEEF2" stroke-width="2.4" stroke-linecap="round" />
+                <path id="noiseCurve" fill="none" stroke="#9EA5B1" stroke-width="1.8" stroke-dasharray="5 5" stroke-linecap="round" />
+
+                <line id="laserCursor" x1="337.6" y1="20" x2="337.6" y2="184" stroke="#E8322A" stroke-width="2" />
+                <circle id="torqueMarker" cx="337.6" cy="50" r="5" fill="#ECEEF2" stroke="#141619" stroke-width="2" />
+                <circle id="noiseMarker" cx="337.6" cy="120" r="5" fill="#E8322A" stroke="#141619" stroke-width="2" />
+              </svg>
+              <div class="chart-legend">
+                <span><i class="legend-swatch legend-swatch--torque" aria-hidden="true"></i> Shaft torque (Nm)</span>
+                <span><i class="legend-swatch legend-swatch--noise" aria-hidden="true"></i> Cabin wind noise (dB)</span>
+                <span><i class="legend-swatch legend-swatch--laser" aria-hidden="true"></i> Speed cursor</span>
+              </div>
+            </div>
+
+            <div class="scrubber-control">
+              <label for="speedScrubber">Speed scrubber (0 to 200 km/h)</label>
+              <input id="speedScrubber" type="range" min="0" max="200" step="2" value="120" />
+            </div>
+
+            <div class="telemetry-readouts">
+              <div class="readout-cell">
+                <span class="readout-label">0–100 km/h</span>
+                <strong class="readout-val" id="readoutZeroHundred">2.6 s</strong>
+              </div>
+              <div class="readout-cell">
+                <span class="readout-label">Peak kW</span>
+                <strong class="readout-val" id="readoutPeakKw">165 kW</strong>
+              </div>
+              <div class="readout-cell">
+                <span class="readout-label">Acoustic dB</span>
+                <strong class="readout-val" id="readoutAcousticDb">55.2 dB</strong>
+              </div>
+              <div class="readout-cell">
+                <span class="readout-label">WLTP km</span>
+                <strong class="readout-val" id="readoutWltpKm">310 km</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
 </main>
 </body>
