@@ -305,6 +305,109 @@
       </div>
     </section>
 
+    <section class="section-red" id="test-rides">
+      <div class="wrap booking-grid">
+        <div class="booking-copy reveal">
+          <p class="section-index section-index--obsidian">03 / RESERVE A TURIN TRACK SESSION</p>
+          <h2>Book a private telemetry session at Turin, Monza, or Imola.</h2>
+          <p>Select your circuit, model specification, and riding license tier. Track engineers prepare tyre warmers and acoustic telemetry prior to arrival.</p>
+          <ul class="booking-notes">
+            <li>Full race leathers and telemetry debrief included</li>
+            <li>Acoustic pressure logging across straightaway runs</li>
+            <li>Direct engineer handover at Corso Marche or circuit paddock</li>
+          </ul>
+        </div>
+
+        <div class="booking-form-wrap reveal">
+          <form id="trackBookingForm" novalidate>
+            <div class="form-row">
+              <label for="bookingVenue">Circuit venue</label>
+              <select id="bookingVenue" name="venue">
+                <option value="Turin Proving Ground">Turin Proving Ground</option>
+                <option value="Monza Private Slot">Monza Private Slot</option>
+                <option value="Imola Track Day">Imola Track Day</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="bookingModel">Model specification</label>
+              <select id="bookingModel" name="model">
+                <option value="VANTA R1 (€34,800)">VANTA R1 (€34,800)</option>
+                <option value="VANTA R1 Track (€41,500)">VANTA R1 Track (€41,500)</option>
+                <option value="VANTA Corsa (€48,900)">VANTA Corsa (€48,900)</option>
+              </select>
+            </div>
+
+            <div class="form-row-split">
+              <div class="form-row">
+                <label for="bookingLicense">License class</label>
+                <select id="bookingLicense" name="license">
+                  <option value="Category A Unlimited">Category A Unlimited</option>
+                  <option value="FIM Track License">FIM Track License</option>
+                  <option value="FMI Competition">FMI Competition</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="bookingDate">Preferred date</label>
+                <input id="bookingDate" name="date" type="date" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="riderName">Rider name</label>
+              <input id="riderName" name="name" type="text" placeholder="Marco Bellini" autocomplete="name" required />
+            </div>
+
+            <div class="form-row">
+              <label for="riderEmail">Email address</label>
+              <input id="riderEmail" name="email" type="email" placeholder="rider@example.com" autocomplete="email" required />
+            </div>
+
+            <p class="form-error" id="bookingError" role="alert" hidden></p>
+
+            <button class="btn-graphite" type="submit">Confirm Track Session</button>
+          </form>
+
+          <div class="paddock-pass" id="trackPassConfirm" hidden>
+            <p class="section-index section-index--obsidian">PADDOCK PASS ISSUED</p>
+            <h3>Session confirmed for <span id="passRiderName"></span>.</h3>
+            <dl class="pass-details">
+              <div>
+                <dt>Pass ID</dt>
+                <dd id="passCode"></dd>
+              </div>
+              <div>
+                <dt>Circuit</dt>
+                <dd id="passVenue"></dd>
+              </div>
+              <div>
+                <dt>Motorcycle</dt>
+                <dd id="passModel"></dd>
+              </div>
+              <div>
+                <dt>License</dt>
+                <dd id="passLicense"></dd>
+              </div>
+              <div>
+                <dt>Date</dt>
+                <dd id="passDate"></dd>
+              </div>
+              <div>
+                <dt>Contact</dt>
+                <dd id="passEmail"></dd>
+              </div>
+            </dl>
+            <div class="pass-actions">
+              <button class="btn-graphite" id="printPassBtn" type="button">Print Paddock Pass</button>
+              <button class="btn-obsidian-outline" id="resetBookingBtn" type="button">New Booking</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
 
 </main>
 </body>
