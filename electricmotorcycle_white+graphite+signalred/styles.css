@@ -1243,3 +1243,176 @@ select {
   border-color: var(--cool);
 }
 
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Scrollbars */
+@media (min-width: 901px) {
+  ::-webkit-scrollbar {
+    width: 16px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--void);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--graphite);
+    border: 3px solid var(--void);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    background: var(--red);
+  }
+
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: auto;
+    scrollbar-color: var(--graphite) var(--void);
+  }
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .hero {
+    height: auto;
+    min-height: 100dvh;
+  }
+
+  .hero-content {
+    min-height: 100dvh;
+  }
+
+  .config-layout,
+  .booking-grid,
+  .engineering-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .spec-cell {
+    border-bottom: 1px solid var(--hairline-light);
+  }
+
+  .spec-cell:nth-child(2n),
+  .spec-cell:last-child {
+    border-right: 0;
+  }
+
+  .spec-cell:nth-child(odd) {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .main-nav,
+  .header-cta {
+    display: none;
+  }
+
+  .menu-btn {
+    display: inline-flex;
+  }
+
+  .telemetry-readouts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 719px) {
+  .hero-title {
+    white-space: normal;
+  }
+
+  .finish-grid,
+  .form-row-split,
+  .pass-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .site-header,
+  .main-nav a,
+  .main-nav a::after,
+  .header-cta,
+  .spec-drawer-btn,
+  .model-tab,
+  .finish-chip,
+  .btn-signal,
+  .eng-card,
+  .eng-card p,
+  .card-metric,
+  .btn-graphite,
+  .btn-obsidian-outline {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .header-cta,
+  .spec-drawer-btn,
+  .model-tab,
+  .finish-chip,
+  .btn-signal,
+  .eng-card,
+  .btn-graphite,
+  .btn-obsidian-outline,
+  .spec-drawer {
+    border: 1px solid ButtonText;
+  }
+}
+
+@media print {
+  .site-header,
+  .spec-drawer,
+  .drawer-backdrop,
+  .scrubber-control,
+  .build-action-bar,
+  .pass-actions,
+  .hero {
+    display: none !important;
+  }
+
+  body,
+  .section-red,
+  .section-cool,
+  .section-void {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .paddock-pass {
+    display: block !important;
+    border: 1px solid #000000;
+    padding: 20px;
+  }
+}
