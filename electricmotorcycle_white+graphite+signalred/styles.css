@@ -397,3 +397,358 @@ select {
   color: rgba(236, 238, 242, 0.72);
 }
 
+/* Section 01: Powertrain & Acoustic Telemetry */
+.config-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 3.6vw, 48px);
+  align-items: start;
+}
+
+.config-left {
+  scroll-margin-top: 90px;
+}
+
+.model-tablist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.model-tab {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 18px 20px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 6px;
+  background-color: var(--slab);
+  color: var(--cool);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 200ms var(--ease), border-color 200ms var(--ease);
+}
+
+.model-tab:hover {
+  border-color: rgba(236, 238, 242, 0.36);
+}
+
+.model-tab.is-active {
+  background-color: var(--graphite);
+  border-color: var(--red);
+  box-shadow: inset 3px 0 0 var(--red);
+}
+
+.tab-code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(236, 238, 242, 0.62);
+  font-variant-numeric: tabular-nums;
+}
+
+.tab-name {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.tab-price {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--cool);
+}
+
+.finish-block {
+  margin-top: 28px;
+}
+
+.finish-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.finish-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 6px;
+  background-color: var(--slab);
+  color: var(--cool);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+}
+
+.finish-chip:hover {
+  border-color: rgba(236, 238, 242, 0.36);
+}
+
+.finish-chip.is-active {
+  background-color: var(--graphite);
+  border-color: var(--red);
+}
+
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  border: 1px solid rgba(236, 238, 242, 0.35);
+  flex-shrink: 0;
+}
+
+.swatch--chalk {
+  background-color: #ECEEF2;
+}
+
+.swatch--carbon {
+  background-color: #24272C;
+}
+
+.swatch--silver {
+  background-color: #9DA4B0;
+}
+
+.build-action-bar {
+  margin-top: 28px;
+  padding: 18px 20px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 6px;
+  background-color: var(--slab);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.active-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(236, 238, 242, 0.68);
+}
+
+.active-summary strong {
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-signal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--red);
+  color: var(--obsidian);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.btn-signal:hover {
+  background-color: var(--cool);
+  color: var(--void);
+}
+
+.live-status {
+  min-height: 20px;
+  margin: 10px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--cool);
+}
+
+/* Telemetry Panel */
+.telemetry-panel {
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid var(--hairline-dark);
+  border-radius: 8px;
+  background-color: var(--slab);
+}
+
+.telemetry-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.telemetry-caption {
+  margin: 0;
+  font-size: 15px;
+  color: rgba(236, 238, 242, 0.8);
+  max-width: 440px;
+}
+
+.speed-badge {
+  flex-shrink: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 6px;
+  background-color: var(--void);
+  text-align: right;
+}
+
+.speed-badge-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(236, 238, 242, 0.68);
+}
+
+.speed-badge-val {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--cool);
+  font-variant-numeric: tabular-nums;
+}
+
+.svg-stage {
+  padding: 14px 14px 12px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 6px;
+  background-color: var(--void);
+}
+
+.svg-stage svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--hairline-dark);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(236, 238, 242, 0.78);
+}
+
+.chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 16px;
+  height: 2px;
+}
+
+.legend-swatch--torque {
+  background-color: var(--cool);
+}
+
+.legend-swatch--noise {
+  border-top: 2px dashed #9EA5B1;
+  height: 0;
+}
+
+.legend-swatch--laser {
+  background-color: var(--red);
+}
+
+.scrubber-control {
+  margin-top: 20px;
+}
+
+.scrubber-control label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: rgba(236, 238, 242, 0.84);
+}
+
+.scrubber-control input[type="range"] {
+  width: 100%;
+  height: 6px;
+  appearance: none;
+  background-color: var(--graphite);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.scrubber-control input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--red);
+  border: 2px solid var(--cool);
+  cursor: pointer;
+}
+
+.scrubber-control input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--red);
+  border: 2px solid var(--cool);
+  cursor: pointer;
+}
+
+.telemetry-readouts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.readout-cell {
+  padding: 14px;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 6px;
+  background-color: var(--void);
+}
+
+.readout-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(236, 238, 242, 0.68);
+}
+
+.readout-val {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--cool);
+  font-variant-numeric: tabular-nums;
+}
+
