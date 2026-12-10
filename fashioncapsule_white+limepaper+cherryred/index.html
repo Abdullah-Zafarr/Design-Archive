@@ -306,7 +306,57 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <span>M.ARLOWE · SS NRD.26 · NOISE EDITION</span>
+        <nav aria-label="Footer links">
+          <a href="#issue">Issue 01</a>
+          <a href="#ateliers">Ateliers</a>
+          <a href="#request">Showroom</a>
+        </nav>
+        <span>press@marlowe.example</span>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">M.ARLOWE</div>
+    </div>
+  </footer>
 
-  </main>
+  <!-- CAMPAIGN STORYBOARD MODAL -->
+  <div class="modal-backdrop" id="campaign-modal" role="dialog" aria-modal="true" aria-labelledby="campaign-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="campaign-title">Campaign Reel — SS NRD.26 (<span class="num">01:28</span>)</h2>
+        <button type="button" class="close-btn close-btn--dark" id="campaign-close" aria-label="Close campaign preview">&times;</button>
+      </div>
+      <div class="reel-stage">
+        <span class="mono-idx" id="reel-time">00:00 — 00:22</span>
+        <h3 id="reel-scene">Scene 01 · Berlin Roof Courtyard</h3>
+        <p id="reel-desc">Static 35mm tripod shot opening on lime paper backdrops as utility nylon catches afternoon wind.</p>
+      </div>
+      <div class="reel-controls">
+        <button type="button" class="reel-step is-active" data-scene="0">01 Berlin</button>
+        <button type="button" class="reel-step" data-scene="1">02 Tokyo</button>
+        <button type="button" class="reel-step" data-scene="2">03 New York</button>
+        <button type="button" class="reel-step" data-scene="3">04 Finale</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOOKBOOK DOSSIER DRAWER -->
+  <aside class="dossier-drawer" id="dossier-drawer" role="dialog" aria-modal="true" aria-labelledby="dossier-title" hidden>
+    <div class="drawer-overlay" id="dossier-overlay"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2 id="dossier-title">Saved Lookbook Frames</h2>
+        <button type="button" class="close-btn close-btn--dark" id="dossier-close" aria-label="Close dossier">&times;</button>
+      </div>
+      <div class="drawer-body" id="dossier-list"></div>
+      <div class="drawer-foot">
+        <button type="button" class="dark-btn btn-interactive" id="dossier-clear">Clear Saved Frames</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./script.js"></script>
 </body>
 </html>
