@@ -182,7 +182,131 @@
       </div>
     </section>
 
+    <!-- CHAPTER 02: ANTWERP EXHIBITION NOIR26 -->
+    <section class="section section-steel" id="exhibition" aria-labelledby="ex-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="chapter-tag chapter-tag--dark">02 / EXHIBITION NOIR26 · ANTWERP</p>
+            <h2 id="ex-heading">Four acoustic rooms open October 14 through November 22</h2>
+          </div>
+          <p class="ex-address">Kloosterstraat District, Antwerp · Daily 10:00–18:00</p>
+        </div>
 
+        <div class="rooms-grid reveal delay-1">
+          <article class="room-cell fill-hover">
+            <span class="room-num num">ROOM 01</span>
+            <h3>Acoustic Wool</h3>
+            <p class="muted">Suspended 420 gsm merino panels dampening ambient footsteps down to 24 dB inside the entry hall.</p>
+            <dl class="room-meta">
+              <dt>Schedule</dt>
+              <dd class="num">Oct 14 – Nov 22</dd>
+            </dl>
+          </article>
+
+          <article class="room-cell fill-hover">
+            <span class="room-num num">ROOM 02</span>
+            <h3>Ultrasonic Loom</h3>
+            <p class="muted">Live 20 kHz rotary horn demonstration fusing twin wool layers without needles, bobbins, or thread.</p>
+            <dl class="room-meta">
+              <dt>Demonstrations</dt>
+              <dd class="num">Hourly · 11:00–17:00</dd>
+            </dl>
+          </article>
+
+          <article class="room-cell fill-hover">
+            <span class="room-num num">ROOM 03</span>
+            <h3>Seven Silhouettes</h3>
+            <p class="muted">All seven FW26 prototypes mounted on cold-rolled steel armatures for 360-degree seam inspection.</p>
+            <dl class="room-meta">
+              <dt>Edition Size</dt>
+              <dd class="num">35 Numbered Pieces</dd>
+            </dl>
+          </article>
+
+          <article class="room-cell fill-hover">
+            <span class="room-num num">ROOM 04</span>
+            <h3>Silence Chamber</h3>
+            <p class="muted">Private fitting alcove for measuring shoulder pitch, sleeve drop, and bonded cuff closures.</p>
+            <dl class="room-meta">
+              <dt>Access</dt>
+              <dd>By RSVP Slot</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 03: PRIVATE VIEWING RSVP -->
+    <section class="section section-acid" id="rsvp" aria-labelledby="rsvp-heading">
+      <div class="wrap rsvp-grid">
+        <div class="reveal">
+          <p class="chapter-tag chapter-tag--dark">03 / PRIVATE VIEWING RSVP</p>
+          <h2 id="rsvp-heading">Book an Antwerp gallery slot and fitting session</h2>
+          <p class="rsvp-copy">Select a preferred viewing window and prototype garment to inspect during Exhibition Noir26.</p>
+        </div>
+
+        <form class="rsvp-form reveal delay-1" id="rsvp-form" novalidate>
+          <div class="field-row">
+            <label for="rsvp-name">Full Name</label>
+            <input id="rsvp-name" name="name" type="text" placeholder="Maren De Vries" required />
+          </div>
+          <div class="field-row">
+            <label for="rsvp-email">Email Address</label>
+            <input id="rsvp-email" name="email" type="email" placeholder="guest@nostitch.example" required />
+          </div>
+          <div class="field-row">
+            <label for="rsvp-slot">Preferred Window</label>
+            <select id="rsvp-slot" name="slot">
+              <option value="Oct 18 · Morning (10:30)">Oct 18 · Morning (10:30)</option>
+              <option value="Oct 25 · Afternoon (14:00)">Oct 25 · Afternoon (14:00)</option>
+              <option value="Nov 08 · Evening (17:00)">Nov 08 · Evening (17:00)</option>
+            </select>
+          </div>
+          <p class="form-error" id="rsvp-error" aria-live="polite"></p>
+          <button type="submit" class="ink-btn btn-interactive">Confirm Antwerp Pass</button>
+        </form>
+
+        <div class="rsvp-done" id="rsvp-done" hidden>
+          <p class="mono-id">PASS REGISTERED</p>
+          <h3>Antwerp Entry #NR26-084</h3>
+          <p id="rsvp-summary"></p>
+          <button type="button" class="outline-ink-btn" id="rsvp-reset">Modify RSVP</button>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-meta">
+        <span>NOSTITCH · ANTWERP · EXHIBITION NOIR26</span>
+        <nav aria-label="Footer links">
+          <a href="#collection">Collection</a>
+          <a href="#exhibition">Exhibition</a>
+          <a href="#rsvp">RSVP</a>
+        </nav>
+        <span>studio@nostitch.example</span>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">NOSTITCH</div>
+    </div>
+  </footer>
+
+  <!-- ARCHIVE REQUEST DRAWER -->
+  <aside class="archive-drawer" id="archive-drawer" role="dialog" aria-modal="true" aria-labelledby="archive-title" hidden>
+    <div class="drawer-backdrop" id="archive-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2 id="archive-title">Archive Request List</h2>
+        <button type="button" class="close-btn" id="archive-close" aria-label="Close list">&times;</button>
+      </div>
+      <div class="drawer-body" id="archive-list"></div>
+      <div class="drawer-foot">
+        <button type="button" class="acid-btn btn-interactive" id="archive-clear">Clear List</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./script.js"></script>
 </body>
 </html>
