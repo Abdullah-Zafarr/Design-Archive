@@ -101,4 +101,95 @@
   zoneBtns.forEach((b) => b.addEventListener('click', () => selectZone(b.dataset.zone)));
   soleZones.forEach((z) => z.addEventListener('click', () => selectZone(z.dataset.zone)));
 
+  // Size Selector
+  const sizeBtns = document.querySelectorAll('.size-btn');
+  const selectedSizeLabel = document.getElementById('selected-size-label');
+  sizeBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeSize = btn.dataset.size;
+      sizeBtns.forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-checked', String(on));
+      });
+      selectedSizeLabel.textContent = activeSize;
+    });
+  });
+
+  // Persistent Cart Drawer
+  const cartOpen = document.getElementById('cart-open');
+  const cartClose = document.getElementById('cart-close');
+  const drawerBackdrop = document.getElementById('drawer-backdrop');
+  const cartDrawer = document.getElementById('cart-drawer');
+  const cartCount = document.getElementById('cart-count');
+  const cartItemsEl = document.getElementById('cart-items');
+  const cartSubtotalEl = document.getElementById('cart-subtotal');
+  const addBtn = document.getElementById('add-to-cart');
+  const cartFeedback = document.getElementById('cart-feedback');
+  const checkoutBtn = document.getElementById('cart-checkout');
+  const drawerNote = document.getElementById('drawer-note');
+
+  let cart = [];
+  try {
+    cart = JSON.parse(localStorage.getItem(STORAGE_CART) || '[]');
+    if (!Array.isArray(cart)) cart = [];
+  } catch { cart = []; }
+
+  const saveCart = () => {
+    try { localStorage.setItem(STORAGE_CART, JSON.stringify(cart)); } catch {}
+  };
+
+  const renderCart = () => {
+    cartCount.textContent = String(cart.length);
+    cartSubtotalEl.textContent = `$${cart.length * 240}`;
+    if (cart.length === 0) {
+      cartItemsEl.innerHTML = '<p style="margin:0;color:rgba(244,248,249,0.72);font-size:14px;">Your Drop 04 bag is empty. Select a colorway and EU size to add a numbered pair.</p>';
+      return;
+    }
+    cartItemsEl.innerHTML = '';
+    cart.forEach((item, idx) => {
+      const row = document.createElement('div');
+      row.className = 'cart-item';
+      row.innerHTML = `<div><strong>${item.title}</strong><span>${item.size} · $240</span></div>`;
+      const rm = document.createElement('button');
+      rm.type = 'button';
+      rm.className = 'remove-btn';
+      rm.textContent = 'Remove';
+      rm.addEventListener('click', () => {
+        cart.splice(idx, 1);
+        saveCart();
+        renderCart();
+      });
+      row.appendChild(rm);
+      cartItemsEl.appendChild(row);
+    });
+  };
+
+  const toggleCart = (open) => {
+    cartDrawer.hidden = !open;
+    if (open) {
+      drawerNote.textContent = '';
+      cartClose.focus();
+    }
+  };
+  cartOpen.addEventListener('click', () => toggleCart(true));
+  cartClose.addEventListener('click', () => toggleCart(false));
+  drawerBackdrop.addEventListener('click', () => toggleCart(false));
+
+  addBtn.addEventListener('click', () => {
+    const info = EDITIONS[activeEdition];
+    cart.push({ title: info.title, size: activeSize });
+    saveCart();
+    renderCart();
+    cartFeedback.textContent = `Added ${info.title} (${activeSize}) to bag.`;
+  });
+
+  checkoutBtn.addEventListener('click', () => {
+    drawerNote.textContent = cart.length
+      ? `Hold code CX-${400 + cart.length} issued for ${cart.length} pair(s).`
+      : 'Add a pair before locking an allocation.';
+  });
+
+  renderCart();
+
 })();
