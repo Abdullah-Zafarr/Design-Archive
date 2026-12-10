@@ -301,7 +301,42 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-meta">
+        <span>CARBEX FOOTWEAR LAB · DROP 04</span>
+        <nav aria-label="Footer links">
+          <a href="#drop-04">Shop</a>
+          <a href="#anatomy">Outsole</a>
+          <a href="#ledger">Ledger</a>
+          <a href="#reserve">Reserve</a>
+        </nav>
+        <span>press@carbex.example</span>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">CARBEX</div>
+    </div>
+  </footer>
 
-  </main>
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2 id="drawer-title">Drop 04 Bag</h2>
+        <button type="button" class="close-btn" id="cart-close" aria-label="Close bag">&times;</button>
+      </div>
+      <div class="drawer-body" id="cart-items"></div>
+      <div class="drawer-foot">
+        <div class="drawer-total">
+          <span>Subtotal</span>
+          <strong class="num" id="cart-subtotal">$0</strong>
+        </div>
+        <button type="button" class="lime-btn btn-interactive" id="cart-checkout">Lock Allocation</button>
+        <p class="feedback-line" id="drawer-note" aria-live="polite"></p>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./script.js"></script>
 </body>
 </html>
