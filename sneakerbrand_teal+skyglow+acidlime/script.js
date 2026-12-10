@@ -192,4 +192,76 @@
 
   renderCart();
 
+  // Early Access Form
+  const form = document.getElementById('reserve-form');
+  const formError = document.getElementById('form-error');
+  const doneBox = document.getElementById('reserve-done');
+  const resSummary = document.getElementById('res-summary');
+  const resReset = document.getElementById('res-reset');
+  const nameInput = document.getElementById('res-name');
+  const emailInput = document.getElementById('res-email');
+  const sizeSelect = document.getElementById('res-size');
+
+  const showDone = (payload) => {
+    form.hidden = true;
+    doneBox.hidden = false;
+    resSummary.textContent = `${payload.name} (${payload.email}) — ${payload.size} held for 24 hours.`;
+  };
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_RES) || 'null');
+    if (saved && saved.email) showDone(saved);
+  } catch {}
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = nameInput.value.trim();
+    const email = emailInput.value.trim();
+    const size = sizeSelect.value;
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      formError.textContent = 'Enter your name and a valid email address.';
+      return;
+    }
+    formError.textContent = '';
+    const payload = { name, email, size };
+    try { localStorage.setItem(STORAGE_RES, JSON.stringify(payload)); } catch {}
+    showDone(payload);
+  });
+
+  resReset.addEventListener('click', () => {
+    try { localStorage.removeItem(STORAGE_RES); } catch {}
+    doneBox.hidden = true;
+    form.hidden = false;
+  });
+
+  // Escape handler
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (!cartDrawer.hidden) toggleCart(false);
+      if (!mobileMenu.hidden) setMenu(false);
+    }
+  });
+
+  // Scroll Reveals
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+    reveals.forEach((el) => io.observe(el));
+    requestAnimationFrame(() => {
+      reveals.forEach((el) => {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.94) {
+          el.classList.add('is-visible');
+        }
+      });
+    });
+  } else {
+    reveals.forEach((el) => el.classList.add('is-visible'));
+  }
 })();
