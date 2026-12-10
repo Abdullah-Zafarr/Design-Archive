@@ -441,3 +441,36 @@ img { display: block; max-width: 100%; }
   color: var(--ink);
 }
 
+/* Chapter 02 Ateliers */
+.atelier-metrics {
+  margin: 0;
+  display: flex;
+  gap: 32px;
+}
+.atelier-metrics dd { margin: 0; font-size: 28px; font-weight: 700; color: var(--ink); }
+.atelier-metrics dt { font-size: 12px; color: var(--ink-muted); }
+
+.city-tabs { margin-bottom: 24px; }
+.atelier-ledger {
+  background: var(--white-page);
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  border-radius: 18px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+}
+.atelier-detail h3 { margin: 8px 0 10px; font-size: 26px; }
+.atelier-detail p { margin: 0; font-size: 15px; color: var(--ink-muted); max-width: 52ch; }
+
+.atelier-facts {
+  margin: 0;
+  display: grid;
+  gap: 14px;
+  border-left: 1px solid rgba(17, 17, 17, 0.14);
+  padding-left: 28px;
+}
+.atelier-facts dt { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); }
+.atelier-facts dd { margin: 2px 0 0; font-size: 15px; font-weight: 600; color: var(--ink); }
+
