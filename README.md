@@ -1306,6 +1306,8 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 79 | **YORU RAMEN** Ramen After Midnight | Violet, White, Electric Cyan | [ramenshop_violet+white+electriccyan](./ramenshop_violet+white+electriccyan/README.md) |
 | 80 | **HALCYON** Studio Sound, No Wires | Ice Blue, Navy, Cherry Red | [headphones_iceblue+navy+cherryred](./headphones_iceblue+navy+cherryred/README.md) |
 | 81 | **VANTA** Silent At 200 | White, Graphite, Signal Red | [electricmotorcycle_white+graphite+signalred](./electricmotorcycle_white+graphite+signalred/README.md) |
+| 82 | **CARBEX** Footprints In The Gravity | Teal Page, Sky Glow, Acid Lime | [sneakerbrand_teal+skyglow+acidlime](./sneakerbrand_teal+skyglow+acidlime/README.md) |
+| 83 | **M.ARLOWE** SS NRD.26 | White Page, Lime Paper, Cherry Red | [fashioncapsule_white+limepaper+cherryred](./fashioncapsule_white+limepaper+cherryred/README.md) |
 
 ---
 
