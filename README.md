@@ -1217,6 +1217,36 @@ White `#D0D3DA` · Graphite `#24272C` · Signal Red `#E8322A` · [Open design fo
 
 </details>
 
+
+### 82. CARBEX — Footprints In The Gravity
+Teal Page `#005367` · Sky Glow `#21A0D0` · Acid Lime `#E5F701` · [Open design folder](./sneakerbrand_teal+skyglow+acidlime/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./sneakerbrand_teal+skyglow+acidlime/screenshots/hero-desktop.webp" width="560" alt="CARBEX Footprints In The Gravity desktop hero" /> | <img src="./sneakerbrand_teal+skyglow+acidlime/screenshots/hero-mobile.webp" width="165" alt="CARBEX Footprints In The Gravity mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![CARBEX Footprints In The Gravity full desktop](./sneakerbrand_teal+skyglow+acidlime/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 83. M.ARLOWE — SS NRD.26
+White Page `#FFFFFF` · Lime Paper `#D1DF70` · Cherry Red `#BA0A1A` · [Open design folder](./fashioncapsule_white+limepaper+cherryred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./fashioncapsule_white+limepaper+cherryred/screenshots/hero-desktop.webp" width="560" alt="M.ARLOWE SS NRD.26 desktop hero" /> | <img src="./fashioncapsule_white+limepaper+cherryred/screenshots/hero-mobile.webp" width="165" alt="M.ARLOWE SS NRD.26 mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![M.ARLOWE SS NRD.26 full desktop](./fashioncapsule_white+limepaper+cherryred/screenshots/full-desktop.webp)
+
+</details>
+
 ---
 
 ## Flagship Index (`main` branch)
