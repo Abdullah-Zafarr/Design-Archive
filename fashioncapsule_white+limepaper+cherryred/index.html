@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M.ARLOWE — SS NRD.26 | Noise Edition</title>
+  <meta name="description" content="M.ARLOWE Spring/Summer 2026 lookbook and capsule collection across Berlin, Tokyo, and New York. Noise Edition Issue 01." />
+  <meta name="theme-color" content="#D1DF70" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Titan+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="top-bar" id="top-bar">
+    <div class="bar-inner">
+      <nav class="bar-left" aria-label="Primary sections">
+        <a href="#issue">Collection</a>
+        <a href="#ateliers">Editorial</a>
+      </nav>
+
+      <button type="button" class="campaign-btn" id="campaign-open" aria-haspopup="dialog" aria-controls="campaign-modal">
+        WATCH THE CAMPAIGN · <span class="num">01:28</span>
+      </button>
+
+      <div class="bar-right">
+        <a class="bar-desktop-link" href="#request">Stories</a>
+        <button type="button" class="dossier-btn" id="dossier-open" aria-haspopup="dialog" aria-controls="dossier-drawer">
+          DOSSIER (<span class="num" id="dossier-count">0</span>)
+        </button>
+        <button type="button" class="menu-toggle" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu-head">
+      <span class="mobile-logo">M.ARLOWE</span>
+      <button type="button" class="close-btn" id="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="#issue">Issue 01 Frames</a>
+      <a href="#ateliers">Three Cities</a>
+      <a href="#request">Print Copy</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-masthead">
+      <div class="wrap hero-stage">
+        <h1 class="masthead" id="hero-masthead">M.ARLOWE</h1>
+
+        <div class="sub-masthead" aria-hidden="true">
+          <div class="season-mark">
+            <span class="dark-part">SS</span>
+            <span class="red-part">&mdash;</span>
+          </div>
+          <div class="edition-mark">
+            <span class="dark-part">NRD</span><span class="red-part">.26</span>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap" aria-hidden="true">
+          <img
+            src="./assets/marlowe-model-cutout.png"
+            alt=""
+            class="hero-portrait"
+            width="695"
+            height="946"
+            decoding="sync"
+            fetchpriority="high"
+          />
+        </div>
+
+        <div class="hero-lower">
+          <p class="hero-note">
+            A season of bold shapes, soft silk and slow summer days. This issue opens one frame at a time — read it without rushing.
+          </p>
+
+          <a href="#issue" class="explore-cta btn-interactive">
+            <span>EXPLORE THE ISSUE</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="2" y="2" width="12" height="12" rx="2" />
+            </svg>
+          </a>
+
+          <div class="hero-meta-right">
+            <span class="mono-line">ISSUE 01 &mdash; S26</span>
+            <span class="mono-line">BERLIN / TOKYO / NEW YORK</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Ticker Strip -->
+      <div class="ticker-strip" aria-hidden="true">
+        <div class="ticker-track">
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+          <span>NOISE EDITION</span><span class="dot">&bull;</span>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+</html>
