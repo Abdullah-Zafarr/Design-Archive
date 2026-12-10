@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOSTITCH — Born In Silence Only | FW26 Antwerp</title>
+  <meta name="description" content="NOSTITCH FW26 seven-piece ultrasonically bonded seamless wool capsule and Exhibition Noir26 in Antwerp." />
+  <meta name="theme-color" content="#9C9C9C" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-rail">
+      <nav class="nav-side nav-left" aria-label="Primary sections">
+        <a href="#hero">Home</a>
+        <a href="#collection">Collection</a>
+      </nav>
+
+      <a class="brand-word" href="#hero" aria-label="NOSTITCH Home">NOSTITCH</a>
+
+      <div class="nav-side nav-right">
+        <a class="nav-desktop" href="#exhibition">Archive</a>
+        <a class="nav-desktop" href="#rsvp">Contact</a>
+        <button type="button" class="archive-trigger" id="archive-open" aria-haspopup="dialog" aria-controls="archive-drawer">
+          LIST (<span class="num" id="archive-count">0</span>)
+        </button>
+        <button type="button" class="menu-toggle" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-head">
+      <span class="brand-word">NOSTITCH</span>
+      <button type="button" class="close-btn" id="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-links" aria-label="Mobile navigation">
+      <a href="#collection">7-Garment Capsule</a>
+      <a href="#exhibition">Exhibition Noir26</a>
+      <a href="#rsvp">Private Viewing RSVP</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-stage">
+        <div class="hero-corners-top">
+          <span class="micro-pill">BEYOND SILENCE ///</span>
+          <span class="micro-pill">FW26</span>
+        </div>
+
+        <h1 class="hero-monument" id="hero-title" aria-label="Born in silence only">
+          <span class="m-line">BORN</span>
+          <span class="m-line">IN SILENCE</span>
+          <span class="m-line m-split">
+            <span>ON</span>
+            <span>LY</span>
+          </span>
+        </h1>
+
+        <div class="hero-figure-wrap" aria-hidden="true">
+          <img
+            src="./assets/nostitch-model-cutout.png"
+            alt=""
+            class="hero-figure"
+            width="553"
+            height="1096"
+            decoding="sync"
+            fetchpriority="high"
+          />
+        </div>
+
+        <div class="hero-torso-info">
+          <span class="info-kicker">INFO</span>
+          <p>
+            EXHIBITION NOIR26 TAKES PLACE IN ANTWERP FROM OCT 14 TO NOV 22. SEAMLESS BONDED WOOL.
+          </p>
+        </div>
+
+        <div class="hero-corners-bottom">
+          <a href="#collection" class="explore-chip btn-interactive">
+            <span>EXPLORE THE ISSUE</span>
+            <span class="rule-tick" aria-hidden="true"></span>
+          </a>
+
+          <div class="micro-pill right-stack">
+            <span>NOTHING MORE</span>
+            <span>7 GARMENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+</html>
