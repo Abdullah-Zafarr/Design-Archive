@@ -513,3 +513,55 @@ img { display: block; max-width: 100%; }
   color: var(--acid-lime);
 }
 
+/* Chapter 02 Ledger */
+.ledger-summary {
+  margin: 0;
+  max-width: 34ch;
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+.ledger-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgba(0, 35, 44, 0.16);
+  border-left: 1px solid rgba(0, 35, 44, 0.16);
+}
+.ledger-cell {
+  padding: 28px;
+  border-right: 1px solid rgba(0, 35, 44, 0.16);
+  border-bottom: 1px solid rgba(0, 35, 44, 0.16);
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  transition: background-color 220ms var(--ease), color 220ms var(--ease);
+}
+.cell-num {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--teal-page);
+  margin-bottom: 24px;
+}
+.ledger-cell h3 { margin: 0 0 10px; font-size: 20px; letter-spacing: -0.02em; }
+.ledger-cell .muted { margin: 0 0 28px; font-size: 14px; color: var(--ink-muted); }
+.cell-meta {
+  margin: auto 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 35, 44, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.cell-meta dt { font-size: 12px; color: var(--ink-muted); }
+.cell-meta dd { margin: 0; font-family: var(--font-mono); font-size: 15px; font-weight: 600; color: var(--teal-page); }
+
+.fill-hover:hover, .fill-hover:focus-within {
+  background: var(--acid-lime);
+  color: var(--ink);
+}
+.fill-hover:hover .muted, .fill-hover:focus-within .muted,
+.fill-hover:hover .cell-meta dt, .fill-hover:focus-within .cell-meta dt,
+.fill-hover:hover .cell-num, .fill-hover:focus-within .cell-num,
+.fill-hover:hover .pop, .fill-hover:focus-within .pop {
+  color: var(--ink);
+}
+
