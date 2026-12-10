@@ -188,4 +188,104 @@
     });
   });
 
+  // Campaign Film Storyboard Modal
+  const campaignOpen = document.getElementById('campaign-open');
+  const campaignClose = document.getElementById('campaign-close');
+  const campaignModal = document.getElementById('campaign-modal');
+  const reelSteps = document.querySelectorAll('.reel-step');
+  const reelTime = document.getElementById('reel-time');
+  const reelScene = document.getElementById('reel-scene');
+  const reelDesc = document.getElementById('reel-desc');
+
+  const toggleCampaign = (open) => {
+    campaignModal.hidden = !open;
+    if (open) campaignClose.focus();
+  };
+  campaignOpen.addEventListener('click', () => toggleCampaign(true));
+  campaignClose.addEventListener('click', () => toggleCampaign(false));
+  campaignModal.addEventListener('click', (e) => {
+    if (e.target === campaignModal) toggleCampaign(false);
+  });
+
+  reelSteps.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.dataset.scene);
+      const s = SCENES[idx];
+      reelSteps.forEach((b) => b.classList.toggle('is-active', b === btn));
+      reelTime.textContent = s.time;
+      reelScene.textContent = s.title;
+      reelDesc.textContent = s.desc;
+    });
+  });
+
+  // Request Form
+  const reqForm = document.getElementById('req-form');
+  const reqError = document.getElementById('req-error');
+  const reqDone = document.getElementById('req-done');
+  const reqSummary = document.getElementById('req-summary');
+  const reqReset = document.getElementById('req-reset');
+  const reqName = document.getElementById('req-name');
+  const reqEmail = document.getElementById('req-email');
+  const reqCity = document.getElementById('req-city');
+
+  const showDone = (payload) => {
+    reqForm.hidden = true;
+    reqDone.hidden = false;
+    reqSummary.textContent = `${payload.name} (${payload.email}) — Print copy reserved at ${payload.city}.`;
+  };
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_REQ) || 'null');
+    if (saved && saved.email) showDone(saved);
+  } catch {}
+
+  reqForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = reqName.value.trim();
+    const email = reqEmail.value.trim();
+    const city = reqCity.value;
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      reqError.textContent = 'Enter your name and a valid email address.';
+      return;
+    }
+    reqError.textContent = '';
+    const payload = { name, email, city };
+    try { localStorage.setItem(STORAGE_REQ, JSON.stringify(payload)); } catch {}
+    showDone(payload);
+  });
+  reqReset.addEventListener('click', () => {
+    try { localStorage.removeItem(STORAGE_REQ); } catch {}
+    reqDone.hidden = true;
+    reqForm.hidden = false;
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (!campaignModal.hidden) toggleCampaign(false);
+      if (!dossierDrawer.hidden) toggleDossier(false);
+      if (!mobileMenu.hidden) setMenu(false);
+    }
+  });
+
+  // Reveals
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+    reveals.forEach((el) => io.observe(el));
+    requestAnimationFrame(() => {
+      reveals.forEach((el) => {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.94) {
+          el.classList.add('is-visible');
+        }
+      });
+    });
+  } else {
+    reveals.forEach((el) => el.classList.add('is-visible'));
+  }
 })();
