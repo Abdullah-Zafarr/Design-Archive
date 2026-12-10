@@ -203,6 +203,104 @@
       </div>
     </section>
 
+    <!-- CHAPTER 02: FIELD TEST LEDGER -->
+    <section class="section section-paper" id="ledger" aria-labelledby="ledger-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="chapter-index chapter-index--dark">02 / FIELD TEST LEDGER</p>
+            <h2 id="ledger-heading">Four structural checkpoints verified over 1,200 urban kilometers</h2>
+          </div>
+          <p class="ledger-summary">Every Drop 04 pair ships with a stamped inspection card matching batch tolerances.</p>
+        </div>
+
+        <div class="ledger-grid reveal delay-1">
+          <article class="ledger-cell fill-hover">
+            <span class="cell-num num">01</span>
+            <h3>Ripstop Upper</h3>
+            <p class="muted">310D Cordura-weave nylon resists curb scuffs while venting heat through perforated tongue channels.</p>
+            <dl class="cell-meta">
+              <dt>Tear Load</dt>
+              <dd class="num pop">420 N</dd>
+            </dl>
+          </article>
+
+          <article class="ledger-cell fill-hover">
+            <span class="cell-num num">02</span>
+            <h3>Molded TPU Cage</h3>
+            <p class="muted">External heel stabilizer locks lateral roll during sharp cuts on wet subway granite.</p>
+            <dl class="cell-meta">
+              <dt>Shore Hardness</dt>
+              <dd class="num pop">68 D</dd>
+            </dl>
+          </article>
+
+          <article class="ledger-cell fill-hover">
+            <span class="cell-num num">03</span>
+            <h3>High-Abrasion Outsole</h3>
+            <p class="muted">4.5 mm diamond-cut rubber lugs maintain wet-pavement friction after 800 km of pavement wear.</p>
+            <dl class="cell-meta">
+              <dt>DIN Abrasion</dt>
+              <dd class="num pop">78 mm3</dd>
+            </dl>
+          </article>
+
+          <article class="ledger-cell fill-hover">
+            <span class="cell-num num">04</span>
+            <h3>Serialized Tongue Tag</h3>
+            <p class="muted">Woven matte label stamped with individual pair index from #001/500 through #500/500.</p>
+            <dl class="cell-meta">
+              <dt>Edition Cap</dt>
+              <dd class="num pop">500 Pairs</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 03: EARLY ACCESS RESERVATION -->
+    <section class="section section-lime" id="reserve" aria-labelledby="res-heading">
+      <div class="wrap reserve-grid">
+        <div class="reveal">
+          <p class="chapter-index chapter-index--ink">03 / DROP 04 EARLY ACCESS</p>
+          <h2 id="res-heading">Lock a numbered pair before public release</h2>
+          <p class="reserve-copy">Submit your preferred EU size to reserve one pair index from the remaining Drop 04 batch. Allocations hold for 24 hours.</p>
+        </div>
+
+        <form class="reserve-form reveal delay-1" id="reserve-form" novalidate>
+          <div class="field-row">
+            <label for="res-name">Full Name</label>
+            <input id="res-name" name="name" type="text" placeholder="Jordan Reyes" required />
+          </div>
+          <div class="field-row">
+            <label for="res-email">Email Address</label>
+            <input id="res-email" name="email" type="email" placeholder="you@carbex.example" required />
+          </div>
+          <div class="field-row">
+            <label for="res-size">Preferred Size</label>
+            <select id="res-size" name="size">
+              <option value="EU 40 / US 7">EU 40 / US 7</option>
+              <option value="EU 41 / US 8">EU 41 / US 8</option>
+              <option value="EU 42 / US 9" selected>EU 42 / US 9</option>
+              <option value="EU 43 / US 10">EU 43 / US 10</option>
+              <option value="EU 44 / US 11">EU 44 / US 11</option>
+              <option value="EU 45 / US 12">EU 45 / US 12</option>
+            </select>
+          </div>
+          <p class="form-error" id="form-error" aria-live="polite"></p>
+          <button type="submit" class="ink-btn btn-interactive">Reserve Drop 04 Serial</button>
+        </form>
+
+        <div class="reserve-done" id="reserve-done" hidden>
+          <p class="mono-tag">ALLOCATION CONFIRMED</p>
+          <h3 id="res-serial-heading">Pair #412/500 Reserved</h3>
+          <p id="res-summary"></p>
+          <button type="button" class="outline-ink-btn" id="res-reset">Edit Reservation</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
 
   </main>
 </body>
