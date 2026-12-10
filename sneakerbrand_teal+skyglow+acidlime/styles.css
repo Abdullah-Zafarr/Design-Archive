@@ -565,3 +565,102 @@ img { display: block; max-width: 100%; }
   color: var(--ink);
 }
 
+/* Chapter 03 Early Access */
+.reserve-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.reserve-copy {
+  margin: 16px 0 0;
+  max-width: 44ch;
+  font-size: 16px;
+  color: var(--ink);
+}
+.reserve-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.field-row { display: flex; flex-direction: column; gap: 6px; }
+.field-row label { font-size: 13px; font-weight: 600; color: var(--ink); }
+.field-row input, .field-row select {
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 35, 44, 0.28);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 15px;
+}
+.form-error {
+  margin: 0;
+  min-height: 18px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #7D100C;
+}
+.ink-btn {
+  min-height: 52px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.reserve-done {
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 16px;
+  padding: 28px;
+  border: 1px solid rgba(0, 35, 44, 0.18);
+}
+.reserve-done .mono-tag { color: var(--teal-page); }
+.reserve-done h3 { margin: 10px 0 8px; font-size: 24px; }
+.outline-ink-btn {
+  margin-top: 14px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--teal-void);
+  color: var(--paper);
+  padding: 48px 0 24px;
+  overflow: hidden;
+}
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(244, 248, 249, 0.14);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.footer-meta nav { display: flex; gap: 24px; }
+.footer-meta a { color: var(--paper); text-decoration: none; }
+.footer-meta a:hover { color: var(--acid-lime); }
+.footer-wordmark {
+  margin-top: 20px;
+  font-family: var(--font-display);
+  font-size: clamp(64px, 19.5vw, 280px);
+  line-height: 0.84;
+  letter-spacing: -0.04em;
+  color: var(--acid-lime);
+  text-align: center;
+  user-select: none;
+}
+
