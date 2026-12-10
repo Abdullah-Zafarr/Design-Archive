@@ -93,6 +93,116 @@
       </div>
     </section>
 
+    <!-- CHAPTER 01: DROP 04 PAIR CONFIGURATOR & OUTSOLE ANATOMY -->
+    <section class="section section-void" id="drop-04" aria-labelledby="cfg-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="chapter-index">01 / DROP 04 ALLOCATION</p>
+            <h2 id="cfg-heading">Configure pair and inspect outsole load zones</h2>
+          </div>
+          <div class="edition-tabs" role="tablist" aria-label="Drop 04 colorway">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-edition="glacier">01 Glacier Teal</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-edition="acid">02 Acid Tread</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-edition="chalk">03 Chalk Concrete</button>
+          </div>
+        </div>
+
+        <div class="cfg-grid">
+          <!-- Left: Outsole Anatomy Interactive Inspector -->
+          <div class="anatomy-panel reveal" id="anatomy">
+            <div class="anatomy-top">
+              <span class="mono-tag" id="edition-code">CX-04-GLC · 142 / 500 REMAINING</span>
+              <span class="mono-tag price-tag">$<span class="num">240</span></span>
+            </div>
+
+            <div class="sole-stage">
+              <svg class="sole-svg" viewBox="0 0 560 220" role="img" aria-label="CARBEX Drop 04 outsole anatomy schematic">
+                <defs>
+                  <linearGradient id="soleGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#0A3A47" />
+                    <stop offset="50%" stop-color="#145A6E" />
+                    <stop offset="100%" stop-color="#0A3A47" />
+                  </linearGradient>
+                </defs>
+                <!-- Midsole / Outsole Profile Silhouette -->
+                <path d="M46 146 C38 112 58 84 110 86 L186 92 C238 96 290 112 346 112 C412 112 468 96 508 110 C526 116 528 148 504 158 C448 176 340 174 260 172 C170 170 72 178 46 146 Z" fill="url(#soleGrad)" stroke="rgba(244,248,249,0.22)" stroke-width="2" />
+                <!-- Zone 1: Dual-Density Heel -->
+                <path class="sole-zone is-active" data-zone="heel" d="M50 144 C46 118 68 92 126 94 L168 98 L160 168 C108 170 64 166 50 144 Z" />
+                <!-- Zone 2: Carbon Torsion Shank -->
+                <path class="sole-zone" data-zone="shank" d="M180 100 L330 114 L326 168 L172 168 Z" />
+                <!-- Zone 3: Lugged Forefoot Grip -->
+                <path class="sole-zone" data-zone="forefoot" d="M342 114 C406 114 468 98 506 112 C522 118 522 146 502 154 C452 170 386 170 338 168 Z" />
+                <!-- Tread ribs -->
+                <g stroke="rgba(244,248,249,0.25)" stroke-width="1.5">
+                  <line x1="82" y1="168" x2="90" y2="178" />
+                  <line x1="118" y1="168" x2="126" y2="178" />
+                  <line x1="210" y1="168" x2="218" y2="176" />
+                  <line x1="252" y1="168" x2="260" y2="176" />
+                  <line x1="294" y1="168" x2="302" y2="176" />
+                  <line x1="374" y1="168" x2="382" y2="178" />
+                  <line x1="418" y1="166" x2="426" y2="176" />
+                  <line x1="460" y1="162" x2="468" y2="172" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="zone-tabs" role="tablist" aria-label="Outsole anatomy zones">
+              <button type="button" class="zone-btn is-active" role="tab" aria-selected="true" data-zone="heel">01 Dual-Density Heel</button>
+              <button type="button" class="zone-btn" role="tab" aria-selected="false" data-zone="shank">02 Carbon Torsion Shank</button>
+              <button type="button" class="zone-btn" role="tab" aria-selected="false" data-zone="forefoot">03 Lugged Forefoot Grip</button>
+            </div>
+
+            <p class="zone-desc" id="zone-desc">
+              52C compression EVA cradle surrounds a 44C rebound core to absorb stair and concrete heel strikes without wallow.
+            </p>
+          </div>
+
+          <!-- Right: Sizing + Spec Bar + Add to Cart -->
+          <div class="buy-panel reveal delay-1">
+            <h3 class="edition-title" id="edition-title">CARBEX 04 — Glacier Teal</h3>
+            <p class="edition-sub" id="edition-sub">Ballistic ripstop quarter panels, washed slate suede mudguard, and semi-translucent ice tread.</p>
+
+            <dl class="spec-bar">
+              <div class="spec-cell">
+                <dd class="num pop" id="spec-weight">318 g</dd>
+                <dt>Single Shoe (EU 42)</dt>
+              </div>
+              <div class="spec-cell">
+                <dd class="num" id="spec-stack">34 mm</dd>
+                <dt>Heel Stack</dt>
+              </div>
+              <div class="spec-cell">
+                <dd class="num" id="spec-drop">6 mm</dd>
+                <dt>Offset Drop</dt>
+              </div>
+            </dl>
+
+            <div class="size-head">
+              <span class="mono-tag">SELECT SIZE (EU / US)</span>
+              <span class="mono-tag" id="selected-size-label">EU 42 / US 9</span>
+            </div>
+
+            <div class="size-grid" role="radiogroup" aria-label="Shoe size">
+              <button type="button" class="size-btn" role="radio" aria-checked="false" data-size="EU 40 / US 7">40</button>
+              <button type="button" class="size-btn" role="radio" aria-checked="false" data-size="EU 41 / US 8">41</button>
+              <button type="button" class="size-btn is-active" role="radio" aria-checked="true" data-size="EU 42 / US 9">42</button>
+              <button type="button" class="size-btn" role="radio" aria-checked="false" data-size="EU 43 / US 10">43</button>
+              <button type="button" class="size-btn" role="radio" aria-checked="false" data-size="EU 44 / US 11">44</button>
+              <button type="button" class="size-btn" role="radio" aria-checked="false" data-size="EU 45 / US 12">45</button>
+            </div>
+
+            <div class="buy-actions">
+              <button type="button" class="lime-btn btn-interactive" id="add-to-cart">
+                <span>Add Pair to Bag — $240</span>
+              </button>
+              <p class="feedback-line" id="cart-feedback" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
   </main>
 </body>
