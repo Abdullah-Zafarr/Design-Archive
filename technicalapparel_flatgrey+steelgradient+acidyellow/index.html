@@ -99,6 +99,89 @@
       </div>
     </section>
 
+    <!-- CHAPTER 01: 7-GARMENT SEAMLESS CAPSULE -->
+    <section class="section section-dark" id="collection" aria-labelledby="col-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="chapter-tag">01 / SEAMLESS BONDED CAPSULE</p>
+            <h2 id="col-heading">Seven garments assembled with zero needle perforations</h2>
+          </div>
+          <p class="head-note">0.0 mm thread · 18–24 kHz ultrasonic weld</p>
+        </div>
+
+        <div class="garment-tabs reveal" role="tablist" aria-label="Capsule garments">
+          <button type="button" class="garment-tab is-active" role="tab" aria-selected="true" data-garment="01">01 Monolith Coat</button>
+          <button type="button" class="garment-tab" role="tab" aria-selected="false" data-garment="02">02 Bonded Field Jacket</button>
+          <button type="button" class="garment-tab" role="tab" aria-selected="false" data-garment="03">03 Welded Trouser</button>
+          <button type="button" class="garment-tab" role="tab" aria-selected="false" data-garment="04">04 Collarless Blazer</button>
+          <button type="button" class="garment-tab" role="tab" aria-selected="false" data-garment="05">05 Membrane Shell</button>
+          <button type="button" class="garment-tab" role="tab" aria-selected="false" data-garment="06">06 Ribless Knit</button>
+          <button type="button" class="garment-tab" role="tab" aria-selected="false" data-garment="07">07 Storm Cape</button>
+        </div>
+
+        <div class="inspector-grid reveal delay-1">
+          <div class="seam-panel">
+            <div class="seam-top">
+              <span class="mono-id" id="g-code">NS-FW26-01 · ANTWERP ARCHIVE</span>
+              <span class="mono-temp num" id="g-temp">148 °C BOND</span>
+            </div>
+
+            <div class="seam-diagram-box">
+              <svg class="seam-svg" viewBox="0 0 540 210" role="img" aria-label="Ultrasonic bonded seam cross-section">
+                <!-- Outer bonded wool face -->
+                <path d="M36 58 L230 58 L266 84 L504 84" fill="none" stroke="#F3F4F6" stroke-width="10" stroke-linecap="butt" />
+                <!-- Inner acoustic lining -->
+                <path d="M36 144 L230 144 L266 118 L504 118" fill="none" stroke="#7C7E8B" stroke-width="8" stroke-linecap="butt" />
+                <!-- Acid yellow ultrasonic weld core -->
+                <path id="weld-core" d="M222 70 L276 101 L494 101" fill="none" stroke="#FBF91C" stroke-width="5" stroke-dasharray="10 6" />
+                <!-- Calibration guide lines -->
+                <line x1="250" y1="24" x2="250" y2="184" stroke="rgba(251,249,28,0.45)" stroke-width="1.5" stroke-dasharray="4 4" />
+                <circle cx="250" cy="101" r="7" fill="#FBF91C" />
+                <text x="40" y="38" fill="#9C9C9C" font-family="JetBrains Mono, monospace" font-size="11">420 GSM VIRGIN WOOL FACE</text>
+                <text x="272" y="172" fill="#FBF91C" font-family="JetBrains Mono, monospace" font-size="11">ULTRASONIC POLYMER FUSION (0.0 MM STITCH)</text>
+              </svg>
+            </div>
+
+            <p class="seam-desc" id="g-desc">
+              Full-length architectural overcoat cut from two-layer bonded merino gabardine with an uninterrupted lapel fold and concealed magnetic placket.
+            </p>
+          </div>
+
+          <div class="spec-panel">
+            <h3 id="g-title">01 Monolith Coat</h3>
+            <p class="spec-sub" id="g-finish">Matte Pitch Merino · Unlined Ultrasonic Edge</p>
+
+            <dl class="tech-dl">
+              <div class="tech-cell">
+                <dd class="num pop" id="g-gsm">420 gsm</dd>
+                <dt>Fabric Density</dt>
+              </div>
+              <div class="tech-cell">
+                <dd class="num" id="g-freq">20 kHz</dd>
+                <dt>Weld Frequency</dt>
+              </div>
+              <div class="tech-cell">
+                <dd class="num" id="g-stitch">0</dd>
+                <dt>Stitch Count</dt>
+              </div>
+              <div class="tech-cell">
+                <dd class="num" id="g-water">18,000 mm</dd>
+                <dt>Waterproof Column</dt>
+              </div>
+            </dl>
+
+            <div class="spec-actions">
+              <button type="button" class="acid-btn btn-interactive" id="add-archive">
+                Add to Archive Request
+              </button>
+              <p class="feedback-line" id="archive-feedback" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
   </main>
 </body>
