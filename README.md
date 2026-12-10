@@ -1,6 +1,6 @@
 # Design Archive
 
-A curated archive of 83 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
+A curated archive of 84 standalone HTML, CSS, and vanilla JS web design recreations built with **2 Quiet + 1 Loud** color systems and editorial grids.
 
 ## Visual Showcase
 
@@ -1247,6 +1247,21 @@ White Page `#FFFFFF` · Lime Paper `#D1DF70` · Cherry Red `#BA0A1A` · [Open de
 
 </details>
 
+
+### 84. NOSTITCH — Born In Silence Only
+Flat Grey `#9C9C9C` · Steel Gradient `#7C7E8B` · Acid Yellow `#FBF91C` · [Open design folder](./technicalapparel_flatgrey+steelgradient+acidyellow/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./technicalapparel_flatgrey+steelgradient+acidyellow/screenshots/hero-desktop.webp" width="560" alt="NOSTITCH Born In Silence Only desktop hero" /> | <img src="./technicalapparel_flatgrey+steelgradient+acidyellow/screenshots/hero-mobile.webp" width="165" alt="NOSTITCH Born In Silence Only mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![NOSTITCH Born In Silence Only full desktop](./technicalapparel_flatgrey+steelgradient+acidyellow/screenshots/full-desktop.webp)
+
+</details>
+
 ---
 
 ## Flagship Index (`main` branch)
@@ -1338,6 +1353,7 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 81 | **VANTA** Silent At 200 | White, Graphite, Signal Red | [electricmotorcycle_white+graphite+signalred](./electricmotorcycle_white+graphite+signalred/README.md) |
 | 82 | **CARBEX** Footprints In The Gravity | Teal Page, Sky Glow, Acid Lime | [sneakerbrand_teal+skyglow+acidlime](./sneakerbrand_teal+skyglow+acidlime/README.md) |
 | 83 | **M.ARLOWE** SS NRD.26 | White Page, Lime Paper, Cherry Red | [fashioncapsule_white+limepaper+cherryred](./fashioncapsule_white+limepaper+cherryred/README.md) |
+| 84 | **NOSTITCH** Born In Silence Only | Flat Grey, Steel Gradient, Acid Yellow | [technicalapparel_flatgrey+steelgradient+acidyellow](./technicalapparel_flatgrey+steelgradient+acidyellow/README.md) |
 
 ---
 
