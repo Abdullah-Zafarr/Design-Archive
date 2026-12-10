@@ -212,6 +212,100 @@
       </div>
     </section>
 
+    <!-- CHAPTER 02: THREE-CITY ATELIER NOTES -->
+    <section class="section section-lime" id="ateliers" aria-labelledby="atelier-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="chapter-tag chapter-tag--dark">02 / ATELIER DISPATCH</p>
+            <h2 id="atelier-heading">Three showrooms carrying physical print editions and full size runs</h2>
+          </div>
+          <dl class="atelier-metrics">
+            <div>
+              <dd class="num">14</dd>
+              <dt>Silhouettes</dt>
+            </div>
+            <div>
+              <dd class="num">320 gsm</dd>
+              <dt>Nylon Shell</dt>
+            </div>
+            <div>
+              <dd class="num">03</dd>
+              <dt>Cities</dt>
+            </div>
+          </dl>
+        </div>
+
+        <div class="city-tabs reveal" role="tablist" aria-label="Select showroom city">
+          <button type="button" class="city-btn is-active" role="tab" aria-selected="true" data-city="berlin">01 Berlin</button>
+          <button type="button" class="city-btn" role="tab" aria-selected="false" data-city="tokyo">02 Tokyo</button>
+          <button type="button" class="city-btn" role="tab" aria-selected="false" data-city="newyork">03 New York</button>
+        </div>
+
+        <div class="atelier-ledger reveal delay-1">
+          <div class="atelier-detail">
+            <span class="mono-idx" id="city-district">MITTE GALLERY DISTRICT · BERLIN</span>
+            <h3 id="city-title">M.ARLOWE Berlin Print Room</h3>
+            <p id="city-copy">Full outerwear rack, silk archive table, and 200 numbered copies of Noise Edition Issue 01 bound on uncoated 140 gsm paper.</p>
+          </div>
+          <dl class="atelier-facts">
+            <div>
+              <dt>Showroom Hours</dt>
+              <dd class="num" id="city-hours">Tue–Sat · 11:00–19:00</dd>
+            </div>
+            <div>
+              <dt>Capsule Availability</dt>
+              <dd id="city-stock">Frames 01–06 in stock</dd>
+            </div>
+            <div>
+              <dt>Press Contact</dt>
+              <dd id="city-email">berlin@marlowe.example</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 03: REQUEST PRINT COPY / SHOWROOM -->
+    <section class="section section-cherry" id="request" aria-labelledby="req-heading">
+      <div class="wrap req-grid">
+        <div class="reveal">
+          <p class="chapter-tag chapter-tag--white">03 / PRINT EDITION &amp; SHOWROOM</p>
+          <h2 id="req-heading">Request an Issue 01 print copy or book a fitting</h2>
+          <p class="req-copy">Reserve a physical lookbook edition or schedule a private rack viewing in Berlin, Tokyo, or New York.</p>
+        </div>
+
+        <form class="req-form reveal delay-1" id="req-form" novalidate>
+          <div class="field-row">
+            <label for="req-name">Full Name</label>
+            <input id="req-name" name="name" type="text" placeholder="Sora Takahashi" required />
+          </div>
+          <div class="field-row">
+            <label for="req-email">Work or Press Email</label>
+            <input id="req-email" name="email" type="email" placeholder="press@marlowe.example" required />
+          </div>
+          <div class="field-row">
+            <label for="req-city">Preferred Showroom</label>
+            <select id="req-city" name="city">
+              <option value="Berlin">Berlin — Mitte</option>
+              <option value="Tokyo">Tokyo — Jingumae</option>
+              <option value="New York">New York — Crosby St</option>
+            </select>
+          </div>
+          <p class="form-error" id="req-error" aria-live="polite"></p>
+          <button type="submit" class="white-btn btn-interactive">Request Print Copy</button>
+        </form>
+
+        <div class="req-done" id="req-done" hidden>
+          <p class="mono-idx">ISSUE 01 LOGGED</p>
+          <h3 id="req-code">Edition Pass #NRD-264</h3>
+          <p id="req-summary"></p>
+          <button type="button" class="outline-dark-btn" id="req-reset">Update Request</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
 
   </main>
 </body>
