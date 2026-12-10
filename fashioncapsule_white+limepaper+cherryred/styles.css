@@ -366,3 +366,78 @@ img { display: block; max-width: 100%; }
   border-color: var(--ink);
 }
 
+/* Chapter 01 Frames Grid (no double seams) */
+.frames-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(17, 17, 17, 0.16);
+  border-left: 1px solid rgba(17, 17, 17, 0.16);
+}
+.frame-card {
+  padding: 28px;
+  border-right: 1px solid rgba(17, 17, 17, 0.16);
+  border-bottom: 1px solid rgba(17, 17, 17, 0.16);
+  background: var(--white-page);
+  display: flex;
+  flex-direction: column;
+  transition: background-color 220ms var(--ease), color 220ms var(--ease);
+}
+.frame-card[hidden] { display: none; }
+
+.frame-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.mono-idx {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--cherry-red);
+}
+.city-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+.frame-card h3 { margin: 0 0 10px; font-size: 22px; letter-spacing: -0.02em; }
+.frame-card .muted { margin: 0 0 28px; font-size: 14px; color: var(--ink-muted); }
+
+.frame-foot {
+  margin: auto 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(17, 17, 17, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.spec-line { font-family: var(--font-mono); font-size: 12px; color: var(--ink-muted); }
+
+.save-frame-btn {
+  min-height: 38px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease);
+}
+.save-frame-btn.is-saved {
+  background: var(--cherry-red);
+  color: var(--white-page);
+  border-color: var(--cherry-red);
+}
+
+.fill-hover:hover, .fill-hover:focus-within {
+  background: var(--lime-paper);
+  color: var(--ink);
+}
+.fill-hover:hover .mono-idx, .fill-hover:hover .muted, .fill-hover:hover .city-pill, .fill-hover:hover .spec-line {
+  color: var(--ink);
+}
+
