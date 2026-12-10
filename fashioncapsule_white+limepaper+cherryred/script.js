@@ -81,4 +81,111 @@
     });
   });
 
+  // Dossier Saved Frames
+  const dossierOpen = document.getElementById('dossier-open');
+  const dossierClose = document.getElementById('dossier-close');
+  const dossierOverlay = document.getElementById('dossier-overlay');
+  const dossierDrawer = document.getElementById('dossier-drawer');
+  const dossierCount = document.getElementById('dossier-count');
+  const dossierList = document.getElementById('dossier-list');
+  const dossierClear = document.getElementById('dossier-clear');
+  const saveBtns = document.querySelectorAll('.save-frame-btn');
+
+  let savedIds = [];
+  try {
+    savedIds = JSON.parse(localStorage.getItem(STORAGE_DOSSIER) || '[]');
+    if (!Array.isArray(savedIds)) savedIds = [];
+  } catch { savedIds = []; }
+
+  const persistDossier = () => {
+    try { localStorage.setItem(STORAGE_DOSSIER, JSON.stringify(savedIds)); } catch {}
+  };
+
+  const syncDossierUI = () => {
+    dossierCount.textContent = String(savedIds.length);
+    saveBtns.forEach((btn) => {
+      const id = btn.dataset.save;
+      const isSaved = savedIds.includes(id);
+      btn.classList.toggle('is-saved', isSaved);
+      btn.textContent = isSaved ? 'Saved' : 'Save Frame';
+    });
+    if (savedIds.length === 0) {
+      dossierList.innerHTML = '<p style="margin:0;font-size:14px;color:#404438;">No frames saved yet. Select Save Frame on any lookbook card.</p>';
+      return;
+    }
+    dossierList.innerHTML = '';
+    savedIds.forEach((id) => {
+      const f = FRAMES[id];
+      if (!f) return;
+      const item = document.createElement('div');
+      item.className = 'saved-item';
+      item.innerHTML = `<div><strong>Frame ${id} — ${f.title}</strong><span>${f.city} · ${f.mat}</span></div>`;
+      const rm = document.createElement('button');
+      rm.type = 'button';
+      rm.className = 'save-frame-btn';
+      rm.textContent = 'Remove';
+      rm.addEventListener('click', () => {
+        savedIds = savedIds.filter((x) => x !== id);
+        persistDossier();
+        syncDossierUI();
+      });
+      item.appendChild(rm);
+      dossierList.appendChild(item);
+    });
+  };
+
+  saveBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.save;
+      if (savedIds.includes(id)) {
+        savedIds = savedIds.filter((x) => x !== id);
+      } else {
+        savedIds.push(id);
+      }
+      persistDossier();
+      syncDossierUI();
+    });
+  });
+
+  dossierClear.addEventListener('click', () => {
+    savedIds = [];
+    persistDossier();
+    syncDossierUI();
+  });
+
+  const toggleDossier = (open) => {
+    dossierDrawer.hidden = !open;
+    if (open) dossierClose.focus();
+  };
+  dossierOpen.addEventListener('click', () => toggleDossier(true));
+  dossierClose.addEventListener('click', () => toggleDossier(false));
+  dossierOverlay.addEventListener('click', () => toggleDossier(false));
+  syncDossierUI();
+
+  // Atelier City Switcher
+  const cityBtns = document.querySelectorAll('.city-btn');
+  const cityDistrict = document.getElementById('city-district');
+  const cityTitle = document.getElementById('city-title');
+  const cityCopy = document.getElementById('city-copy');
+  const cityHours = document.getElementById('city-hours');
+  const cityStock = document.getElementById('city-stock');
+  const cityEmail = document.getElementById('city-email');
+
+  cityBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const data = CITIES[btn.dataset.city];
+      cityBtns.forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-selected', String(on));
+      });
+      cityDistrict.textContent = data.district;
+      cityTitle.textContent = data.title;
+      cityCopy.textContent = data.copy;
+      cityHours.textContent = data.hours;
+      cityStock.textContent = data.stock;
+      cityEmail.textContent = data.email;
+    });
+  });
+
 })();
