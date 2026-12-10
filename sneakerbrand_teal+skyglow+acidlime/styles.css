@@ -346,3 +346,170 @@ img { display: block; max-width: 100%; }
   max-width: 22ch;
 }
 
+/* Chapter 01 Configurator */
+.edition-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tab-btn {
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 248, 249, 0.22);
+  background: var(--teal-deep);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+.tab-btn:hover { border-color: var(--acid-lime); }
+.tab-btn.is-active {
+  background: var(--acid-lime);
+  color: var(--ink);
+  border-color: var(--acid-lime);
+  font-weight: 600;
+}
+
+.cfg-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: stretch;
+}
+.anatomy-panel, .buy-panel {
+  background: #042E39;
+  border: 1px solid rgba(244, 248, 249, 0.14);
+  border-radius: 20px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+.anatomy-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.price-tag { color: var(--acid-lime); font-size: 16px; }
+
+.sole-stage {
+  margin: 28px 0;
+  padding: 20px;
+  background: var(--teal-void);
+  border: 1px solid rgba(244, 248, 249, 0.1);
+  border-radius: 14px;
+}
+.sole-svg { width: 100%; height: auto; display: block; }
+.sole-zone {
+  fill: rgba(33, 160, 208, 0.24);
+  stroke: rgba(244, 248, 249, 0.35);
+  stroke-width: 1.5;
+  cursor: pointer;
+  transition: fill 200ms var(--ease), stroke 200ms var(--ease);
+}
+.sole-zone:hover { fill: rgba(229, 247, 1, 0.35); }
+.sole-zone.is-active {
+  fill: rgba(229, 247, 1, 0.72);
+  stroke: var(--acid-lime);
+  stroke-width: 2;
+}
+
+.zone-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.zone-btn {
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(244, 248, 249, 0.18);
+  background: transparent;
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease);
+}
+.zone-btn.is-active {
+  background: var(--acid-lime);
+  color: var(--ink);
+  border-color: var(--acid-lime);
+  font-weight: 600;
+}
+.zone-desc {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(244, 248, 249, 0.84);
+  max-width: 56ch;
+}
+
+.edition-title { margin: 0 0 8px; font-size: 26px; letter-spacing: -0.02em; }
+.edition-sub { margin: 0 0 24px; font-size: 15px; color: rgba(244, 248, 249, 0.8); }
+
+.spec-bar {
+  margin: 0 0 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(244, 248, 249, 0.14);
+  border-left: 1px solid rgba(244, 248, 249, 0.14);
+}
+.spec-cell {
+  padding: 16px;
+  border-right: 1px solid rgba(244, 248, 249, 0.14);
+  border-bottom: 1px solid rgba(244, 248, 249, 0.14);
+}
+.spec-cell dd { margin: 0 0 4px; font-size: 24px; font-weight: 700; color: var(--paper); }
+.spec-cell dd.pop { color: var(--acid-lime); }
+.spec-cell dt { font-size: 12px; color: rgba(244, 248, 249, 0.72); }
+
+.size-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.size-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.size-btn {
+  min-height: 46px;
+  border-radius: 10px;
+  border: 1px solid rgba(244, 248, 249, 0.2);
+  background: var(--teal-void);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+.size-btn:hover { border-color: var(--acid-lime); }
+.size-btn.is-active {
+  background: var(--acid-lime);
+  color: var(--ink);
+  border-color: var(--acid-lime);
+  font-weight: 700;
+}
+
+.buy-actions { margin-top: auto; }
+.lime-btn {
+  width: 100%;
+  min-height: 52px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--acid-lime);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.feedback-line {
+  margin: 10px 0 0;
+  min-height: 20px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--acid-lime);
+}
+
