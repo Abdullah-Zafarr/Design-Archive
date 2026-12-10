@@ -147,4 +147,148 @@
     });
   });
 
+  // Persistent Archive List Drawer
+  const archiveOpen = document.getElementById('archive-open');
+  const archiveClose = document.getElementById('archive-close');
+  const archiveBackdrop = document.getElementById('archive-backdrop');
+  const archiveDrawer = document.getElementById('archive-drawer');
+  const archiveCount = document.getElementById('archive-count');
+  const archiveListEl = document.getElementById('archive-list');
+  const archiveClear = document.getElementById('archive-clear');
+  const addArchiveBtn = document.getElementById('add-archive');
+  const archiveFeedback = document.getElementById('archive-feedback');
+
+  let archiveIds = [];
+  try {
+    archiveIds = JSON.parse(localStorage.getItem(STORAGE_LIST) || '[]');
+    if (!Array.isArray(archiveIds)) archiveIds = [];
+  } catch { archiveIds = []; }
+
+  const saveList = () => {
+    try { localStorage.setItem(STORAGE_LIST, JSON.stringify(archiveIds)); } catch {}
+  };
+
+  const renderArchive = () => {
+    archiveCount.textContent = String(archiveIds.length);
+    if (archiveIds.length === 0) {
+      archiveListEl.innerHTML = '<p style="margin:0;font-size:14px;color:#9C9C9C;">No garments requested yet. Choose any prototype from 01–07 to add.</p>';
+      return;
+    }
+    archiveListEl.innerHTML = '';
+    archiveIds.forEach((id) => {
+      const g = GARMENTS[id];
+      if (!g) return;
+      const row = document.createElement('div');
+      row.className = 'archive-item';
+      row.innerHTML = `<div><strong>${g.title}</strong><span>${g.gsm} · ${g.freq} weld</span></div>`;
+      const rm = document.createElement('button');
+      rm.type = 'button';
+      rm.className = 'rm-btn';
+      rm.textContent = 'Remove';
+      rm.addEventListener('click', () => {
+        archiveIds = archiveIds.filter((x) => x !== id);
+        saveList();
+        renderArchive();
+      });
+      row.appendChild(rm);
+      archiveListEl.appendChild(row);
+    });
+  };
+
+  addArchiveBtn.addEventListener('click', () => {
+    if (!archiveIds.includes(activeId)) {
+      archiveIds.push(activeId);
+      saveList();
+      renderArchive();
+      archiveFeedback.textContent = `${GARMENTS[activeId].title} added to archive list.`;
+    } else {
+      archiveFeedback.textContent = `${GARMENTS[activeId].title} is already in your archive list.`;
+    }
+  });
+
+  archiveClear.addEventListener('click', () => {
+    archiveIds = [];
+    saveList();
+    renderArchive();
+  });
+
+  const toggleArchive = (open) => {
+    archiveDrawer.hidden = !open;
+    if (open) archiveClose.focus();
+  };
+  archiveOpen.addEventListener('click', () => toggleArchive(true));
+  archiveClose.addEventListener('click', () => toggleArchive(false));
+  archiveBackdrop.addEventListener('click', () => toggleArchive(false));
+  renderArchive();
+
+  // RSVP Form
+  const rsvpForm = document.getElementById('rsvp-form');
+  const rsvpError = document.getElementById('rsvp-error');
+  const rsvpDone = document.getElementById('rsvp-done');
+  const rsvpSummary = document.getElementById('rsvp-summary');
+  const rsvpReset = document.getElementById('rsvp-reset');
+  const rsvpName = document.getElementById('rsvp-name');
+  const rsvpEmail = document.getElementById('rsvp-email');
+  const rsvpSlot = document.getElementById('rsvp-slot');
+
+  const showRsvpDone = (p) => {
+    rsvpForm.hidden = true;
+    rsvpDone.hidden = false;
+    rsvpSummary.textContent = `${p.name} (${p.email}) — ${p.slot} confirmed at Antwerp gallery.`;
+  };
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_RSVP) || 'null');
+    if (saved && saved.email) showRsvpDone(saved);
+  } catch {}
+
+  rsvpForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = rsvpName.value.trim();
+    const email = rsvpEmail.value.trim();
+    const slot = rsvpSlot.value;
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      rsvpError.textContent = 'Enter your name and a valid email address.';
+      return;
+    }
+    rsvpError.textContent = '';
+    const payload = { name, email, slot };
+    try { localStorage.setItem(STORAGE_RSVP, JSON.stringify(payload)); } catch {}
+    showRsvpDone(payload);
+  });
+
+  rsvpReset.addEventListener('click', () => {
+    try { localStorage.removeItem(STORAGE_RSVP); } catch {}
+    rsvpDone.hidden = true;
+    rsvpForm.hidden = false;
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (!archiveDrawer.hidden) toggleArchive(false);
+      if (!mobileMenu.hidden) setMenu(false);
+    }
+  });
+
+  // Scroll Reveals
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+    reveals.forEach((el) => io.observe(el));
+    requestAnimationFrame(() => {
+      reveals.forEach((el) => {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.94) {
+          el.classList.add('is-visible');
+        }
+      });
+    });
+  } else {
+    reveals.forEach((el) => el.classList.add('is-visible'));
+  }
 })();
