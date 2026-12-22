@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in the Flow is a deep work and focus platform with a wall-clock sprint timer, daily routine checklist, and readable field guides." />
+  <title>GET IN THE FLOW — Deep Work &amp; Focus Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <button
+        type="button"
+        class="icon-btn header-menu-btn"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-drawer"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#focus">FOCUS</a>
+          <a href="#tools">TOOLS</a>
+          <a href="#routine">ROUTINE</a>
+          <a href="#resources">RESOURCES</a>
+        </nav>
+
+        <button
+          type="button"
+          class="icon-btn header-search-btn"
+          id="search-toggle"
+          aria-label="Search focus tools and guides"
+          aria-expanded="false"
+          aria-controls="search-dialog"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.65" y1="16.65" x2="21" y2="21" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="focus" aria-label="Focus overview">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./assets/flow-walker.webp"
+          alt=""
+          width="1920"
+          height="1080"
+          class="hero-img"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim-left"></div>
+        <div class="hero-scrim-right"></div>
+        <div class="hero-scrim-edge"></div>
+      </div>
+
+      <div class="hero-frame">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-kicker-row">
+              <span class="hero-kicker" id="hero-kicker">A GUIDE TO</span>
+              <span class="hero-kicker-line" aria-hidden="true"></span>
+            </div>
+
+            <h1 class="hero-title" id="hero-title">
+              <span class="hero-title-line hero-sans" id="hero-line-1">GET IN</span>
+              <span class="hero-title-line">
+                <span class="hero-sans" id="hero-line-2">THE</span>
+                <span class="hero-serif-italic" id="hero-line-serif">FLOW</span>
+              </span>
+            </h1>
+
+            <p class="hero-subhead" id="hero-subhead">
+              Build focus, cut distractions, and do your best work.
+            </p>
+
+            <a href="#tools" class="hero-cta btn-interactive" id="hero-cta">
+              <span id="hero-cta-label">EXPLORE</span>
+              <svg class="cta-arrow" width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="1" y1="7" x2="16" y2="7" />
+                <polyline points="11,2 16,7 11,12" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-rail" role="tablist" aria-label="Focus chapters">
+            <button
+              type="button"
+              role="tab"
+              id="slide-tab-0"
+              class="rail-item is-active"
+              aria-selected="true"
+              data-slide="0"
+            >
+              <span class="rail-dot" aria-hidden="true"></span>
+              <span class="rail-label">Focus Better</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="slide-tab-1"
+              class="rail-item"
+              aria-selected="false"
+              data-slide="1"
+            >
+              <span class="rail-dot" aria-hidden="true"></span>
+              <span class="rail-label">Work Deeper</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="slide-tab-2"
+              class="rail-item"
+              aria-selected="false"
+              data-slide="2"
+            >
+              <span class="rail-dot" aria-hidden="true"></span>
+              <span class="rail-label">Stay in Flow</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-progress-wrap">
+            <span class="hero-counter mono tabular" id="hero-counter" aria-live="polite">01 / 03</span>
+            <div
+              class="hero-track"
+              role="progressbar"
+              aria-label="Chapter slide progress"
+              aria-valuemin="1"
+              aria-valuemax="3"
+              aria-valuenow="1"
+              id="hero-progressbar"
+            >
+              <div class="hero-track-fill" id="hero-track-fill"></div>
+            </div>
+          </div>
+
+          <div class="hero-controls">
+            <button
+              type="button"
+              class="circle-btn circle-btn-outline btn-interactive"
+              id="hero-prev"
+              aria-label="Previous focus slide"
+            >
+              <svg width="16" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="17" y1="7" x2="2" y2="7" />
+                <polyline points="7,2 2,7 7,12" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="circle-btn circle-btn-crimson btn-interactive"
+              id="hero-next"
+              aria-label="Next focus slide"
+            >
+              <svg width="16" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="1" y1="7" x2="16" y2="7" />
+                <polyline points="11,2 16,7 11,12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 01: Warm Ivory — Live Focus Sprint Timer -->
+    <section class="chapter chapter-ivory" id="tools" aria-labelledby="tools-heading">
+      <div class="wrap">
+        <div class="chapter-head">
+          <div class="chapter-meta">
+            <span class="chapter-num mono tabular">01</span>
+            <span class="chapter-tag">Sprint timer</span>
+          </div>
+          <div class="chapter-head-main">
+            <h2 class="chapter-title" id="tools-heading">
+              Time the block and guard your attention
+            </h2>
+            <p class="chapter-lead">
+              Wall-clock countdown anchored to system time, so background tabs never stall a session.
+            </p>
+          </div>
+        </div>
+
+        <div class="preset-bar" role="tablist" aria-label="Timer duration presets">
+          <button type="button" role="tab" class="preset-tab is-active" aria-selected="true" data-preset="deep" data-minutes="50">
+            Deep <span class="mono tabular">50m</span>
+          </button>
+          <button type="button" role="tab" class="preset-tab" aria-selected="false" data-preset="pomodoro" data-minutes="25">
+            Pomodoro <span class="mono tabular">25m</span>
+          </button>
+          <button type="button" role="tab" class="preset-tab" aria-selected="false" data-preset="sprint" data-minutes="15">
+            Sprint <span class="mono tabular">15m</span>
+          </button>
+          <button type="button" role="tab" class="preset-tab" aria-selected="false" data-preset="break" data-minutes="5">
+            Break <span class="mono tabular">5m</span>
+          </button>
+        </div>
+
+        <div class="timer-layout">
+          <div class="timer-stage">
+            <div class="ring-wrap">
+              <svg class="timer-ring" viewBox="0 0 280 280" width="280" height="280" aria-hidden="true">
+                <circle class="ring-track" cx="140" cy="140" r="122" />
+                <circle class="ring-progress" id="timer-ring-progress" cx="140" cy="140" r="122" />
+              </svg>
+              <div class="timer-center">
+                <span class="timer-mode" id="timer-mode-label">Deep block</span>
+                <output class="timer-display mono tabular" id="timer-display" aria-live="off">50:00</output>
+                <span class="timer-status" id="timer-status">Ready</span>
+              </div>
+            </div>
+
+            <div class="completion-banner" id="timer-complete-banner" role="status" aria-live="polite" hidden>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span id="timer-complete-text">Sprint logged. Take a short break before the next block.</span>
+            </div>
+          </div>
+
+          <div class="timer-controls-col">
+            <div class="timer-actions">
+              <button type="button" class="btn-solid-crimson btn-interactive" id="timer-start-btn">Start session</button>
+              <button type="button" class="btn-outline-dark btn-interactive" id="timer-reset-btn">Reset</button>
+              <button type="button" class="btn-ghost-dark" id="timer-log-btn">Log done</button>
+            </div>
+
+            <div class="note-field">
+              <label for="session-note" class="field-label">Current session target</label>
+              <input
+                type="text"
+                id="session-note"
+                class="text-input input-light"
+                maxlength="80"
+                placeholder="Draft section two without switching tabs"
+                autocomplete="off"
+              />
+            </div>
+
+            <dl class="stats-grid">
+              <div class="stat-cell">
+                <dt>Sessions completed</dt>
+                <dd class="mono tabular stat-primary" id="stat-sessions">0</dd>
+              </div>
+              <div class="stat-cell">
+                <dt>Focused minutes</dt>
+                <dd class="mono tabular" id="stat-minutes">0</dd>
+              </div>
+              <div class="stat-cell">
+                <dt>Active preset</dt>
+                <dd class="mono tabular" id="stat-preset">50m</dd>
+              </div>
+            </dl>
+
+            <div class="recent-log">
+              <div class="recent-log-head">
+                <h3 class="sub-heading">Recent sprints</h3>
+                <button type="button" class="text-action-dark" id="clear-history-btn">Clear log</button>
+              </div>
+              <ul class="log-list" id="sprint-log-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Charcoal Black — Daily Focus Routine Builder -->
+    <section class="chapter chapter-charcoal" id="routine" aria-labelledby="routine-heading">
+      <div class="wrap">
+        <div class="chapter-head">
+          <div class="chapter-meta">
+            <span class="chapter-num mono tabular">02</span>
+            <span class="chapter-tag">Daily routine</span>
+          </div>
+          <div class="chapter-head-main">
+            <h2 class="chapter-title" id="routine-heading">
+              Repeatable rituals before opening the inbox
+            </h2>
+            <p class="chapter-lead">
+              Check off your five baseline habits or add custom steps. Progress saves locally in this browser.
+            </p>
+          </div>
+        </div>
+
+        <div class="routine-toolbar">
+          <div class="routine-filters" role="tablist" aria-label="Filter rituals by phase">
+            <button type="button" role="tab" class="filter-tab is-active" aria-selected="true" data-filter="all">All</button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="Morning">Morning</button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="Deep Work">Deep Work</button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="Reset">Reset</button>
+          </div>
+
+          <div class="routine-summary">
+            <span class="mono tabular routine-count" id="routine-count">0 / 5 complete</span>
+            <div class="routine-progress-track" aria-hidden="true">
+              <div class="routine-progress-fill" id="routine-progress-fill"></div>
+            </div>
+            <button type="button" class="text-action-light" id="routine-reset-btn">Reset checks</button>
+          </div>
+        </div>
+
+        <ul class="routine-list" id="routine-list" aria-label="Daily focus checklist"></ul>
+
+        <div class="routine-empty" id="routine-empty" hidden>
+          <p class="mono tabular empty-code">00</p>
+          <p class="empty-msg">No rituals match this phase yet.</p>
+          <button type="button" class="btn-outline-light btn-interactive" id="routine-show-all-btn">Show all rituals</button>
+        </div>
+
+        <form class="routine-form" id="routine-form" novalidate>
+          <div class="routine-form-field routine-form-title">
+            <label for="ritual-title" class="field-label field-label-light">Add ritual step</label>
+            <input
+              type="text"
+              id="ritual-title"
+              class="text-input input-dark"
+              maxlength="72"
+              placeholder="Close Slack until noon"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="routine-form-field">
+            <label for="ritual-category" class="field-label field-label-light">Phase</label>
+            <select id="ritual-category" class="text-input input-dark">
+              <option value="Morning">Morning</option>
+              <option value="Deep Work" selected>Deep Work</option>
+              <option value="Reset">Reset</option>
+            </select>
+          </div>
+
+          <div class="routine-form-field routine-form-mins">
+            <label for="ritual-minutes" class="field-label field-label-light">Minutes</label>
+            <input
+              type="number"
+              id="ritual-minutes"
+              class="text-input input-dark mono tabular"
+              min="1"
+              max="180"
+              value="15"
+              required
+            />
+          </div>
+
+          <div class="routine-form-submit">
+            <button type="submit" class="btn-solid-crimson btn-interactive">Add step</button>
+          </div>
+
+          <p class="form-error" id="routine-form-error" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Crimson Red — Field Resources & Weekly Brief -->
+    <section class="chapter chapter-crimson" id="resources" aria-labelledby="resources-heading">
+      <div class="wrap">
+        <div class="chapter-head">
+          <div class="chapter-meta">
+            <span class="chapter-num mono tabular">03</span>
+            <span class="chapter-tag">Field resources</span>
+          </div>
+          <div class="chapter-head-main">
+            <h2 class="chapter-title" id="resources-heading">
+              Practical protocols you can read or save offline
+            </h2>
+            <p class="chapter-lead">
+              Three plain-text field sheets for cutting noise, pacing 90-minute cycles, and resetting your desk.
+            </p>
+          </div>
+        </div>
+
+        <ul class="resource-list" aria-label="Focus field guides">
+          <li class="resource-row">
+            <div class="resource-main">
+              <span class="resource-index mono tabular">01</span>
+              <div>
+                <h3 class="resource-title">Notification Audit</h3>
+                <p class="resource-desc">Strip every non-human ping across phone and desktop in twelve minutes.</p>
+              </div>
+            </div>
+            <div class="resource-meta">
+              <span class="mono tabular resource-len">6 steps</span>
+              <button type="button" class="btn-outline-white btn-interactive" data-open-guide="audit">Read guide</button>
+            </div>
+          </li>
+          <li class="resource-row">
+            <div class="resource-main">
+              <span class="resource-index mono tabular">02</span>
+              <div>
+                <h3 class="resource-title">90-Minute Block Map</h3>
+                <p class="resource-desc">Structure one hard deliverable across warm-up, deep middle, and wrap notes.</p>
+              </div>
+            </div>
+            <div class="resource-meta">
+              <span class="mono tabular resource-len">5 phases</span>
+              <button type="button" class="btn-outline-white btn-interactive" data-open-guide="block-map">Read guide</button>
+            </div>
+          </li>
+          <li class="resource-row">
+            <div class="resource-main">
+              <span class="resource-index mono tabular">03</span>
+              <div>
+                <h3 class="resource-title">Desk Reset Protocol</h3>
+                <p class="resource-desc">Close every open loop in ten minutes so tomorrow starts on the right file.</p>
+              </div>
+            </div>
+            <div class="resource-meta">
+              <span class="mono tabular resource-len">4 steps</span>
+              <button type="button" class="btn-outline-white btn-interactive" data-open-guide="desk-reset">Read guide</button>
+            </div>
+          </li>
+        </ul>
+
+        <div class="brief-panel">
+          <div class="brief-copy">
+            <h3 class="brief-title">Weekly Focus Brief</h3>
+            <p class="brief-desc">
+              One short note every Sunday with a single experiment to run the following week.
+            </p>
+            <p class="brief-honesty">
+              Local preview only. Submissions stay in this browser and are not sent to a server.
+            </p>
+          </div>
+
+          <div class="brief-form-wrap">
+            <form class="brief-form" id="brief-form" novalidate>
+              <label for="brief-email" class="field-label field-label-light">Email address</label>
+              <div class="brief-input-row">
+                <input
+                  type="email"
+                  id="brief-email"
+                  class="text-input input-crimson"
+                  placeholder="you@domain.example"
+                  autocomplete="email"
+                  required
+                />
+                <button type="submit" class="btn-solid-dark btn-interactive">Subscribe</button>
+              </div>
+              <p class="form-error form-error-white" id="brief-error" role="alert" hidden></p>
+            </form>
+
+            <div class="brief-confirm" id="brief-confirm" role="status" aria-live="polite" hidden>
+              <p class="brief-confirm-msg">
+                Recorded <strong id="brief-confirm-email"></strong> for the weekly brief preview.
+              </p>
+              <button type="button" class="btn-outline-white btn-interactive" id="brief-reset-btn">Use another email</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-col">
+        <p class="footer-heading">Sections</p>
+        <ul class="footer-links">
+          <li><a href="#focus">Focus</a></li>
+          <li><a href="#tools">Sprint timer</a></li>
+          <li><a href="#routine">Daily routine</a></li>
+          <li><a href="#resources">Field resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Guides</p>
+        <ul class="footer-links">
+          <li><button type="button" class="footer-link-btn" data-open-guide="audit">Notification Audit</button></li>
+          <li><button type="button" class="footer-link-btn" data-open-guide="block-map">90-Minute Block Map</button></li>
+          <li><button type="button" class="footer-link-btn" data-open-guide="desk-reset">Desk Reset Protocol</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Contact</p>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@getintheflow.example">hello@getintheflow.example</a></li>
+          <li class="footer-note">Local-first browser workspace</li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-end">
+        <p class="footer-note">Get in the Flow</p>
+        <p class="footer-note mono tabular">2026</p>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <span class="footer-wordmark">FLOW</span>
+    </div>
+  </footer>
+
+  <!-- Navigation Index Drawer -->
+  <div class="drawer-backdrop" id="nav-drawer" role="dialog" aria-modal="true" aria-labelledby="nav-drawer-title" hidden>
+    <div class="drawer-panel drawer-left">
+      <div class="drawer-head">
+        <span class="drawer-title" id="nav-drawer-title">Index</span>
+        <button type="button" class="icon-btn drawer-close" data-close-drawer="nav-drawer" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="drawer-nav" aria-label="Chapter index">
+        <a href="#focus" class="drawer-link" data-close-drawer="nav-drawer">
+          <span class="mono tabular">00</span>
+          <span>Get in the Flow</span>
+        </a>
+        <a href="#tools" class="drawer-link" data-close-drawer="nav-drawer">
+          <span class="mono tabular">01</span>
+          <span>Focus Sprint Timer</span>
+        </a>
+        <a href="#routine" class="drawer-link" data-close-drawer="nav-drawer">
+          <span class="mono tabular">02</span>
+          <span>Daily Focus Routine</span>
+        </a>
+        <a href="#resources" class="drawer-link" data-close-drawer="nav-drawer">
+          <span class="mono tabular">03</span>
+          <span>Field Resources</span>
+        </a>
+      </nav>
+
+      <div class="drawer-foot">
+        <p class="footer-note">Press Esc to close</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="drawer-backdrop" id="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title" hidden>
+    <div class="search-panel">
+      <div class="drawer-head">
+        <span class="drawer-title" id="search-title">Quick jump</span>
+        <button type="button" class="icon-btn drawer-close" data-close-drawer="search-dialog" aria-label="Close search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <label for="search-input" class="visually-hidden">Search sections, timers, and guides</label>
+      <input
+        type="search"
+        id="search-input"
+        class="text-input input-dark search-input"
+        placeholder="Search timer, routine, audit, block map..."
+        autocomplete="off"
+      />
+
+      <ul class="search-results" id="search-results" aria-label="Search results"></ul>
+    </div>
+  </div>
+
+  <!-- Guide Reader Drawer -->
+  <div class="drawer-backdrop" id="guide-drawer" role="dialog" aria-modal="true" aria-labelledby="guide-drawer-title" hidden>
+    <div class="drawer-panel drawer-right">
+      <div class="drawer-head">
+        <span class="mono tabular drawer-kicker" id="guide-drawer-kicker">Field guide</span>
+        <button type="button" class="icon-btn drawer-close" data-close-drawer="guide-drawer" aria-label="Close guide reader">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <h2 class="guide-reader-title" id="guide-drawer-title">Guide title</h2>
+      <p class="guide-reader-lead" id="guide-drawer-lead"></p>
+      <ol class="guide-steps" id="guide-drawer-steps"></ol>
+
+      <div class="drawer-foot guide-drawer-foot">
+        <button type="button" class="btn-solid-crimson btn-interactive" id="guide-download-btn">Download .txt</button>
+        <button type="button" class="btn-outline-light btn-interactive" data-close-drawer="guide-drawer">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
