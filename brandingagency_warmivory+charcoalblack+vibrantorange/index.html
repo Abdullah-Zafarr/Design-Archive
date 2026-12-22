@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Make Your Brand is an identity and branding studio building sharp visual systems, packaging, and digital brands for category challengers.">
+  <title>Make Your Brand — Identity &amp; Brand Systems Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner wrap">
+      <a class="brand-link" href="#top" aria-label="Make Your Brand home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <rect x="2" y="2" width="18" height="18" rx="4" stroke="currentColor" stroke-width="2"></rect>
+            <circle cx="11" cy="11" r="4" fill="#FF5A00"></circle>
+          </svg>
+        </span>
+        <span class="brand-name">Make Your</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#lab">Contrast Lab</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="#contact">Start Project</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav class="mobile-nav-inner wrap" aria-label="Mobile navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#lab">Contrast Lab</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary mobile-nav-cta" href="#contact">Start Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero: Exact depth-sandwiched poster composition -->
+    <section class="hero" id="top" aria-label="Make Your Brand hero">
+      <div class="hero-type" aria-hidden="false">
+        <p class="hero-kicker">MAKE YOUR</p>
+        <h1 class="hero-title">Brand</h1>
+      </div>
+
+      <div class="hero-stage" aria-hidden="true">
+        <img
+          class="hero-crowd"
+          src="./assets/fedora-crowd-cutout.png"
+          alt=""
+          width="1344"
+          height="756"
+          decoding="sync"
+          fetchpriority="high"
+        >
+        <img
+          class="hero-fedora"
+          src="./assets/fedora-crowd-cutout.png"
+          alt=""
+          width="1344"
+          height="756"
+          decoding="sync"
+          fetchpriority="high"
+        >
+      </div>
+
+      <img
+        class="sr-only"
+        src="./assets/fedora-crowd-cutout.png"
+        alt="A lone figure in an orange suit and fedora standing out amidst a monochrome crowd in white suits and hats"
+      >
+
+      <div class="hero-anchor wrap">
+        <a class="scroll-cue" href="#work">
+          <span>Selected work</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"></path>
+            <path d="m19 12-7 7-7-7"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Chapter 01: Charcoal Black — Selected Brand Systems -->
+    <section class="chapter chapter-charcoal" id="work" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <div class="chapter-index-group">
+            <span class="chapter-index">01</span>
+            <h2 class="chapter-title" id="work-heading">Selected brand systems</h2>
+          </div>
+          <p class="chapter-lead">Identity systems, packaging architectures, and digital guidelines built for founders tired of blending into category templates.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter case studies by discipline">
+          <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="All">
+            All <span class="tab-count">6</span>
+          </button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="Identity">
+            Identity <span class="tab-count">2</span>
+          </button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="Packaging">
+            Packaging <span class="tab-count">2</span>
+          </button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="Digital">
+            Digital <span class="tab-count">2</span>
+          </button>
+        </div>
+
+        <div class="work-grid" id="work-grid" role="tabpanel" aria-live="polite"></div>
+
+        <!-- Services hairline ledger -->
+        <div class="sub-block" id="services">
+          <div class="sub-block-head reveal">
+            <span class="chapter-index">01.A</span>
+            <h3 class="sub-heading">Core capabilities</h3>
+          </div>
+          <div class="ledger-grid ledger-3 reveal">
+            <article class="ledger-cell">
+              <span class="ledger-num">01</span>
+              <h4 class="ledger-title">Identity systems</h4>
+              <p class="ledger-copy">Wordmarks, geometric symbols, color systems, and typographic hierarchies engineered for print and screen legibility.</p>
+              <p class="ledger-meta">4 to 6 weeks</p>
+            </article>
+            <article class="ledger-cell">
+              <span class="ledger-num">02</span>
+              <h4 class="ledger-title">Packaging &amp; print</h4>
+              <p class="ledger-copy">Structural dielines, material specs, foil stamping notes, and shelf-contrast audits that pull attention at 3 meters.</p>
+              <p class="ledger-meta">5 to 8 weeks</p>
+            </article>
+            <article class="ledger-cell">
+              <span class="ledger-num">03</span>
+              <h4 class="ledger-title">Digital brand rules</h4>
+              <p class="ledger-copy">Design tokens, WCAG-checked contrast matrices, motion timings, and component kits handed off in clean Figma and CSS.</p>
+              <p class="ledger-meta">3 to 5 weeks</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Process hairline ledger -->
+        <div class="sub-block" id="process">
+          <div class="sub-block-head reveal">
+            <span class="chapter-index">01.B</span>
+            <h3 class="sub-heading">How a system gets built</h3>
+          </div>
+          <ol class="process-list reveal">
+            <li class="process-row">
+              <span class="process-step">01</span>
+              <h4 class="process-name">Audit</h4>
+              <p class="process-desc">Map competitor palettes, typography defaults, and buyer language to locate white space.</p>
+              <span class="process-time">Week 1</span>
+            </li>
+            <li class="process-row">
+              <span class="process-step">02</span>
+              <h4 class="process-name">Territory</h4>
+              <p class="process-desc">Test two distinct visual routes against real product mockups and shelf comparisons.</p>
+              <span class="process-time">Weeks 2–3</span>
+            </li>
+            <li class="process-row">
+              <span class="process-step">03</span>
+              <h4 class="process-name">System</h4>
+              <p class="process-desc">Lock final marks, WCAG contrast pairs, grids, templates, and packaging art files.</p>
+              <span class="process-time">Weeks 4–6</span>
+            </li>
+            <li class="process-row">
+              <span class="process-step">04</span>
+              <h4 class="process-name">Rollout</h4>
+              <p class="process-desc">Deliver press-ready specs, CSS token sheets, and a concise usage manual for internal teams.</p>
+              <span class="process-time">Weeks 7–8</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Vibrant Orange — Live Identity Standout Lab -->
+    <section class="chapter chapter-orange" id="lab" aria-labelledby="lab-heading">
+      <div class="wrap">
+        <div class="chapter-header chapter-header-dark reveal">
+          <div class="chapter-index-group">
+            <span class="chapter-index chapter-index-dark">02</span>
+            <h2 class="chapter-title" id="lab-heading">Live identity standout lab</h2>
+          </div>
+          <p class="chapter-lead">Dial in an archetype, accent swatch, tracking, and weight. Watch the proof sheet and WCAG contrast ratio recalculate live.</p>
+        </div>
+
+        <div class="lab-grid reveal">
+          <div class="lab-controls" aria-label="Identity configurator controls">
+            <div class="control-group">
+              <label class="control-label" for="lab-wordmark-input">Specimen wordmark</label>
+              <input
+                class="lab-input"
+                id="lab-wordmark-input"
+                type="text"
+                maxlength="18"
+                value="KESTREL"
+                autocomplete="off"
+                spellcheck="false"
+              >
+            </div>
+
+            <fieldset class="control-group">
+              <legend class="control-label">Target archetype</legend>
+              <div class="segmented" id="archetype-group" role="radiogroup" aria-label="Target archetype">
+                <button class="seg-btn is-active" type="button" role="radio" aria-checked="true" data-archetype="challenger">Challenger</button>
+                <button class="seg-btn" type="button" role="radio" aria-checked="false" data-archetype="minimalist">Minimalist</button>
+                <button class="seg-btn" type="button" role="radio" aria-checked="false" data-archetype="heritage">Heritage</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend class="control-label">Primary accent swatch</legend>
+              <div class="swatch-row" id="swatch-group" role="radiogroup" aria-label="Primary accent swatch">
+                <button class="swatch-btn is-active" type="button" role="radio" aria-checked="true" data-hex="#FF5A00" data-name="Signal Orange" aria-label="Signal Orange #FF5A00">
+                  <span class="swatch-dot" style="background-color:#FF5A00"></span>
+                </button>
+                <button class="swatch-btn" type="button" role="radio" aria-checked="false" data-hex="#161614" data-name="Charcoal Ink" aria-label="Charcoal Ink #161614">
+                  <span class="swatch-dot" style="background-color:#161614"></span>
+                </button>
+                <button class="swatch-btn" type="button" role="radio" aria-checked="false" data-hex="#B83E00" data-name="Burnt Oxide" aria-label="Burnt Oxide #B83E00">
+                  <span class="swatch-dot" style="background-color:#B83E00"></span>
+                </button>
+                <button class="swatch-btn" type="button" role="radio" aria-checked="false" data-hex="#123DD0" data-name="Cobalt Signal" aria-label="Cobalt Signal #123DD0">
+                  <span class="swatch-dot" style="background-color:#123DD0"></span>
+                </button>
+                <button class="swatch-btn" type="button" role="radio" aria-checked="false" data-hex="#174D38" data-name="Forest Stamp" aria-label="Forest Stamp #174D38">
+                  <span class="swatch-dot" style="background-color:#174D38"></span>
+                </button>
+              </div>
+              <p class="control-hint" id="swatch-readout">Signal Orange — #FF5A00</p>
+            </fieldset>
+
+            <div class="control-group">
+              <div class="control-row">
+                <label class="control-label" for="tracking-range">Wordmark tracking</label>
+                <span class="mono-readout" id="tracking-value">-0.04em</span>
+              </div>
+              <input class="lab-range" id="tracking-range" type="range" min="-0.06" max="0.16" step="0.01" value="-0.04">
+            </div>
+
+            <div class="control-split">
+              <fieldset class="control-group">
+                <legend class="control-label">Weight</legend>
+                <div class="segmented" id="weight-group" role="radiogroup" aria-label="Wordmark font weight">
+                  <button class="seg-btn" type="button" role="radio" aria-checked="false" data-weight="500">500</button>
+                  <button class="seg-btn" type="button" role="radio" aria-checked="false" data-weight="700">700</button>
+                  <button class="seg-btn is-active" type="button" role="radio" aria-checked="true" data-weight="800">800</button>
+                </div>
+              </fieldset>
+
+              <fieldset class="control-group">
+                <legend class="control-label">Ground</legend>
+                <div class="segmented" id="ground-group" role="radiogroup" aria-label="Specimen surface ground">
+                  <button class="seg-btn" type="button" role="radio" aria-checked="false" data-ground="ivory">Ivory</button>
+                  <button class="seg-btn is-active" type="button" role="radio" aria-checked="true" data-ground="charcoal">Charcoal</button>
+                </div>
+              </fieldset>
+            </div>
+
+            <p class="lab-note">Interactive preview tool. Ratios computed live via WCAG 2.1 relative luminance math.</p>
+          </div>
+
+          <div class="lab-specimen-wrap">
+            <article class="specimen-card" id="specimen-card" aria-live="polite">
+              <div class="specimen-top">
+                <span class="specimen-code" id="specimen-code">SPEC / CH-01</span>
+                <span class="specimen-archetype" id="specimen-archetype">Challenger</span>
+              </div>
+
+              <div class="specimen-stage">
+                <div class="specimen-mark" id="specimen-mark" aria-hidden="true"></div>
+                <p class="specimen-wordmark" id="specimen-wordmark">KESTREL</p>
+                <p class="specimen-tagline" id="specimen-tagline">Direct visual tension that breaks category sameness.</p>
+              </div>
+
+              <div class="specimen-metrics">
+                <div class="metric-box">
+                  <span class="metric-label">Accent vs ground</span>
+                  <span class="metric-value" id="contrast-accent-ground">2.82:1</span>
+                  <span class="metric-badge" id="badge-accent-ground">AA Large Check</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-label">Primary ink vs ground</span>
+                  <span class="metric-value" id="contrast-ink-ground">16.10:1</span>
+                  <span class="metric-badge" id="badge-ink-ground">AAA Pass</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-label">Accent button ink</span>
+                  <span class="metric-value" id="contrast-btn-pair">5.77:1</span>
+                  <span class="metric-badge" id="badge-btn-pair">AA Normal</span>
+                </div>
+              </div>
+
+              <div class="specimen-footer">
+                <div class="specimen-swatches">
+                  <span class="mini-chip" id="chip-ground" aria-label="Ground color"></span>
+                  <span class="mini-chip" id="chip-ink" aria-label="Ink color"></span>
+                  <span class="mini-chip" id="chip-accent" aria-label="Accent color"></span>
+                </div>
+                <button class="btn specimen-copy-btn" id="copy-tokens-btn" type="button">
+                  <span id="copy-tokens-label">Copy CSS tokens</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Warm Ivory — Start a Brand Project -->
+    <section class="chapter chapter-ivory" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap contact-grid">
+        <div class="contact-info reveal">
+          <div class="chapter-index-group">
+            <span class="chapter-index chapter-index-ivory">03</span>
+            <h2 class="chapter-title" id="contact-heading">Start a brand project</h2>
+          </div>
+          <p class="contact-lead">We take two full identity builds per quarter. Share your product, timing, and what needs to stand apart.</p>
+
+          <dl class="studio-specs">
+            <div class="spec-row">
+              <dt>Studio</dt>
+              <dd>Clerkenwell, London</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Email</dt>
+              <dd><a class="inline-link" href="mailto:studio@makeyourbrand.example">studio@makeyourbrand.example</a></dd>
+            </div>
+            <div class="spec-row">
+              <dt>Response time</dt>
+              <dd>Within 2 business days</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Typical build</dt>
+              <dd>6 to 10 weeks</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact-form-panel reveal">
+          <form class="inquiry-form" id="inquiry-form" novalidate>
+            <div class="field">
+              <label for="input-name">Your name</label>
+              <input id="input-name" name="name" type="text" placeholder="Maya Patel" required autocomplete="name">
+              <p class="field-error" id="error-name" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="input-email">Work email</label>
+              <input id="input-email" name="email" type="email" placeholder="maya@company.example" required autocomplete="email">
+              <p class="field-error" id="error-email" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="input-scope">Project scope</label>
+              <select id="input-scope" name="scope" required>
+                <option value="">Select a scope</option>
+                <option value="Brand Identity System">Brand Identity System</option>
+                <option value="Packaging & Print">Packaging &amp; Print</option>
+                <option value="Digital Product Brand">Digital Product Brand</option>
+                <option value="Rebrand & Positioning">Rebrand &amp; Positioning</option>
+              </select>
+              <p class="field-error" id="error-scope" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="input-brief">Project brief</label>
+              <textarea id="input-brief" name="brief" rows="4" placeholder="What are you building, who is it for, and what looks too similar in your market today?" required></textarea>
+              <p class="field-error" id="error-brief" role="alert"></p>
+            </div>
+
+            <button class="btn btn-primary btn-submit" type="submit">Send inquiry</button>
+            <p class="preview-note">Local preview only. Submitting generates a sample reference inside your browser and does not send data to a server.</p>
+          </form>
+
+          <div class="form-confirmation" id="form-confirmation" hidden aria-live="polite">
+            <span class="confirm-ref" id="confirm-ref">MYB-0000</span>
+            <h3 class="confirm-title">Inquiry logged locally</h3>
+            <p class="confirm-copy" id="confirm-summary"></p>
+            <p class="preview-note">This is a static preview confirmation. No external email was dispatched.</p>
+            <button class="btn btn-outline-dark" id="reset-form-btn" type="button">Send another inquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col">
+          <p class="footer-label">Navigation</p>
+          <ul>
+            <li><a href="#work">Selected work</a></li>
+            <li><a href="#services">Capabilities</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#lab">Contrast Lab</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Disciplines</p>
+          <ul>
+            <li><a href="#work">Identity systems</a></li>
+            <li><a href="#work">Packaging &amp; print</a></li>
+            <li><a href="#work">Digital guidelines</a></li>
+            <li><a href="#lab">Contrast audits</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Studio</p>
+          <ul>
+            <li><span>Clerkenwell, London</span></li>
+            <li><a href="mailto:studio@makeyourbrand.example">studio@makeyourbrand.example</a></li>
+            <li><span>Mon to Fri, 09:00–18:00 GMT</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 Make Your Brand</span>
+        <span>Static showcase with placeholder studio contact</span>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <p class="footer-wordmark">BRAND</p>
+    </div>
+  </footer>
+
+  <!-- Case study detail modal -->
+  <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div class="modal-meta-row">
+          <span class="modal-cat" id="modal-category">Identity</span>
+          <span class="modal-year" id="modal-year">2025</span>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close case study details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-plate" id="modal-plate" aria-hidden="true"></div>
+
+      <h3 class="modal-title" id="modal-title">Client</h3>
+      <p class="modal-sector" id="modal-sector">Sector</p>
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <dl class="modal-stats" id="modal-stats"></dl>
+
+      <div class="modal-deliverables">
+        <p class="modal-sublabel">Deliverables</p>
+        <ul id="modal-deliverables-list"></ul>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-palette" id="modal-palette" aria-label="Case study palette"></div>
+        <a class="btn btn-primary btn-sm" href="#contact" id="modal-cta">Build something similar</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
