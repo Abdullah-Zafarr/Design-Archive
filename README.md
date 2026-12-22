@@ -1354,6 +1354,18 @@ Only structurally distinct flagship designs live on `main`. Color swaps and temp
 | 82 | **CARBEX** Footprints In The Gravity | Teal Page, Sky Glow, Acid Lime | [sneakerbrand_teal+skyglow+acidlime](./sneakerbrand_teal+skyglow+acidlime/README.md) |
 | 83 | **M.ARLOWE** SS NRD.26 | White Page, Lime Paper, Cherry Red | [fashioncapsule_white+limepaper+cherryred](./fashioncapsule_white+limepaper+cherryred/README.md) |
 | 84 | **NOSTITCH** Born In Silence Only | Flat Grey, Steel Gradient, Acid Yellow | [technicalapparel_flatgrey+steelgradient+acidyellow](./technicalapparel_flatgrey+steelgradient+acidyellow/README.md) |
+| 85 | **Make Your Brand** Identity & Brand Systems Studio | Warm Ivory, Charcoal Black, Vibrant Orange | [brandingagency_warmivory+charcoalblack+vibrantorange](./brandingagency_warmivory+charcoalblack+vibrantorange/README.md) |
+| 86 | **Coffee Bean Collection** Single-Origin Coffee Roastery | Forest Green, Coffee Brown, Burnt Orange | [coffeeroastery_forestgreen+coffeebrown+burntorange](./coffeeroastery_forestgreen+coffeebrown+burntorange/README.md) |
+| 87 | **Naturally Good** Pasture Dairy & Morning Glass Delivery | Sky Blue, Cream White, Cocoa Brown | [dairyfarm_skyblue+creamwhite+cocoabrown](./dairyfarm_skyblue+creamwhite+cocoabrown/README.md) |
+| 88 | **GET IN THE FLOW** Deep Work & Focus Platform | Charcoal Black, Warm Ivory, Crimson Red | [focusplatform_charcoalblack+warmivory+crimsonred](./focusplatform_charcoalblack+warmivory+crimsonred/README.md) |
+| 89 | **MOTION FLOW** 3D Kinetic Sculpture Studio | Emerald Green, Mint White, Crimson Red | [kineticsculpture_emeraldgreen+mintwhite+crimsonred](./kineticsculpture_emeraldgreen+mintwhite+crimsonred/README.md) |
+| 90 | **DEPTHS** Marine Expedition & Deep-Sea Research Archive | Electric Purple, White, Neon Magenta | [marineexpedition_electricpurple+white+neonmagenta](./marineexpedition_electricpurple+white+neonmagenta/README.md) |
+| 91 | **TANK** The Evolution of Tanks | Textured Beige, Charcoal Brown, Crimson Red | [militaryarchive_texturedbeige+charcoalbrown+crimsonred](./militaryarchive_texturedbeige+charcoalbrown+crimsonred/README.md) |
+| 92 | **Modern Rituals** Botanical Skincare Atelier | Mocha Brown, Warm Taupe, Soft Beige | [skincareatelier_mochabrown+warmtaupe+softbeige](./skincareatelier_mochabrown+warmtaupe+softbeige/README.md) |
+| 93 | **Fresh Brewed Moments** Specialty Coffee Cafe | Pale Pine Green, Deep Burgundy, Oat Cream | [specialtycafe_palepinegreen+deepburgundy+oatcream](./specialtycafe_palepinegreen+deepburgundy+oatcream/README.md) |
+| 94 | **The New Style Edit** Spring 2026 Editorial | Charcoal Grey, Ivory White, Burnt Orange | [stylemagazine_charcoalgrey+ivorywhite+burntorange](./stylemagazine_charcoalgrey+ivorywhite+burntorange/README.md) |
+| 95 | **Travel Bolder** High-Alpine & Expedition Travel | Glacier Blue, Midnight Navy, Lemon Yellow | [travelagency_glacierblue+midnightnavy+lemonyellow](./travelagency_glacierblue+midnightnavy+lemonyellow/README.md) |
+| 96 | **Patterns of Nature** Wildlife Series 04 | Jet Black, Turquoise, Ocre Yellow | [wildlifejournal_jetblack+turquoise+ocreyellow](./wildlifejournal_jetblack+turquoise+ocreyellow/README.md) |
 
 ---
 
