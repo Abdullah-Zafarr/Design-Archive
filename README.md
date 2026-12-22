@@ -1418,12 +1418,12 @@ Glacier Blue `#B5DBFA` · Midnight Navy `#061B3D` · Lemon Yellow `#F4F500` · [
 
 | Desktop (`1440×900`) | Mobile (`390×844`) |
 | :---: | :---: |
-| <img src="./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/hero-desktop.png" width="560" alt="Travel Bolder desktop hero" /> | <img src="./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/hero-mobile.png" width="165" alt="Travel Bolder mobile hero" /> |
+| <img src="./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/hero-desktop.webp" width="560" alt="Travel Bolder desktop hero" /> | <img src="./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/hero-mobile.webp" width="165" alt="Travel Bolder mobile hero" /> |
 
 <details>
 <summary>View full-page desktop capture</summary>
 
-![Travel Bolder full desktop](./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/full-desktop.png)
+![Travel Bolder full desktop](./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/full-desktop.webp)
 
 </details>
 
