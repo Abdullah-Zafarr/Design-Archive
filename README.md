@@ -1262,6 +1262,186 @@ Flat Grey `#9C9C9C` · Steel Gradient `#7C7E8B` · Acid Yellow `#FBF91C` · [Ope
 
 </details>
 
+
+### 85. Make Your Brand — Identity & Brand Systems Studio
+Warm Ivory `#F4F2EE` · Charcoal Black `#161614` · Vibrant Orange `#FF5A00` · [Open design folder](./brandingagency_warmivory+charcoalblack+vibrantorange/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./brandingagency_warmivory+charcoalblack+vibrantorange/screenshots/hero-desktop.webp" width="560" alt="Make Your Brand desktop hero" /> | <img src="./brandingagency_warmivory+charcoalblack+vibrantorange/screenshots/hero-mobile.webp" width="165" alt="Make Your Brand mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Make Your Brand full desktop](./brandingagency_warmivory+charcoalblack+vibrantorange/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 86. Coffee Bean Collection — Single-Origin Coffee Roastery
+Forest Green `#072B1C` · Coffee Brown `#17100B` · Burnt Orange `#AA5B28` · [Open design folder](./coffeeroastery_forestgreen+coffeebrown+burntorange/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./coffeeroastery_forestgreen+coffeebrown+burntorange/screenshots/hero-desktop.webp" width="560" alt="Coffee Bean Collection desktop hero" /> | <img src="./coffeeroastery_forestgreen+coffeebrown+burntorange/screenshots/hero-mobile.webp" width="165" alt="Coffee Bean Collection mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Coffee Bean Collection full desktop](./coffeeroastery_forestgreen+coffeebrown+burntorange/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 87. Naturally Good — Pasture Dairy & Morning Glass Delivery
+Sky Blue `#436AB5` · Cream White `#F7ECE6` · Cocoa Brown `#462E25` · [Open design folder](./dairyfarm_skyblue+creamwhite+cocoabrown/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./dairyfarm_skyblue+creamwhite+cocoabrown/screenshots/hero-desktop.webp" width="560" alt="Naturally Good desktop hero" /> | <img src="./dairyfarm_skyblue+creamwhite+cocoabrown/screenshots/hero-mobile.webp" width="165" alt="Naturally Good mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Naturally Good full desktop](./dairyfarm_skyblue+creamwhite+cocoabrown/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 88. GET IN THE FLOW — Deep Work & Focus Platform
+Charcoal Black `#0D0D0D` · Warm Ivory `#F2EDE6` · Crimson Red `#F21414` · [Open design folder](./focusplatform_charcoalblack+warmivory+crimsonred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./focusplatform_charcoalblack+warmivory+crimsonred/screenshots/hero-desktop.webp" width="560" alt="GET IN THE FLOW desktop hero" /> | <img src="./focusplatform_charcoalblack+warmivory+crimsonred/screenshots/hero-mobile.webp" width="165" alt="GET IN THE FLOW mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![GET IN THE FLOW full desktop](./focusplatform_charcoalblack+warmivory+crimsonred/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 89. MOTION FLOW — 3D Kinetic Sculpture Studio
+Emerald Green `#041B15` · Mint White `#EAF6F1` · Crimson Red `#F21D24` · [Open design folder](./kineticsculpture_emeraldgreen+mintwhite+crimsonred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./kineticsculpture_emeraldgreen+mintwhite+crimsonred/screenshots/hero-desktop.webp" width="560" alt="MOTION FLOW desktop hero" /> | <img src="./kineticsculpture_emeraldgreen+mintwhite+crimsonred/screenshots/hero-mobile.webp" width="165" alt="MOTION FLOW mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![MOTION FLOW full desktop](./kineticsculpture_emeraldgreen+mintwhite+crimsonred/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 90. DEPTHS — Marine Expedition & Deep-Sea Research Archive
+Electric Purple `#1F0452` · Crisp White `#F8F6FC` · Neon Magenta `#9C0B8E` · [Open design folder](./marineexpedition_electricpurple+white+neonmagenta/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./marineexpedition_electricpurple+white+neonmagenta/screenshots/hero-desktop.webp" width="560" alt="DEPTHS desktop hero" /> | <img src="./marineexpedition_electricpurple+white+neonmagenta/screenshots/hero-mobile.webp" width="165" alt="DEPTHS mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![DEPTHS full desktop](./marineexpedition_electricpurple+white+neonmagenta/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 91. TANK — The Evolution of Tanks
+Textured Beige `#E8DFD5` · Charcoal Brown `#1C1A17` · Crimson Red `#B8181A` · [Open design folder](./militaryarchive_texturedbeige+charcoalbrown+crimsonred/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./militaryarchive_texturedbeige+charcoalbrown+crimsonred/screenshots/hero-desktop.webp" width="560" alt="TANK desktop hero" /> | <img src="./militaryarchive_texturedbeige+charcoalbrown+crimsonred/screenshots/hero-mobile.webp" width="165" alt="TANK mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![TANK full desktop](./militaryarchive_texturedbeige+charcoalbrown+crimsonred/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 92. Modern Rituals — Botanical Skincare Atelier
+Mocha Brown `#2A1D12` · Warm Taupe `#6E4E2E` · Soft Beige `#F3ECE2` · [Open design folder](./skincareatelier_mochabrown+warmtaupe+softbeige/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./skincareatelier_mochabrown+warmtaupe+softbeige/screenshots/hero-desktop.webp" width="560" alt="Modern Rituals desktop hero" /> | <img src="./skincareatelier_mochabrown+warmtaupe+softbeige/screenshots/hero-mobile.webp" width="165" alt="Modern Rituals mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Modern Rituals full desktop](./skincareatelier_mochabrown+warmtaupe+softbeige/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 93. Fresh Brewed Moments — Specialty Coffee Cafe
+Pale Pine Green `#DCE7D6` · Deep Burgundy `#600216` · Oat Cream `#F5ECE2` · [Open design folder](./specialtycafe_palepinegreen+deepburgundy+oatcream/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./specialtycafe_palepinegreen+deepburgundy+oatcream/screenshots/hero-desktop.webp" width="560" alt="Fresh Brewed Moments desktop hero" /> | <img src="./specialtycafe_palepinegreen+deepburgundy+oatcream/screenshots/hero-mobile.webp" width="165" alt="Fresh Brewed Moments mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Fresh Brewed Moments full desktop](./specialtycafe_palepinegreen+deepburgundy+oatcream/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 94. The New Style Edit — Spring 2026 Editorial
+Charcoal Grey `#263134` · Ivory White `#F3F0EB` · Burnt Orange `#F4510B` · [Open design folder](./stylemagazine_charcoalgrey+ivorywhite+burntorange/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./stylemagazine_charcoalgrey+ivorywhite+burntorange/screenshots/hero-desktop.webp" width="560" alt="The New Style Edit desktop hero" /> | <img src="./stylemagazine_charcoalgrey+ivorywhite+burntorange/screenshots/hero-mobile.webp" width="165" alt="The New Style Edit mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![The New Style Edit full desktop](./stylemagazine_charcoalgrey+ivorywhite+burntorange/screenshots/full-desktop.webp)
+
+</details>
+
+
+### 95. Travel Bolder — High-Alpine & Expedition Travel
+Glacier Blue `#B5DBFA` · Midnight Navy `#061B3D` · Lemon Yellow `#F4F500` · [Open design folder](./travelagency_glacierblue+midnightnavy+lemonyellow/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/hero-desktop.png" width="560" alt="Travel Bolder desktop hero" /> | <img src="./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/hero-mobile.png" width="165" alt="Travel Bolder mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Travel Bolder full desktop](./travelagency_glacierblue+midnightnavy+lemonyellow/screenshots/full-desktop.png)
+
+</details>
+
+
+### 96. Patterns of Nature — Wildlife Series 04
+Jet Black `#000000` · Turquoise `#13C4C2` · Ocre Yellow `#D4A017` · [Open design folder](./wildlifejournal_jetblack+turquoise+ocreyellow/README.md)
+
+| Desktop (`1440×900`) | Mobile (`390×844`) |
+| :---: | :---: |
+| <img src="./wildlifejournal_jetblack+turquoise+ocreyellow/screenshots/hero-desktop.webp" width="560" alt="Patterns of Nature desktop hero" /> | <img src="./wildlifejournal_jetblack+turquoise+ocreyellow/screenshots/hero-mobile.webp" width="165" alt="Patterns of Nature mobile hero" /> |
+
+<details>
+<summary>View full-page desktop capture</summary>
+
+![Patterns of Nature full desktop](./wildlifejournal_jetblack+turquoise+ocreyellow/screenshots/full-desktop.webp)
+
+</details>
+
 ---
 
 ## Flagship Index (`main` branch)
