@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Bean Collection — Single-Origin Coffee Roastery</title>
+  <meta name="description" content="Single-origin coffee micro-lots, roast curve telemetry, brew ratios, and bi-weekly small-batch subscriptions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="#top" aria-label="Coffee Bean Collection home">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <circle cx="7.5" cy="7.5" r="4.2" fill="currentColor"/>
+          <circle cx="18.5" cy="7.5" r="4.2" fill="currentColor"/>
+          <circle cx="7.5" cy="18.5" r="4.2" fill="currentColor"/>
+          <circle cx="18.5" cy="18.5" r="4.2" fill="currentColor"/>
+        </svg>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#beans">Shop</a>
+        <a href="#beans" data-reset-filter="true">Our Beans</a>
+        <a href="#roast">Brewing</a>
+        <button class="nav-link-btn" type="button" data-open-story="true">Stories</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-toggle" type="button" aria-label="Search coffee lots" aria-expanded="false" aria-controls="search-panel">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="M20 20l-3.8-3.8"/>
+          </svg>
+        </button>
+
+        <button class="icon-btn bag-btn" id="bag-toggle" type="button" aria-label="Open roast bag, 0 items" aria-expanded="false" aria-controls="bag-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12H5L6 8z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="bag-count" id="bag-count" aria-hidden="true">0</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16"/>
+            <path d="M4 12h16"/>
+            <path d="M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="search-panel" hidden>
+      <div class="search-inner">
+        <form id="search-form" role="search">
+          <label class="sr-only" for="bean-search">Search single-origin lots</label>
+          <input id="bean-search" type="search" placeholder="Search by origin, country, tasting note, or process" autocomplete="off">
+          <button class="btn-search-submit" type="submit">Show lots</button>
+          <button class="btn-search-clear" id="search-clear" type="button">Clear</button>
+        </form>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#beans">Shop</a>
+      <a href="#beans" data-reset-filter="true">Our Beans</a>
+      <a href="#roast">Brewing</a>
+      <button class="nav-link-btn" type="button" data-open-story="true">Stories</button>
+      <a href="#subscribe">Subscribe</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-label="Coffee Bean Collection">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-halo"></div>
+        <svg class="hero-wave" viewBox="0 0 1440 360" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="wave-roast" x1="0%" y1="100%" x2="88%" y2="0%">
+              <stop offset="0%" stop-color="#3A1F12"/>
+              <stop offset="32%" stop-color="#763B19"/>
+              <stop offset="68%" stop-color="#AA5B28"/>
+              <stop offset="100%" stop-color="#8C4820"/>
+            </linearGradient>
+            <linearGradient id="wave-rim" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#B84B10"/>
+              <stop offset="28%" stop-color="#DA6119"/>
+              <stop offset="72%" stop-color="#DA6119"/>
+              <stop offset="100%" stop-color="#AA5B28"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,334 C155,326 290,262 475,248 C680,232 825,216 1015,176 C1185,140 1315,112 1440,104 L1440,360 L0,360 Z" fill="url(#wave-rim)"/>
+          <path d="M0,348 C165,339 298,278 488,262 C688,246 840,228 1030,186 C1196,150 1320,122 1440,114 L1440,360 L0,360 Z" fill="url(#wave-roast)"/>
+        </svg>
+      </div>
+
+      <div class="hero-stage">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span class="title-line">Coffee</span>
+            <span class="title-line">Bean</span>
+            <span class="title-line title-italic">Collection</span>
+          </h1>
+          <p class="hero-lead">Single-origin beans from the world's best farms.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#beans">
+              <span>Explore Beans</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.5 8h11"/>
+                <path d="M9.5 4l4 4-4 4"/>
+              </svg>
+            </a>
+            <button class="btn-story" type="button" data-open-story="true">
+              <span class="play-ring" aria-hidden="true">
+                <svg width="12" height="14" viewBox="0 0 12 14" fill="currentColor">
+                  <path d="M1.5 1.2l9 5.8-9 5.8V1.2z"/>
+                </svg>
+              </span>
+              <span>Our Story</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="./assets/coffee-sack-cutout.png"
+            alt="Burlap coffee sack filled with whole roasted beans beneath a wooden scoop pouring tumbling beans mid-air"
+            width="1152"
+            height="864"
+            decoding="async"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-parchment" id="beans" aria-labelledby="beans-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="chapter-index">01 / Current Harvest</p>
+            <h2 id="beans-heading">Single-origin lots</h2>
+          </div>
+          <p class="section-note">Seasonal 250g micro-lots roasted each Tuesday. Prices include direct farm-gate premiums.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="tablist" role="tablist" aria-label="Filter lots by roast level">
+            <button class="tab-btn" role="tab" type="button" id="tab-all" aria-selected="true" data-filter="all">All lots</button>
+            <button class="tab-btn" role="tab" type="button" id="tab-light" aria-selected="false" data-filter="light">Light Filter</button>
+            <button class="tab-btn" role="tab" type="button" id="tab-medium" aria-selected="false" data-filter="medium">Medium Omni</button>
+            <button class="tab-btn" role="tab" type="button" id="tab-dark" aria-selected="false" data-filter="dark">Dark Espresso</button>
+          </div>
+          <p class="results-meta" id="results-meta" aria-live="polite">06 lots available</p>
+        </div>
+
+        <div class="lots-grid" id="lots-grid" role="region" aria-label="Coffee lot catalog"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-code">00</p>
+          <h3>No matching lots found</h3>
+          <p>No current harvest matches that roast filter or search query.</p>
+          <button class="btn-outline-dark" id="reset-empty" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-espresso" id="roast" aria-labelledby="roast-heading">
+      <div class="wrap">
+        <div class="section-head section-head-dark">
+          <div>
+            <p class="chapter-index chapter-index-orange">02 / Telemetry &amp; Extraction</p>
+            <h2 id="roast-heading">Roast curve &amp; brew ratio</h2>
+          </div>
+          <p class="section-note section-note-dark">Select an origin lot and brew method to inspect the batch drum curve and scaled extraction recipe.</p>
+        </div>
+
+        <div class="roast-bench">
+          <div class="curve-panel">
+            <div class="curve-header">
+              <div>
+                <h3 class="curve-origin" id="curve-origin">Ethiopia Yirgacheffe</h3>
+                <p class="curve-sub" id="curve-sub">Washed heirloom, light filter profile</p>
+              </div>
+              <span class="curve-badge" id="curve-batch">Batch #2418</span>
+            </div>
+
+            <div class="chart-wrap">
+              <svg class="roast-svg" id="roast-svg" viewBox="0 0 640 310" role="img" aria-labelledby="roast-svg-title roast-svg-desc">
+                <title id="roast-svg-title">Roast temperature curve</title>
+                <desc id="roast-svg-desc">Line graph plotting bean temperature in degrees Celsius across roast time in minutes, marking Maillard onset, first crack, and drop temperature.</desc>
+                <g id="roast-grid" aria-hidden="true"></g>
+                <path id="roast-ror" class="roast-ror" fill="none" stroke-width="1.5" stroke-dasharray="5 5"/>
+                <path id="roast-area" class="roast-area"/>
+                <path id="roast-curve" class="roast-curve" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+                <g id="roast-markers"></g>
+              </svg>
+            </div>
+
+            <dl class="curve-stats" id="curve-stats">
+              <div>
+                <dt>Charge temp</dt>
+                <dd id="stat-charge">196 °C</dd>
+              </div>
+              <div>
+                <dt>First crack</dt>
+                <dd id="stat-crack">07:42</dd>
+              </div>
+              <div>
+                <dt>Development</dt>
+                <dd id="stat-dev">13.4%</dd>
+              </div>
+              <div>
+                <dt>Drop temp</dt>
+                <dd id="stat-drop" class="stat-accent">204 °C</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="calc-panel">
+            <fieldset class="control-group">
+              <legend>Origin lot</legend>
+              <div class="choice-list" id="origin-choices">
+                <button type="button" class="choice-btn" aria-pressed="true" data-origin="ethiopia">Ethiopia Yirgacheffe</button>
+                <button type="button" class="choice-btn" aria-pressed="false" data-origin="colombia">Colombia Huila</button>
+                <button type="button" class="choice-btn" aria-pressed="false" data-origin="guatemala">Guatemala Antigua</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>Brew method</legend>
+              <div class="choice-list choice-row" id="method-choices">
+                <button type="button" class="choice-btn" aria-pressed="true" data-method="v60">Pour-Over V60</button>
+                <button type="button" class="choice-btn" aria-pressed="false" data-method="aeropress">AeroPress</button>
+                <button type="button" class="choice-btn" aria-pressed="false" data-method="espresso">Espresso</button>
+              </div>
+            </fieldset>
+
+            <div class="servings-row">
+              <label for="servings-range">Servings <span class="servings-val" id="servings-val">1 cup</span></label>
+              <input id="servings-range" type="range" min="1" max="4" step="1" value="1">
+            </div>
+
+            <dl class="recipe-grid">
+              <div>
+                <dt>Coffee dose</dt>
+                <dd id="recipe-dose" class="recipe-primary">15 g</dd>
+              </div>
+              <div>
+                <dt>Water yield</dt>
+                <dd id="recipe-water">250 ml</dd>
+              </div>
+              <div>
+                <dt>Ratio</dt>
+                <dd id="recipe-ratio">1:16.7</dd>
+              </div>
+              <div>
+                <dt>Water temp</dt>
+                <dd id="recipe-temp">95 °C</dd>
+              </div>
+              <div>
+                <dt>Grind size</dt>
+                <dd id="recipe-grind">Medium-fine</dd>
+              </div>
+              <div>
+                <dt>Target time</dt>
+                <dd id="recipe-time">02:55</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-orange" id="subscribe" aria-labelledby="subscribe-heading">
+      <div class="wrap subscribe-grid">
+        <div class="subscribe-copy">
+          <p class="chapter-index chapter-index-ink">03 / Standing Order</p>
+          <h2 id="subscribe-heading">Fresh roast, every two weeks</h2>
+          <p class="subscribe-lead">Whole-bean or ground 250g bags roasted on Tuesday and dispatched Wednesday morning. Pause or edit shipments before roast day.</p>
+          <dl class="subscribe-facts">
+            <div>
+              <dt>Roast day</dt>
+              <dd>Tuesdays</dd>
+            </div>
+            <div>
+              <dt>Bag weight</dt>
+              <dd>250 g</dd>
+            </div>
+            <div>
+              <dt>Member rate</dt>
+              <dd>$16.50</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="subscribe-card">
+          <form id="sub-form" novalidate>
+            <div class="field">
+              <label for="sub-email">Email address</label>
+              <input id="sub-email" name="email" type="email" placeholder="you@domain.example" autocomplete="email" required>
+              <p class="field-error" id="sub-email-error" role="alert" hidden></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="sub-roast">Roast preference</label>
+                <select id="sub-roast" name="roast">
+                  <option value="Light Filter">Light Filter</option>
+                  <option value="Medium Omni" selected>Medium Omni</option>
+                  <option value="Dark Espresso">Dark Espresso</option>
+                  <option value="Roaster Rotation">Roaster Rotation</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="sub-grind">Grind</label>
+                <select id="sub-grind" name="grind">
+                  <option value="Whole Bean" selected>Whole Bean</option>
+                  <option value="Pour-Over V60">Pour-Over V60</option>
+                  <option value="AeroPress">AeroPress</option>
+                  <option value="Espresso">Espresso</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="sub-freq">Delivery cadence</label>
+              <select id="sub-freq" name="frequency">
+                <option value="Every 2 weeks" selected>Every 2 weeks</option>
+                <option value="Weekly">Weekly</option>
+                <option value="Monthly">Monthly</option>
+              </select>
+            </div>
+
+            <button class="btn-dark-submit" type="submit">Start subscription</button>
+            <p class="form-footnote">No charge occurs in this static demo preview.</p>
+          </form>
+
+          <div class="sub-confirm" id="sub-confirm" hidden aria-live="polite">
+            <p class="confirm-kicker">Subscription scheduled</p>
+            <h3>Next roast date: <span id="confirm-date"></span></h3>
+            <dl class="confirm-summary">
+              <div><dt>Email</dt><dd id="confirm-email"></dd></div>
+              <div><dt>Roast</dt><dd id="confirm-roast"></dd></div>
+              <div><dt>Grind</dt><dd id="confirm-grind"></dd></div>
+              <div><dt>Cadence</dt><dd id="confirm-freq"></dd></div>
+            </dl>
+            <button class="btn-outline-dark" id="sub-reset" type="button">Edit preferences</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-brand">
+        <svg width="24" height="24" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <circle cx="7.5" cy="7.5" r="4.2" fill="currentColor"/>
+          <circle cx="18.5" cy="7.5" r="4.2" fill="currentColor"/>
+          <circle cx="7.5" cy="18.5" r="4.2" fill="currentColor"/>
+          <circle cx="18.5" cy="18.5" r="4.2" fill="currentColor"/>
+        </svg>
+        <p>Small-batch single-origin coffee roasted in small drum lots from partner farms in East Africa and Central America.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Roastery</h3>
+        <ul>
+          <li><a href="#beans">Single-Origin Lots</a></li>
+          <li><a href="#roast">Roast &amp; Brew Guide</a></li>
+          <li><a href="#subscribe">Standing Orders</a></li>
+          <li><button class="footer-link-btn" type="button" data-open-story="true">Sourcing Notes</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Hours</h3>
+        <ul>
+          <li>Tue to Sat, 07:30–16:00</li>
+          <li>Public cupping, Fridays 10:00</li>
+          <li>Harbor Roastery, Portland</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:roastery@coffeebean.example">roastery@coffeebean.example</a></li>
+          <li><a href="mailto:wholesale@coffeebean.example">wholesale@coffeebean.example</a></li>
+          <li><span class="footer-meta">Direct trade lot log 2026</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <p class="footer-wordmark">COFFEE BEAN</p>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>© 2026 Coffee Bean Collection</p>
+      <p>Sample storefront built for static preview</p>
+    </div>
+  </footer>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <aside class="bag-drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title" hidden>
+    <div class="drawer-head">
+      <h2 id="bag-title">Roast bag</h2>
+      <button class="icon-btn-dark" id="bag-close" type="button" aria-label="Close roast bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12"/>
+          <path d="M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="shipping-note" id="shipping-note">Add $40.00 in lots for free courier dispatch.</div>
+
+    <div class="bag-items" id="bag-items"></div>
+
+    <div class="bag-footer">
+      <div class="bag-total-row">
+        <span>Subtotal</span>
+        <span id="bag-subtotal">$0.00</span>
+      </div>
+      <button class="btn-dark-submit" id="bag-checkout" type="button">Place sample order</button>
+      <p class="bag-order-note" id="bag-order-note" role="status" hidden></p>
+    </div>
+  </aside>
+
+  <div class="story-modal" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="story-title" hidden>
+    <div class="modal-head">
+      <div>
+        <p class="modal-index">Sourcing Notes / 2026 Harvest</p>
+        <h2 id="story-title">Direct from three partner stations</h2>
+      </div>
+      <button class="icon-btn-dark" id="story-close" type="button" aria-label="Close sourcing notes">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12"/>
+          <path d="M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <p>We buy seasonal parchment lots directly from washing stations rather than through spot brokers. Each contract sets farm-gate pricing prior to harvest and pairs lot arrival with sample-roast cupping notes.</p>
+
+      <div class="station-list">
+        <article class="station-row">
+          <h3>Worka Sakaro</h3>
+          <dl>
+            <div><dt>Region</dt><dd>Gedeb, Ethiopia</dd></div>
+            <div><dt>Elevation</dt><dd>2,150 MASL</dd></div>
+            <div><dt>Process</dt><dd>72-hour washed</dd></div>
+          </dl>
+        </article>
+        <article class="station-row">
+          <h3>Finca El Paraíso</h3>
+          <dl>
+            <div><dt>Region</dt><dd>Huila, Colombia</dd></div>
+            <div><dt>Elevation</dt><dd>1,840 MASL</dd></div>
+            <div><dt>Process</dt><dd>Double anaerobic</dd></div>
+          </dl>
+        </article>
+        <article class="station-row">
+          <h3>La Minita</h3>
+          <dl>
+            <div><dt>Region</dt><dd>Antigua, Guatemala</dd></div>
+            <div><dt>Elevation</dt><dd>1,620 MASL</dd></div>
+            <div><dt>Process</dt><dd>Sun-dried patio</dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <p class="modal-foot">All roast profiles are logged on a cast-iron 12 kg drum roaster and cupped 24 hours after drop.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
