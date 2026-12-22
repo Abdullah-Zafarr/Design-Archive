@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOTION FLOW — 3D Kinetic Sculpture Studio</title>
+  <meta name="description" content="Architectural 3D kinetic sculptures engineered in anodized steel, lacquer glass, and carbon ribbon. Commissioned in Zurich." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <button
+        type="button"
+        class="icon-btn header-menu-btn"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-drawer"
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" data-nav="home">HOME</a>
+        <a href="#collection" class="nav-link" data-nav="collection">COLLECTION</a>
+        <a href="#journal" class="nav-link" data-nav="journal">JOURNAL</a>
+        <a href="#about" class="nav-link" data-nav="about">ABOUT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="search-toggle"
+          aria-label="Search sculptures"
+          aria-expanded="false"
+          aria-controls="search-dialog"
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn dossier-btn"
+          id="dossier-toggle"
+          aria-label="Open shortlisted dossier, 0 works saved"
+          aria-expanded="false"
+          aria-controls="dossier-drawer"
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 8h14l-1.1 12H6.1L5 8z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="dossier-count" id="dossier-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Motion Flow kinetic sculpture study">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./assets/motion-ribbon.webp"
+          alt=""
+          class="hero-ribbon"
+          id="hero-ribbon"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-rail">
+        <div class="hero-kicker" aria-label="Design, Culture, Motion">
+          <span class="hero-kicker-bar" aria-hidden="true"></span>
+          <span class="hero-kicker-lines">
+            <span>DESIGN</span>
+            <span>CULTURE</span>
+            <span>MOTION</span>
+          </span>
+        </div>
+
+        <div class="hero-center">
+          <div class="hero-title-group">
+            <h1 class="hero-title">
+              <span class="hero-word hero-word-motion">MOTION</span>
+              <span class="hero-word hero-word-flow">FLOW</span>
+            </h1>
+
+            <div class="hero-action-row">
+              <a href="#collection" class="hero-explore btn-interactive">
+                <span>EXPLORE</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="4" y1="12" x2="19" y2="12" />
+                  <polyline points="14 7 19 12 14 17" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-study-note" aria-live="polite">
+            <p id="hero-study-lines">
+              <span>A STUDY IN</span>
+              <span>FORM, SPEED</span>
+              <span>AND BALANCE.</span>
+            </p>
+            <span class="hero-study-meta mono" id="hero-study-meta">MF-01 · 180° Möbius</span>
+          </aside>
+        </div>
+
+        <div class="hero-bottom">
+          <button
+            type="button"
+            class="hero-progress-btn"
+            id="hero-study-next"
+            aria-label="Cycle featured kinetic study, currently 1 of 3"
+          >
+            <span class="hero-progress-num mono" id="hero-progress-num">01 / 03</span>
+            <span class="hero-progress-track" aria-hidden="true">
+              <span class="hero-progress-fill" id="hero-progress-fill"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <a href="#collection" class="hero-scroll-line" aria-label="Scroll to sculpture collection">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Chapter 01: Mint White Collection -->
+    <section class="chapter chapter-mint" id="collection" aria-labelledby="collection-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-head-left">
+            <p class="chapter-index mono">01</p>
+            <h2 id="collection-heading" class="section-title">Kinetic Sculpture Collection</h2>
+          </div>
+          <div class="chapter-head-right">
+            <p class="section-lead">
+              Suspended editions fabricated in Zurich. Every piece turns on ceramic bearings with static balance calibrated below 0.4 g·cm.
+            </p>
+            <p class="catalog-summary mono" id="catalog-summary" aria-live="polite">Showing 6 of 6 works</p>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter sculptures by primary material">
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="All">All</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Anodized Steel">Anodized Steel</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Lacquer Glass">Lacquer Glass</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Carbon Ribbon">Carbon Ribbon</button>
+        </div>
+
+        <div class="collection-grid" id="collection-grid" aria-live="polite">
+          <!-- Populated by app.js -->
+        </div>
+
+        <!-- Journal editorial ledger nested on mint paper register -->
+        <div class="journal-band" id="journal" aria-labelledby="journal-heading">
+          <div class="journal-head reveal">
+            <h3 id="journal-heading" class="journal-title">Studio Journal</h3>
+            <p class="journal-note">Technical notes on rigging, torsion geometry, and surface aging.</p>
+          </div>
+
+          <div class="journal-ledger" id="journal-ledger">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Deep Emerald Interactive Kinetic Motion Bench -->
+    <section class="chapter chapter-emerald" id="bench" aria-labelledby="bench-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-head-left">
+            <p class="chapter-index mono">02</p>
+            <h2 id="bench-heading" class="section-title">Kinetic Motion Bench</h2>
+          </div>
+          <div class="chapter-head-right">
+            <p class="section-lead">
+              Preview torsion profiles before machining. Adjust rotational velocity and twist angle to inspect continuous surface reflection.
+            </p>
+            <p class="bench-disclaimer mono">Interactive preview simulation · 2D projected ribbon</p>
+          </div>
+        </div>
+
+        <div class="bench-layout">
+          <div class="bench-stage reveal">
+            <div class="bench-canvas-wrap">
+              <canvas
+                id="motion-canvas"
+                class="motion-canvas"
+                width="920"
+                height="560"
+                role="img"
+                aria-label="Interactive 3D projected harmonic ribbon sculpture simulator"
+              ></canvas>
+
+              <div class="bench-hud-top">
+                <span class="mono" id="hud-mode">MODE · MÖBIUS</span>
+                <span class="mono" id="hud-fps">TARGET · 60 HZ</span>
+              </div>
+
+              <div class="bench-hud-bottom">
+                <span class="mono" id="hud-phase">PHASE · 000°</span>
+                <span class="mono" id="hud-state">LIVE</span>
+              </div>
+            </div>
+
+            <div class="bench-stage-actions">
+              <button type="button" class="bench-action-btn btn-interactive" id="bench-play-toggle" aria-pressed="true">
+                <span id="bench-play-label">Pause motion</span>
+              </button>
+              <button type="button" class="bench-action-btn bench-action-ghost" id="bench-reset">
+                Reset parameters
+              </button>
+            </div>
+          </div>
+
+          <div class="bench-controls reveal" aria-label="Simulator controls">
+            <div class="control-block">
+              <p class="control-label">Motion mode</p>
+              <div class="mode-tabs" role="tablist" aria-label="Ribbon geometry mode">
+                <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-mode="mobius">Möbius</button>
+                <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="helix">Helix</button>
+                <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="pendulum">Pendulum</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-header">
+                <label for="speed-slider" class="control-label">Rotation speed</label>
+                <output for="speed-slider" id="speed-output" class="mono control-value">1.0x</output>
+              </div>
+              <input
+                type="range"
+                id="speed-slider"
+                class="range-input"
+                min="0.2"
+                max="2.0"
+                step="0.1"
+                value="1.0"
+              />
+              <div class="range-scale mono" aria-hidden="true">
+                <span>0.2x</span>
+                <span>1.0x</span>
+                <span>2.0x</span>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-header">
+                <label for="twist-slider" class="control-label">Twist angle</label>
+                <output for="twist-slider" id="twist-output" class="mono control-value">180°</output>
+              </div>
+              <input
+                type="range"
+                id="twist-slider"
+                class="range-input"
+                min="0"
+                max="360"
+                step="5"
+                value="180"
+              />
+              <div class="range-scale mono" aria-hidden="true">
+                <span>0°</span>
+                <span>180°</span>
+                <span>360°</span>
+              </div>
+            </div>
+
+            <dl class="bench-metrics" aria-label="Calculated motion metrics">
+              <div class="bench-metric-item">
+                <dt>Angular velocity</dt>
+                <dd class="mono" id="metric-omega">0.55 rad/s</dd>
+              </div>
+              <div class="bench-metric-item">
+                <dt>Harmonic period</dt>
+                <dd class="mono" id="metric-period">11.4 s</dd>
+              </div>
+              <div class="bench-metric-item">
+                <dt>Bearing load</dt>
+                <dd class="mono" id="metric-load">3.2 kg·m</dd>
+              </div>
+            </dl>
+
+            <p class="bench-motion-note" id="bench-motion-note">
+              Adjust speed or twist to evaluate silhouette sweep across a 360° viewing arc.
+            </p>
+          </div>
+        </div>
+
+        <!-- About studio band -->
+        <div class="about-band reveal" id="about" aria-labelledby="about-heading">
+          <div class="about-copy">
+            <p class="about-label mono">About the studio</p>
+            <h3 id="about-heading" class="about-title">Precision mechanics hidden inside quiet form.</h3>
+            <p class="about-text">
+              Founded in Kreis 4, Zurich, Motion Flow builds suspended sculptures for atriums, museums, and private residences. Each edition pairs aerospace stainless rigging with hand-sprayed automotive lacquer.
+            </p>
+          </div>
+
+          <dl class="about-stats">
+            <div class="about-stat">
+              <dt>Static balance tolerance</dt>
+              <dd class="mono">0.3 g·cm</dd>
+            </div>
+            <div class="about-stat">
+              <dt>Rated ceramic bearing life</dt>
+              <dd class="mono">180,000 hr</dd>
+            </div>
+            <div class="about-stat">
+              <dt>Fabrication lead time</dt>
+              <dd class="mono">12–16 wks</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Crimson Red Private Commission Request -->
+    <section class="chapter chapter-crimson" id="commission" aria-labelledby="commission-heading">
+      <div class="wrap">
+        <div class="commission-grid">
+          <div class="commission-info reveal">
+            <p class="chapter-index mono">03</p>
+            <h2 id="commission-heading" class="section-title commission-title">Private Commission Request</h2>
+            <p class="commission-lead">
+              Share ceiling span, ambient airflow, and target sightlines. Our structural engineer replies within three business days with rigging mass estimates and fabrication dates.
+            </p>
+
+            <div class="commission-shortlist-box" id="commission-shortlist-box">
+              <p class="commission-shortlist-label mono">Shortlisted dossier</p>
+              <p class="commission-shortlist-status" id="commission-shortlist-status">No works attached yet.</p>
+              <button type="button" class="commission-ghost-btn" id="commission-open-dossier">
+                Review dossier
+              </button>
+            </div>
+
+            <dl class="commission-facts">
+              <div>
+                <dt>Commission desk</dt>
+                <dd class="mono">commissions@motionflow-studio.example</dd>
+              </div>
+              <div>
+                <dt>Fabrication base</dt>
+                <dd>Kreis 4, Zurich, Switzerland</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="commission-form-wrap reveal">
+            <form id="commission-form" class="commission-form" novalidate>
+              <div class="field-group">
+                <label for="client-name" class="field-label">Full name</label>
+                <input
+                  type="text"
+                  id="client-name"
+                  name="name"
+                  class="field-input"
+                  autocomplete="name"
+                  required
+                  aria-describedby="error-name"
+                />
+                <p class="field-error" id="error-name" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label for="client-email" class="field-label">Email address</label>
+                <input
+                  type="email"
+                  id="client-email"
+                  name="email"
+                  class="field-input"
+                  autocomplete="email"
+                  required
+                  aria-describedby="error-email"
+                />
+                <p class="field-error" id="error-email" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label for="space-scale" class="field-label">Space scale</label>
+                <select id="space-scale" name="scale" class="field-input field-select" required>
+                  <option value="Private Residence (2–4 m)">Private Residence (2–4 m)</option>
+                  <option value="Gallery Atrium (4–8 m)">Gallery Atrium (4–8 m)</option>
+                  <option value="Civic Lobby (8–16 m)">Civic Lobby (8–16 m)</option>
+                  <option value="Outdoor Courtyard">Outdoor Courtyard</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="project-brief" class="field-label">Project brief</label>
+                <textarea
+                  id="project-brief"
+                  name="brief"
+                  class="field-input field-textarea"
+                  rows="4"
+                  required
+                  aria-describedby="error-brief"
+                ></textarea>
+                <p class="field-error" id="error-brief" role="alert" hidden></p>
+              </div>
+
+              <label class="checkbox-row" for="include-shortlist">
+                <input type="checkbox" id="include-shortlist" name="includeShortlist" checked />
+                <span>Attach shortlisted sculpture IDs to this request</span>
+              </label>
+
+              <button type="submit" class="commission-submit btn-interactive">
+                <span>Submit Request</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="4" y1="12" x2="19" y2="12" />
+                  <polyline points="14 7 19 12 14 17" />
+                </svg>
+              </button>
+
+              <p class="form-footnote">Static preview form. Inquiries are validated and recorded in browser memory only.</p>
+            </form>
+
+            <div class="commission-confirm" id="commission-confirm" hidden aria-live="polite">
+              <p class="confirm-kicker mono">Inquiry logged</p>
+              <h3 class="confirm-title">Request received by studio desk.</h3>
+              <dl class="confirm-summary">
+                <div>
+                  <dt>Reference</dt>
+                  <dd class="mono" id="confirm-ref">MF-2026-0000</dd>
+                </div>
+                <div>
+                  <dt>Contact</dt>
+                  <dd id="confirm-contact"></dd>
+                </div>
+                <div>
+                  <dt>Scale</dt>
+                  <dd id="confirm-scale"></dd>
+                </div>
+                <div>
+                  <dt>Attached works</dt>
+                  <dd class="mono" id="confirm-works">None</dd>
+                </div>
+              </dl>
+              <p class="confirm-note">This preview stores the confirmation locally and transmits no external email.</p>
+              <button type="button" class="commission-submit btn-interactive" id="commission-reset">
+                Send Another Request
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-col">
+        <p class="footer-heading mono">Directory</p>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#bench">Motion Bench</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#commission">Commissions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading mono">Commissions</p>
+        <ul class="footer-links">
+          <li><a href="mailto:commissions@motionflow-studio.example">commissions@motionflow-studio.example</a></li>
+          <li><span>Kreis 4, Zurich, Switzerland</span></li>
+          <li><span>Mon–Fri, 09:00–17:30 CET</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-right">
+        <p class="footer-heading mono">Archive</p>
+        <p class="footer-meta mono">Edition Catalog · 2026</p>
+        <a href="#home" class="footer-top-link btn-interactive">
+          <span>Back to top</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5" />
+            <polyline points="7 10 12 5 17 10" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <p class="footer-wordmark">MOTION FLOW</p>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <span class="mono">© 2026 Motion Flow Studio</span>
+      <span class="mono">Suspended kinetic works</span>
+    </div>
+  </footer>
+
+  <!-- Navigation Drawer -->
+  <div class="overlay" id="nav-overlay" hidden></div>
+  <aside class="drawer drawer-left" id="nav-drawer" aria-label="Site navigation drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="drawer-brand">MOTION FLOW</span>
+      <button type="button" class="icon-btn drawer-close" data-close="nav" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19" />
+          <line x1="19" y1="5" x2="5" y2="19" />
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav" aria-label="Drawer navigation">
+      <a href="#home" class="drawer-link" data-drawer-nav>00 · Home</a>
+      <a href="#collection" class="drawer-link" data-drawer-nav>01 · Collection</a>
+      <a href="#journal" class="drawer-link" data-drawer-nav>Studio Journal</a>
+      <a href="#bench" class="drawer-link" data-drawer-nav>02 · Motion Bench</a>
+      <a href="#about" class="drawer-link" data-drawer-nav>About Studio</a>
+      <a href="#commission" class="drawer-link" data-drawer-nav>03 · Private Commission</a>
+    </nav>
+    <div class="drawer-foot">
+      <p class="mono">commissions@motionflow-studio.example</p>
+      <p class="drawer-foot-muted">Kreis 4, Zurich, Switzerland</p>
+    </div>
+  </aside>
+
+  <!-- Dossier Drawer (Saved Works) -->
+  <aside class="drawer drawer-right" id="dossier-drawer" aria-label="Shortlisted works dossier" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="drawer-brand">Dossier (<span id="drawer-dossier-count" class="mono">0</span>)</span>
+      <button type="button" class="icon-btn drawer-close" data-close="dossier" aria-label="Close dossier drawer">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19" />
+          <line x1="19" y1="5" x2="5" y2="19" />
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="dossier-body">
+      <!-- Populated by app.js -->
+    </div>
+    <div class="drawer-foot">
+      <dl class="dossier-totals">
+        <div>
+          <dt>Saved editions</dt>
+          <dd class="mono" id="dossier-total-items">0</dd>
+        </div>
+        <div>
+          <dt>Combined mass</dt>
+          <dd class="mono" id="dossier-total-mass">0.0 kg</dd>
+        </div>
+      </dl>
+      <button type="button" class="dossier-attach-btn btn-interactive" id="dossier-attach-btn">
+        Attach to Commission
+      </button>
+    </div>
+  </aside>
+
+  <!-- Search Dialog -->
+  <div class="modal-backdrop" id="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title" hidden>
+    <div class="modal-panel search-panel">
+      <div class="modal-head">
+        <h2 id="search-title" class="modal-title">Search editions</h2>
+        <button type="button" class="icon-btn" data-close="search" aria-label="Close search dialog">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19" />
+            <line x1="19" y1="5" x2="5" y2="19" />
+          </svg>
+        </button>
+      </div>
+      <div class="search-input-wrap">
+        <label for="search-input" class="sr-only">Search by sculpture name, code, or material</label>
+        <input type="search" id="search-input" class="search-input" placeholder="Search by title, code (MF-01), or material" />
+      </div>
+      <div class="search-results" id="search-results" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Sculpture Detail Modal -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+    <div class="modal-panel detail-panel">
+      <div class="modal-head">
+        <span class="mono detail-code" id="detail-code">MF-01</span>
+        <button type="button" class="icon-btn" data-close="detail" aria-label="Close sculpture details">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19" />
+            <line x1="19" y1="5" x2="5" y2="19" />
+          </svg>
+        </button>
+      </div>
+      <div class="detail-body" id="detail-body">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
