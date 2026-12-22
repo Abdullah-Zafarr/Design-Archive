@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naturally Good — Pasture Dairy &amp; Morning Glass Delivery</title>
+  <meta name="description" content="Unhomogenized whole milk, cultured butter, farm yogurt, and raw cheese bottled in returnable glass before sunrise from three family pastures.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <button type="button" class="icon-btn menu-btn" id="menu-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="17" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#explore">EXPLORE</a>
+        <a href="#products">PRODUCTS</a>
+        <a href="#farmers">FARMERS</a>
+        <a href="#about">ABOUT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-open" aria-label="Search dairy products">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn bag-btn" id="crate-open" aria-label="Open dairy crate, 0 items" aria-controls="crate-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 8h14l-1.2 12H6.2L5 8z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="bag-count" id="bag-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: Sky Blue poster matching reference frame -->
+    <section class="hero" id="explore" aria-label="Naturally Good Pasture Dairy">
+      <div class="hero-media" aria-hidden="true">
+        <img src="./assets/sky-clouds.webp" alt="" class="hero-sky" width="1600" height="900" fetchpriority="high" decoding="async">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-cow-wrap" aria-hidden="true">
+        <img src="./assets/cow-cutout.png" alt="" class="hero-cow" width="973" height="780" fetchpriority="high" decoding="async">
+      </div>
+
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <div class="hero-kicker-group">
+            <p class="hero-kicker" id="hero-kicker">FROM<br>HAPPY FARMS</p>
+            <span class="hero-rule" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-title-line">Naturally</span>
+            <span class="hero-title-line hero-title-good">
+              Good
+              <svg class="milk-splash" viewBox="0 0 56 56" fill="currentColor" aria-hidden="true">
+                <path d="M12 22 C16 14 23 7 28 3 C30 9 24 19 16 25 C12.5 27 9.8 25 12 22 Z"></path>
+                <path d="M19 32 C27 28 38 25 46 28 C51 30 50 37 42 38 C34 39 24 37 19 34 C16.5 33 17 32.5 19 32 Z"></path>
+                <path d="M13 38 C16.5 40 19.5 44 19 48 C18.5 51 14.5 50 13 46 C11.5 42.5 10.5 37.5 13 38 Z"></path>
+              </svg>
+            </span>
+          </h1>
+
+          <p class="hero-lead" id="hero-lead">Fresh dairy, the way<br>it&apos;s meant to be.</p>
+
+          <a href="#products" class="hero-cta btn-interactive">
+            <span>EXPLORE</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="2" y1="8" x2="13" y2="8"></line>
+              <polyline points="9,4 13,8 9,12"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-dots" role="tablist" aria-label="Morning farm highlights">
+            <button type="button" class="hero-dot is-active" role="tab" aria-selected="true" aria-label="Slide 1: From happy farms" data-slide="0"></button>
+            <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2: Morning glass drop" data-slide="1"></button>
+            <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3: Three family herds" data-slide="2"></button>
+          </div>
+          <p class="hero-lot-note sr-only" id="hero-lot-status" aria-live="polite">From happy farms. Fresh dairy, the way it is meant to be.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 01: Cream White Morning Dairy Crate -->
+    <section class="chapter chapter-cream" id="products" aria-labelledby="products-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-index-row">
+            <span class="mono-index">01</span>
+            <span class="chapter-rule" aria-hidden="true"></span>
+            <span class="chapter-label">Morning dairy crate</span>
+          </div>
+          <div class="chapter-title-split">
+            <h2 class="chapter-title" id="products-heading">Bottled before sunrise</h2>
+            <p class="chapter-desc">Single-herd milk, cultured butter, thick yogurt, and cave-aged cheese poured into returnable glass before the morning round leaves the yard.</p>
+          </div>
+        </div>
+
+        <div class="catalog-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter dairy products by category" id="category-tabs">
+            <button type="button" role="tab" aria-selected="true" class="filter-tab is-active" data-category="All">All</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Whole Milk">Whole Milk</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Cultured Butter">Cultured Butter</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Farm Yogurt">Farm Yogurt</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Raw Cheese">Raw Cheese</button>
+          </div>
+
+          <div class="search-field">
+            <label for="catalog-search" class="sr-only">Search dairy products</label>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+            <input type="search" id="catalog-search" placeholder="Search milk, butter, farm..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="mono-empty">00</p>
+          <h3>No matching dairy items</h3>
+          <p>Try another category or clear your search term to see the full morning crate.</p>
+          <button type="button" class="btn-outline-dark btn-interactive" id="reset-filters">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Cocoa Brown Pasture Ledger & Farms -->
+    <section class="chapter chapter-cocoa" id="farmers" aria-labelledby="farmers-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-index-row">
+            <span class="mono-index">02</span>
+            <span class="chapter-rule" aria-hidden="true"></span>
+            <span class="chapter-label">Pasture ledger</span>
+          </div>
+          <div class="chapter-title-split">
+            <h2 class="chapter-title" id="farmers-heading">Three family pastures</h2>
+            <p class="chapter-desc">Select a pasture to inspect today&apos;s herd count, grazing hours, milk yield, and the exact collection route from milking parlor to glass bottle.</p>
+          </div>
+        </div>
+
+        <div class="farm-grid reveal" id="farm-grid" role="group" aria-label="Select a partner dairy farm">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="farm-detail-panel reveal" id="farm-detail-panel" aria-live="polite">
+          <div class="farm-detail-top">
+            <div>
+              <p class="farm-detail-code" id="farm-code">LOT MB-042</p>
+              <h3 class="farm-detail-name" id="farm-name">Meadowbrook Dairy</h3>
+              <p class="farm-detail-note" id="farm-note">Open ryegrass and white clover flats along the east brook. Unhomogenized cream line rises naturally inside 14 hours.</p>
+            </div>
+            <dl class="farm-stats">
+              <div class="farm-stat">
+                <dt>Grass hours</dt>
+                <dd class="stat-pop" id="stat-grass">19 hrs</dd>
+              </div>
+              <div class="farm-stat">
+                <dt>Herd size</dt>
+                <dd id="stat-herd">42 head</dd>
+              </div>
+              <div class="farm-stat">
+                <dt>Collection</dt>
+                <dd id="stat-collection">04:30</dd>
+              </div>
+              <div class="farm-stat">
+                <dt>Morning yield</dt>
+                <dd id="stat-yield">640 L</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="timeline-wrap">
+            <div class="timeline-header">
+              <span class="timeline-heading">Pasture-to-bottle timeline</span>
+              <span class="timeline-meta" id="timeline-duration">Total transit: 3h 15m</span>
+            </div>
+
+            <svg class="timeline-svg" viewBox="0 0 920 132" role="img" aria-labelledby="timeline-svg-title">
+              <title id="timeline-svg-title">Pasture to bottle morning timeline diagram</title>
+              <line x1="72" y1="54" x2="848" y2="54" stroke="rgba(247,236,230,0.22)" stroke-width="1.5"></line>
+              <line x1="72" y1="54" x2="848" y2="54" stroke="#6089C9" stroke-width="2" class="timeline-progress" id="timeline-progress"></line>
+
+              <g class="timeline-node" transform="translate(72, 54)">
+                <circle r="8" fill="#2C1C16" stroke="#F7ECE6" stroke-width="2"></circle>
+                <circle r="3" fill="#F7ECE6"></circle>
+                <text y="-22" text-anchor="middle" class="svg-time" id="tl-time-0">04:30</text>
+                <text y="32" text-anchor="middle" class="svg-step">Morning milking</text>
+                <text y="50" text-anchor="middle" class="svg-sub" id="tl-sub-0">Parlor draw</text>
+              </g>
+
+              <g class="timeline-node" transform="translate(330, 54)">
+                <circle r="8" fill="#2C1C16" stroke="#F7ECE6" stroke-width="2"></circle>
+                <circle r="3" fill="#F7ECE6"></circle>
+                <text y="-22" text-anchor="middle" class="svg-time" id="tl-time-1">05:15</text>
+                <text y="32" text-anchor="middle" class="svg-step">Plate cooling</text>
+                <text y="50" text-anchor="middle" class="svg-sub" id="tl-sub-1">Chilled to 3.4 C</text>
+              </g>
+
+              <g class="timeline-node" transform="translate(590, 54)">
+                <circle r="8" fill="#2C1C16" stroke="#F7ECE6" stroke-width="2"></circle>
+                <circle r="3" fill="#F7ECE6"></circle>
+                <text y="-22" text-anchor="middle" class="svg-time" id="tl-time-2">06:00</text>
+                <text y="32" text-anchor="middle" class="svg-step">Glass bottling</text>
+                <text y="50" text-anchor="middle" class="svg-sub" id="tl-sub-2">Batch sealed</text>
+              </g>
+
+              <g class="timeline-node" transform="translate(848, 54)">
+                <circle r="9" fill="#6089C9" stroke="#F7ECE6" stroke-width="2"></circle>
+                <circle r="3" fill="#2C1C16"></circle>
+                <text y="-22" text-anchor="middle" class="svg-time" id="tl-time-3">07:45</text>
+                <text y="32" text-anchor="middle" class="svg-step">Doorstep crate</text>
+                <text y="50" text-anchor="middle" class="svg-sub" id="tl-sub-3">Empty rinse return</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Sky Blue Morning Delivery Subscription -->
+    <section class="chapter chapter-sky" id="about" aria-labelledby="delivery-heading">
+      <div class="wrap delivery-layout">
+        <div class="delivery-info reveal">
+          <div class="chapter-index-row">
+            <span class="mono-index">03</span>
+            <span class="chapter-rule" aria-hidden="true"></span>
+            <span class="chapter-label">Morning delivery</span>
+          </div>
+          <h2 class="chapter-title" id="delivery-heading">Check your doorstep route</h2>
+          <p class="chapter-desc">Our electric milk vans run quiet routes Tuesday, Thursday, and Saturday mornings. Enter your postcode and pick a crate cadence to reserve your first doorstep drop.</p>
+
+          <dl class="promise-list">
+            <div class="promise-item">
+              <dt>Grass to doorstep</dt>
+              <dd>Under 48 h</dd>
+            </div>
+            <div class="promise-item">
+              <dt>Bottle deposit</dt>
+              <dd>$1.50 refunded</dd>
+            </div>
+            <div class="promise-item">
+              <dt>Typical drop time</dt>
+              <dd>05:30 to 07:45</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="delivery-card reveal">
+          <form id="delivery-form" novalidate>
+            <div class="form-row">
+              <label for="postcode-input">Delivery postcode</label>
+              <input type="text" id="postcode-input" name="postcode" placeholder="e.g. NG1 4AA" autocomplete="postal-code" required>
+              <span class="field-error" id="postcode-error" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="email-input">Email for drop notes</label>
+              <input type="email" id="email-input" name="email" placeholder="alex@morning.example" autocomplete="email" required>
+              <span class="field-error" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-split">
+              <div class="form-row">
+                <label for="frequency-select">Delivery rhythm</label>
+                <select id="frequency-select" name="frequency">
+                  <option value="Weekly">Weekly (Tue or Thu)</option>
+                  <option value="Twice weekly">Twice weekly (Tue &amp; Sat)</option>
+                  <option value="Fortnightly">Every other week</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="preset-select">Starter crate</label>
+                <select id="preset-select" name="preset">
+                  <option value="Classic Family">Classic Family ($28)</option>
+                  <option value="Butter &amp; Yogurt">Butter &amp; Yogurt ($24)</option>
+                  <option value="Two-Bottle Milk">Two-Bottle Milk ($13)</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-solid-cream btn-interactive form-submit">
+              <span>Reserve morning drop</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="2" y1="8" x2="13" y2="8"></line>
+                <polyline points="9,4 13,8 9,12"></polyline>
+              </svg>
+            </button>
+            <p class="form-note">Preview simulation using sample route schedules. No payment is taken here.</p>
+          </form>
+
+          <div class="confirmation-panel" id="delivery-confirmation" hidden aria-live="polite">
+            <p class="confirm-code" id="confirm-code">ROUTE NG-04</p>
+            <h3 class="confirm-title">Morning drop reserved</h3>
+            <p class="confirm-text" id="confirm-summary"></p>
+            <dl class="confirm-details">
+              <div>
+                <dt>Next drop</dt>
+                <dd id="confirm-date"></dd>
+              </div>
+              <div>
+                <dt>Postcode</dt>
+                <dd id="confirm-postcode"></dd>
+              </div>
+              <div>
+                <dt>Crate</dt>
+                <dd id="confirm-crate"></dd>
+              </div>
+            </dl>
+            <button type="button" class="btn-outline-cream btn-interactive" id="delivery-reset">Change delivery</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-heading">Routes &amp; hours</p>
+          <p>Tuesday, Thursday, Saturday<br>Doorstep drops 05:30 to 07:45<br>East Valley &amp; River Bend district</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Contact</p>
+          <p>
+            <a href="mailto:hello@naturallygood.example">hello@naturallygood.example</a><br>
+            <a href="mailto:farms@naturallygood.example">farms@naturallygood.example</a><br>
+            <span class="mono-num">+44 0115 000 0192</span>
+          </p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Directory</p>
+          <ul class="footer-links">
+            <li><a href="#explore">Explore</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#farmers">Farmers</a></li>
+            <li><a href="#about">Morning delivery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <span class="footer-wordmark">
+          Naturally Good
+          <svg class="milk-splash footer-splash" viewBox="0 0 56 56" fill="currentColor">
+            <path d="M12 22 C16 14 23 7 28 3 C30 9 24 19 16 25 C12.5 27 9.8 25 12 22 Z"></path>
+            <path d="M19 32 C27 28 38 25 46 28 C51 30 50 37 42 38 C34 39 24 37 19 34 C16.5 33 17 32.5 19 32 Z"></path>
+            <path d="M13 38 C16.5 40 19.5 44 19 48 C18.5 51 14.5 50 13 46 C11.5 42.5 10.5 37.5 13 38 Z"></path>
+          </svg>
+        </span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Naturally Good Pasture Dairy Co.</span>
+        <span>Returnable glass program. Demonstration storefront with sample routes.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobile-backdrop" hidden></div>
+  <aside class="drawer drawer-left" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
+    <div class="drawer-header">
+      <span class="drawer-brand">Naturally Good</span>
+      <button type="button" class="icon-btn drawer-close" id="menu-close" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19"></line>
+          <line x1="19" y1="5" x2="5" y2="19"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#explore" class="mobile-link">Explore</a>
+      <a href="#products" class="mobile-link">Morning crate</a>
+      <a href="#farmers" class="mobile-link">Pasture ledger</a>
+      <a href="#about" class="mobile-link">Morning delivery</a>
+    </nav>
+    <div class="drawer-foot-note">
+      <p>Next electric milk round leaves at <span class="mono-num">05:30</span>.</p>
+    </div>
+  </aside>
+
+  <!-- Saved Dairy Crate Drawer -->
+  <div class="drawer-backdrop" id="crate-backdrop" hidden></div>
+  <aside class="drawer drawer-right" id="crate-drawer" role="dialog" aria-modal="true" aria-labelledby="crate-title" hidden>
+    <div class="drawer-header">
+      <div>
+        <h2 class="drawer-title" id="crate-title">Your morning crate</h2>
+        <p class="drawer-sub" id="crate-subtitle">0 items saved</p>
+      </div>
+      <button type="button" class="icon-btn drawer-close" id="crate-close" aria-label="Close dairy crate">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19"></line>
+          <line x1="19" y1="5" x2="5" y2="19"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="crate-body" id="crate-body">
+      <!-- Rendered by app.js -->
+    </div>
+
+    <div class="crate-footer" id="crate-footer">
+      <dl class="crate-totals">
+        <div>
+          <dt>Dairy subtotal</dt>
+          <dd id="crate-subtotal">$0.00</dd>
+        </div>
+        <div>
+          <dt>Glass deposit (refunded)</dt>
+          <dd id="crate-deposit">$0.00</dd>
+        </div>
+        <div class="crate-grand">
+          <dt>Total due on drop</dt>
+          <dd id="crate-total">$0.00</dd>
+        </div>
+      </dl>
+      <a href="#about" class="btn-solid-cocoa btn-interactive crate-cta" id="crate-checkout">Schedule this crate</a>
+    </div>
+  </aside>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
