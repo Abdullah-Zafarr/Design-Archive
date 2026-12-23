@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Bolder — High-Alpine &amp; Expedition Travel</title>
+  <meta
+    name="description"
+    content="Small-group alpine ascents, glacier traverses, desert ridges, and sea kayak expeditions guided year-round."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="#top" aria-label="Travel Bolder home">
+        <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <circle cx="7" cy="7" r="5" fill="currentColor" />
+          <circle cx="21" cy="7" r="5" fill="currentColor" />
+          <circle cx="7" cy="21" r="5" fill="currentColor" />
+          <circle cx="21" cy="21" r="5" fill="currentColor" />
+        </svg>
+        <span class="sr-only">Travel Bolder</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#expeditions">Destinations</a>
+        <a href="#calculator">Adventures</a>
+        <a href="#plan">Stories</a>
+        <a href="#footer">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="saved-toggle btn-interactive"
+          id="open-drawer-btn"
+          aria-controls="trip-drawer"
+          aria-expanded="false"
+          aria-label="Open saved routes drawer"
+        >
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 3.5h10v13l-5-3-5 3v-13z" />
+          </svg>
+          <span class="saved-label">Saved</span>
+          <span class="saved-count" id="saved-count">0</span>
+        </button>
+
+        <a class="btn-pill btn-pill--yellow btn-interactive header-cta" href="#plan">
+          <span>Plan a Trip</span>
+          <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9h12M10 4l5 5-5 5" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-controls="mobile-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    <div class="mobile-nav-head">
+      <span class="mobile-nav-title">Menu</span>
+      <button type="button" class="icon-close-btn" id="close-mobile-nav" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="#expeditions">Destinations</a></li>
+      <li><a href="#calculator">Adventures</a></li>
+      <li><a href="#plan">Stories</a></li>
+      <li><a href="#footer">About</a></li>
+    </ul>
+    <button type="button" class="btn-pill btn-pill--yellow mobile-drawer-link" id="mobile-open-drawer">
+      <span>View Saved Routes (<span id="mobile-saved-count">0</span>)</span>
+      <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h12M10 4l5 5-5 5" />
+      </svg>
+    </button>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Poster Stage -->
+    <section class="hero" id="top" aria-label="Travel Bolder expedition hero">
+      <!-- Atmospheric cloud & horizon wash -->
+      <svg class="hero-clouds" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <ellipse cx="470" cy="740" rx="220" ry="74" fill="#eef6fe" opacity="0.34" />
+        <ellipse cx="590" cy="710" rx="140" ry="54" fill="#f7fbff" opacity="0.4" />
+        <ellipse cx="340" cy="785" rx="180" ry="52" fill="#e6f2fc" opacity="0.3" />
+        <ellipse cx="180" cy="825" rx="190" ry="44" fill="#e9f4fd" opacity="0.28" />
+        <ellipse cx="645" cy="656" rx="74" ry="26" fill="#f4f9fe" opacity="0.35" />
+      </svg>
+
+      <!-- Upper-right sun disc and sculpted alpine peak -->
+      <svg class="hero-peak-layer" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+        <circle cx="1178" cy="196" r="142" fill="#F4F500" />
+        <!-- Back massif silhouette -->
+        <polygon points="945,565 1138,165 1192,202 1255,156 1440,398 1440,680 945,680" fill="#0d2952" />
+        <!-- Sunlit snow facets -->
+        <polygon points="1138,165 1192,202 1172,272 1106,338 1044,394" fill="#edf5fd" />
+        <polygon points="1138,165 1098,255 1022,358 1054,322 1118,248" fill="#ffffff" />
+        <polygon points="1192,202 1255,156 1304,242 1236,304 1188,262" fill="#dcebf9" />
+        <polygon points="1255,156 1344,284 1286,296 1236,244" fill="#f7fbff" />
+        <!-- Shaded cliff ridges -->
+        <polygon points="1192,202 1236,304 1194,396 1126,356 1172,272" fill="#2c4e77" />
+        <polygon points="1138,165 1106,338 1044,394 975,490 1078,302" fill="#173863" />
+        <polygon points="1255,156 1236,244 1286,296 1390,378 1440,398 1344,284" fill="#0f2c54" />
+        <!-- Crisp snow veins -->
+        <polyline points="1138,165 1166,232 1140,295 1194,344" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.72" />
+        <polyline points="1255,156 1266,225 1320,278" fill="none" stroke="#e4f1fd" stroke-width="2" opacity="0.7" />
+      </svg>
+
+      <!-- Mid-ground dark ridge & right trail with pin -->
+      <svg class="hero-ridge-back" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <!-- Far left-center slope rising behind traveler -->
+        <path d="M580,900 C650,745 770,585 950,515 C1120,450 1245,320 1440,272 L1440,900 Z" fill="#061B3D" />
+        <!-- Snow ledge behind Polaroid card -->
+        <path d="M895,900 L1145,675 L1275,605 L1390,645 L1440,680 L1440,900 Z" fill="#13335f" opacity="0.45" />
+        <!-- Winding dashed trail -->
+        <path
+          class="trail-path"
+          d="M1265,612 C1256,568 1308,554 1342,535 C1370,519 1358,480 1330,478 C1292,475 1304,432 1355,420"
+          fill="none"
+          stroke="#F4F500"
+          stroke-width="2.2"
+          stroke-dasharray="5 7"
+          stroke-linecap="round"
+        />
+        <!-- Map pin on right dark ridge -->
+        <g transform="translate(1355, 382)">
+          <path d="M0,0 C-11,0 -18,8 -18,18 C-18,31 0,44 0,44 C0,44 18,31 18,18 C18,8 11,0 0,0 Z" fill="#F4F500" />
+          <circle cx="0" cy="17" r="6" fill="#061B3D" />
+        </g>
+      </svg>
+
+      <!-- Center-right focal traveler cutout -->
+      <figure class="hero-traveler">
+        <img
+          src="./assets/traveler-cutout.png"
+          alt="Hiker in reflective sunglasses and a lemon-yellow alpine jacket looking toward the summit"
+          width="730"
+          height="960"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </figure>
+
+      <!-- Foreground alpine ridge wave overlapping traveler lower hem -->
+      <svg class="hero-ridge-front" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <!-- Crisp sunlit snow-crest strip sweeping across lower-right foreground -->
+        <path d="M512,900 C635,840 765,775 935,738 C1085,705 1235,615 1440,668 L1440,900 Z" fill="#dbeafa" />
+        <path d="M540,900 C665,845 785,786 955,752 C1105,722 1255,638 1440,695 L1440,900 Z" fill="#6d92b8" opacity="0.65" />
+        <path d="M615,900 C735,832 885,768 1035,778 C1175,786 1300,670 1440,722 L1440,900 Z" fill="#173862" opacity="0.72" />
+        <!-- Solid Midnight Navy bottom ridge horizon -->
+        <path
+          d="M0,900 L0,884 C115,876 235,815 395,792 C540,770 675,832 825,846 C965,860 1120,762 1295,798 C1360,812 1405,836 1440,842 L1440,900 Z"
+          fill="#061B3D"
+        />
+      </svg>
+
+      <!-- Tilted Polaroid alpine tent card -->
+      <div class="hero-polaroid" aria-label="Alpine dome camp beneath snow peaks">
+        <img
+          src="./assets/alpine-tent.webp"
+          alt="Yellow dome tent pitched on a snowy ridge beneath jagged peaks"
+          width="960"
+          height="720"
+          decoding="async"
+        />
+      </div>
+
+      <!-- Left monumental copy stack -->
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="hero-title-top">TRAVEL</span>
+          <span class="hero-title-slab"><span>BOLDER</span></span>
+        </h1>
+
+        <svg class="hero-underline" viewBox="0 0 280 28" aria-hidden="true" focusable="false">
+          <path d="M26 14 C96 4 176 4 248 9" fill="none" stroke="#F4F500" stroke-width="6" stroke-linecap="round" />
+          <path d="M18 23 C102 15 190 15 264 17" fill="none" stroke="#F4F500" stroke-width="4" stroke-linecap="round" />
+        </svg>
+
+        <p class="hero-lead">Extraordinary places.<br />Real adventures.</p>
+
+        <div class="hero-actions">
+          <a class="btn-pill btn-pill--navy btn-interactive" href="#expeditions">
+            <span>Start Exploring</span>
+            <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9h12M10 4l5 5-5 5" />
+            </svg>
+          </a>
+
+          <button
+            type="button"
+            class="trailer-btn btn-interactive"
+            id="watch-trailer-btn"
+            aria-haspopup="dialog"
+            aria-controls="trailer-modal"
+          >
+            <span class="play-ring" aria-hidden="true">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor">
+                <path d="M4.5 3.2v9.6l8-4.8-8-4.8z" />
+              </svg>
+            </span>
+            <span>Watch Trailer</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Midnight Navy: Expedition Routes -->
+    <section class="chapter chapter--navy" id="expeditions" aria-labelledby="expeditions-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-meta">
+            <span class="chapter-index">01</span>
+            <span class="chapter-kicker">Expedition Routes</span>
+          </div>
+          <h2 id="expeditions-heading" class="chapter-title">Six routes built for thin air and long horizons</h2>
+          <p class="chapter-sub">Small cohorts capped at eight travelers. Every departure includes certified local guides, sat-comm dispatch, and summit logistics.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter expeditions by terrain">
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-terrain="All" id="tab-all" aria-controls="routes-grid">All</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-terrain="High Alpine" id="tab-alpine" aria-controls="routes-grid">High Alpine</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-terrain="Glacier Traverse" id="tab-glacier" aria-controls="routes-grid">Glacier Traverse</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-terrain="Desert Ridge" id="tab-desert" aria-controls="routes-grid">Desert Ridge</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-terrain="Sea Kayak" id="tab-kayak" aria-controls="routes-grid">Sea Kayak</button>
+        </div>
+
+        <div class="routes-grid" id="routes-grid" role="tabpanel" aria-labelledby="tab-all"></div>
+      </div>
+    </section>
+
+    <!-- 02 / Crisp Glacier White: Altitude & Pack Calculator -->
+    <section class="chapter chapter--glacier" id="calculator" aria-labelledby="calculator-heading">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div class="chapter-meta">
+            <span class="chapter-index">02</span>
+            <span class="chapter-kicker">Field Prep Tool</span>
+          </div>
+          <h2 id="calculator-heading" class="chapter-title">Altitude and pack weight calculator</h2>
+          <p class="chapter-sub">Estimate base pack weight, daily water requirement, vertical gain, and core gear layers before you book flights.</p>
+        </div>
+
+        <div class="calc-shell reveal">
+          <div class="calc-controls">
+            <fieldset class="calc-group">
+              <legend>Route tier</legend>
+              <div class="segmented" role="group" aria-label="Select route tier">
+                <button type="button" class="seg-btn is-active" data-tier="day" aria-pressed="true">Day Summit</button>
+                <button type="button" class="seg-btn" data-tier="ridge" aria-pressed="false">3-Day Ridge</button>
+                <button type="button" class="seg-btn" data-tier="glacier" aria-pressed="false">7-Day Glacier</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc-group">
+              <legend>Season</legend>
+              <div class="segmented" role="group" aria-label="Select season">
+                <button type="button" class="seg-btn is-active" data-season="summer" aria-pressed="true">Summer</button>
+                <button type="button" class="seg-btn" data-season="shoulder" aria-pressed="false">Shoulder</button>
+                <button type="button" class="seg-btn" data-season="winter" aria-pressed="false">Winter</button>
+              </div>
+            </fieldset>
+
+            <dl class="calc-metrics" aria-live="polite">
+              <div class="metric-cell metric-cell--lead">
+                <dt>Base pack weight</dt>
+                <dd id="calc-weight">5.4 kg</dd>
+              </div>
+              <div class="metric-cell">
+                <dt>Daily water target</dt>
+                <dd id="calc-water">2.5 L</dd>
+              </div>
+              <div class="metric-cell">
+                <dt>Vertical gain</dt>
+                <dd id="calc-gain">1,150 m</dd>
+              </div>
+              <div class="metric-cell">
+                <dt>Pack volume</dt>
+                <dd id="calc-volume">24 L</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="calc-checklist">
+            <div class="checklist-head">
+              <h3>Recommended kit checklist</h3>
+              <span class="checklist-tag" id="calc-summary-tag">Day Summit · Summer</span>
+            </div>
+            <ul class="gear-list" id="gear-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Lemon Yellow: Plan Your Departure -->
+    <section class="chapter chapter--yellow" id="plan" aria-labelledby="plan-heading">
+      <div class="wrap">
+        <div class="plan-grid">
+          <div class="plan-copy reveal">
+            <div class="chapter-meta">
+              <span class="chapter-index">03</span>
+              <span class="chapter-kicker">Departure Desk</span>
+            </div>
+            <h2 id="plan-heading" class="chapter-title">Reserve your next permit window</h2>
+            <p class="chapter-sub">Tell our guides which ridge you have in mind. We respond with route weather windows, gear briefing notes, and open group dates.</p>
+
+            <dl class="plan-facts">
+              <div>
+                <dt>Response time</dt>
+                <dd>Within 24 hrs</dd>
+              </div>
+              <div>
+                <dt>Max group size</dt>
+                <dd>8 travelers</dd>
+              </div>
+              <div>
+                <dt>Guide ratio</dt>
+                <dd>1 : 4 alpine</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="plan-panel reveal">
+            <form id="departure-form" novalidate>
+              <div class="field">
+                <label for="input-name">Full name</label>
+                <input id="input-name" name="name" type="text" autocomplete="name" placeholder="Maya Lindholm" required />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="input-email">Email address</label>
+                <input id="input-email" name="email" type="email" autocomplete="email" placeholder="maya@trailclub.example" required />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="input-route">Expedition route</label>
+                  <select id="input-route" name="route" required></select>
+                  <span class="field-error" id="error-route" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="input-group">Group size</label>
+                  <input id="input-group" name="groupSize" type="number" min="1" max="8" value="2" required />
+                  <span class="field-error" id="error-group" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-pill btn-pill--navy btn-interactive form-submit">
+                <span>Request Permit Window</span>
+                <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 9h12M10 4l5 5-5 5" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="form-confirmation" id="form-confirmation" hidden aria-live="polite">
+              <span class="confirm-code" id="confirm-code">TB-4821</span>
+              <h3>Permit hold logged</h3>
+              <p id="confirm-message"></p>
+              <dl class="confirm-dl">
+                <div>
+                  <dt>Route</dt>
+                  <dd id="confirm-route"></dd>
+                </div>
+                <div>
+                  <dt>Party</dt>
+                  <dd id="confirm-group"></dd>
+                </div>
+                <div>
+                  <dt>Mock window</dt>
+                  <dd id="confirm-window"></dd>
+                </div>
+              </dl>
+              <button type="button" class="btn-pill btn-pill--outline-navy btn-interactive" id="reset-form-btn">
+                <span>Plan another departure</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+            <circle cx="7" cy="7" r="5" fill="#F4F500" />
+            <circle cx="21" cy="7" r="5" fill="#F4F500" />
+            <circle cx="7" cy="21" r="5" fill="#F4F500" />
+            <circle cx="21" cy="21" r="5" fill="#F4F500" />
+          </svg>
+          <p>Small-group expeditions across high passes, icefields, arid canyons, and sub-arctic fjords.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Expeditions navigation">
+          <h3>Routes</h3>
+          <ul>
+            <li><a href="#expeditions">High Alpine</a></li>
+            <li><a href="#expeditions">Glacier Traverse</a></li>
+            <li><a href="#expeditions">Desert Ridge</a></li>
+            <li><a href="#expeditions">Sea Kayak</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Planning navigation">
+          <h3>Planning</h3>
+          <ul>
+            <li><a href="#calculator">Pack Calculator</a></li>
+            <li><a href="#plan">Permit Desk</a></li>
+            <li><a href="#top">Expedition Preview</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h3>Basecamp</h3>
+          <ul>
+            <li><a href="mailto:basecamp@travelbolder.example">basecamp@travelbolder.example</a></li>
+            <li>Chamonix, France</li>
+            <li class="mono-meta">45.9237 N, 6.8694 E</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">TRAVEL BOLDER</div>
+
+      <div class="footer-bottom">
+        <span>Travel Bolder Expeditions</span>
+        <span>Demo site · Mock permit windows</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Trip Planner Slide-over Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="trip-drawer" id="trip-drawer" aria-labelledby="drawer-title" aria-hidden="true" hidden>
+    <div class="drawer-head">
+      <div>
+        <span class="drawer-kicker">Trip Planner</span>
+        <h2 id="drawer-title">Saved routes</h2>
+      </div>
+      <button type="button" class="icon-close-btn" id="close-drawer-btn" aria-label="Close saved routes drawer">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="drawer-body"></div>
+
+    <div class="drawer-foot">
+      <button type="button" class="drawer-clear-btn" id="clear-saved-btn">Clear all</button>
+      <a href="#plan" class="btn-pill btn-pill--yellow btn-interactive" id="drawer-plan-cta">
+        <span>Request Permits</span>
+        <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 9h12M10 4l5 5-5 5" />
+        </svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Expedition Storyboard / Preview Modal -->
+  <dialog class="trailer-modal" id="trailer-modal" aria-labelledby="trailer-title">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker">Expedition Storyboard Preview</span>
+          <h2 id="trailer-title">Season field dispatch</h2>
+        </div>
+        <button type="button" class="icon-close-btn" id="close-trailer-btn" aria-label="Close preview modal">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-stage">
+        <img id="modal-slide-img" src="./assets/alpine-tent.webp" alt="Expedition route preview image" width="960" height="720" />
+        <div class="modal-scrim">
+          <span class="modal-coord" id="modal-slide-coord">45.9237 N, 6.8694 E</span>
+          <h3 id="modal-slide-heading">Day 01 — High camp above the treeline</h3>
+          <p id="modal-slide-body">Establish ridge tents at 3,280 m before dusk while wind speeds drop under 18 km/h.</p>
+        </div>
+      </div>
+
+      <div class="modal-controls">
+        <div class="modal-steps" role="tablist" aria-label="Preview chapters">
+          <button type="button" class="step-dot is-active" data-slide="0" role="tab" aria-selected="true">01 Camp</button>
+          <button type="button" class="step-dot" data-slide="1" role="tab" aria-selected="false">02 Ridge</button>
+          <button type="button" class="step-dot" data-slide="2" role="tab" aria-selected="false">03 Summit</button>
+        </div>
+        <div class="modal-nav">
+          <button type="button" class="modal-nav-btn" id="modal-prev-btn">Prev</button>
+          <button type="button" class="modal-nav-btn modal-nav-btn--primary" id="modal-next-btn">Next</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
