@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Modern Rituals is a small-batch botanical skincare atelier creating pH-balanced cleansers, cold-pressed oils, and barrier balms for calm daily routines." />
+  <meta name="theme-color" content="#2A1D12" />
+  <title>Modern Rituals — Botanical Skincare Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a class="nav-link is-active" href="#home" data-nav="home">
+          <span class="nav-dot" aria-hidden="true"></span>
+          <span>HOME</span>
+        </a>
+        <a class="nav-link" href="#collection" data-nav="collection">COLLECTION</a>
+        <a class="nav-link" href="#journal" data-nav="journal">JOURNAL</a>
+        <a class="nav-link" href="#about" data-nav="about">ABOUT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" id="search-open-btn" aria-label="Search formulations and journal notes" aria-expanded="false" aria-controls="search-dialog">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <path d="m20 20-3.8-3.8"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn bag-btn" type="button" id="bag-open-btn" aria-label="Open ritual bag" aria-expanded="false" aria-controls="bag-drawer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 8h14l1 12H4L5 8Z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="bag-count" id="bag-count" aria-live="polite">0</span>
+        </button>
+
+        <button class="icon-btn" type="button" id="menu-open-btn" aria-label="Open atelier menu" aria-expanded="false" aria-controls="menu-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO CHAPTER -->
+    <section class="hero" id="home" aria-label="Modern Rituals overview">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./assets/rituals-waves.webp"
+          alt=""
+          class="hero-img"
+          id="hero-img"
+          width="1440"
+          height="900"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="hero-kicker-wrap">
+            <p class="hero-kicker" id="hero-kicker">
+              <span>ART</span>
+              <span>CULTURE</span>
+              <span>RITUALS</span>
+            </p>
+            <span class="hero-kicker-rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-title-wrap">
+            <h1 class="hero-title">
+              <span class="hero-title-top">MODERN</span>
+              <span class="hero-title-bottom">
+                <span class="hero-italic-word">RITUALS</span>
+                <svg class="hero-star" viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
+                  <path d="M16 2c.7 7.6 6.4 13.3 14 14-7.6.7-13.3 6.4-14 14-.7-7.6-6.4-13.3-14-14 7.6-.7 13.3-6.4 14-14Z"></path>
+                </svg>
+              </span>
+            </h1>
+            <svg class="hero-flourish" viewBox="0 0 540 130" fill="none" stroke="currentColor" stroke-width="0.95" stroke-linecap="round" aria-hidden="true">
+              <path d="M52 108c-28 2-46-12-40-34 5-18 22-24 38-18"></path>
+              <path d="M84 114c36 10 82 10 124 2"></path>
+              <path d="M412 52c26-10 58-12 88 2"></path>
+            </svg>
+          </div>
+
+          <p class="hero-subhead" id="hero-subhead">
+            <span>TIMELESS PRACTICES</span>
+            <span>FOR A CALMER,</span>
+            <span>BRIGHTER YOU.</span>
+          </p>
+
+          <a class="hero-cta" href="#collection">
+            <span>EXPLORE</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 12h16"></path>
+              <path d="m14 6 6 6-6 6"></path>
+            </svg>
+          </a>
+        </div>
+
+        <aside class="hero-rail" aria-label="Ritual philosophies">
+          <span class="hero-rail-line" aria-hidden="true"></span>
+          <div class="hero-index-list" role="tablist" aria-orientation="vertical" aria-label="Select ritual philosophy">
+            <button type="button" role="tab" class="hero-index-btn is-active" id="hero-tab-0" aria-selected="true" data-slide="0">01</button>
+            <button type="button" role="tab" class="hero-index-btn" id="hero-tab-1" aria-selected="false" data-slide="1">02</button>
+            <button type="button" role="tab" class="hero-index-btn" id="hero-tab-2" aria-selected="false" data-slide="2">03</button>
+          </div>
+        </aside>
+
+        <div class="hero-progress">
+          <span class="hero-progress-label" id="hero-progress-label">01 / 03</span>
+          <div class="hero-progress-track" aria-hidden="true">
+            <span class="hero-progress-fill" id="hero-progress-fill"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / SOFT BEIGE — BOTANICAL FORMULATIONS -->
+    <section class="chapter chapter-paper" id="collection" aria-labelledby="collection-heading">
+      <div class="wrap">
+        <div class="chapter-head">
+          <div class="chapter-title-block">
+            <p class="chapter-num">01</p>
+            <h2 class="chapter-heading" id="collection-heading">Botanical Formulations</h2>
+            <p class="chapter-lead">Small-batch cleansers, cold-pressed oils, and barrier balms bottled in UV-filtering amber glass.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter formulations by category">
+            <button type="button" role="tab" class="filter-tab is-active" aria-selected="true" data-category="All">All</button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-category="Cleansers">Cleansers</button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-category="Oils">Oils</button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-category="Balms">Balms</button>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid" role="tabpanel" aria-live="polite">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / DEEP MOCHA — DAILY RITUAL ROUTINE BUILDER + JOURNAL & ABOUT -->
+    <section class="chapter chapter-mocha" id="journal" aria-labelledby="routine-heading">
+      <div class="wrap">
+        <div class="chapter-head chapter-head-dark">
+          <div class="chapter-title-block">
+            <p class="chapter-num">02</p>
+            <h2 class="chapter-heading" id="routine-heading">Daily Ritual Builder</h2>
+            <p class="chapter-lead">Sequence morning protection and evening repair in four measured steps.</p>
+          </div>
+
+          <div class="routine-toggle" role="tablist" aria-label="Choose ritual time">
+            <button type="button" role="tab" class="routine-tab is-active" id="tab-morning" aria-selected="true" data-routine="morning">Morning</button>
+            <button type="button" role="tab" class="routine-tab" id="tab-evening" aria-selected="false" data-routine="evening">Evening</button>
+          </div>
+        </div>
+
+        <div class="routine-summary">
+          <div class="routine-meta">
+            <span class="routine-meta-label" id="routine-window-label">06:30 to 09:00 window</span>
+            <span class="routine-meta-time" id="routine-total-time">06 min total</span>
+          </div>
+          <p class="routine-focus" id="routine-focus-note">Gentle low-pH cleanse, damp-skin lipid sealing, and light mineral prep.</p>
+        </div>
+
+        <ol class="routine-ledger" id="routine-ledger" role="tabpanel" aria-labelledby="tab-morning">
+          <!-- Rendered by app.js -->
+        </ol>
+
+        <div class="journal-block">
+          <div class="journal-header">
+            <h3 class="sub-heading">Journal Notes</h3>
+            <p class="sub-lead">Brief dispatches from the formulation bench and seasonal harvests.</p>
+          </div>
+          <div class="journal-ledger" id="journal-ledger">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <div class="about-block" id="about" aria-labelledby="about-heading">
+          <div class="about-copy">
+            <h3 class="sub-heading" id="about-heading">Atelier Sourcing</h3>
+            <p class="about-text">We compound in 40-liter batches inside a climate-stable Kyoto-inspired studio, pairing traceable cold-pressed seed oils with low-waste apothecary refills. Every formula ships without synthetic fragrance or essential-oil overload.</p>
+          </div>
+
+          <dl class="about-stats">
+            <div class="stat-item">
+              <dt>Batch size</dt>
+              <dd class="stat-value">40 L</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Traceable botanicals</dt>
+              <dd class="stat-value">14 farms</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Glass recycling</dt>
+              <dd class="stat-value stat-accent">92%</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / WARM TAUPE-BRONZE — ATELIER CONSULTATION -->
+    <section class="chapter chapter-bronze" id="consultation" aria-labelledby="consultation-heading">
+      <div class="wrap consultation-grid">
+        <div class="consultation-intro">
+          <p class="chapter-num chapter-num-light">03</p>
+          <h2 class="chapter-heading chapter-heading-light" id="consultation-heading">Atelier Consultation &amp; Sample Set</h2>
+          <p class="consultation-lead">Share your skin rhythm and sensitivities. Our formulators map a calm three-step sample pairing suited to your climate.</p>
+
+          <dl class="consultation-notes">
+            <div class="consult-row">
+              <dt>Sample vials</dt>
+              <dd>3 x 5 mL amber droppers</dd>
+            </div>
+            <div class="consult-row">
+              <dt>Response window</dt>
+              <dd>Within 2 studio days</dd>
+            </div>
+            <div class="consult-row">
+              <dt>Preview status</dt>
+              <dd>Local form demo, no external dispatch</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="consultation-panel">
+          <form class="consult-form" id="consult-form" novalidate>
+            <div class="form-field">
+              <label for="consult-name">Full name</label>
+              <input id="consult-name" name="name" type="text" autocomplete="name" required placeholder="Hana Sato" />
+              <p class="field-error" id="err-name" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="consult-email">Email address</label>
+              <input id="consult-email" name="email" type="email" autocomplete="email" required placeholder="guest@modernrituals.example" />
+              <p class="field-error" id="err-email" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="consult-focus">Primary skin focus</label>
+              <select id="consult-focus" name="focus" required>
+                <option value="">Select a focus</option>
+                <option value="Barrier repair">Barrier repair and redness</option>
+                <option value="Seasonal dryness">Seasonal dryness and flaking</option>
+                <option value="Balanced hydration">Balanced hydration and tone</option>
+                <option value="Evening calm">Evening calm and recovery</option>
+              </select>
+              <p class="field-error" id="err-focus" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="consult-notes">Climate or routine notes</label>
+              <textarea id="consult-notes" name="notes" rows="3" placeholder="Humid coast, dry winter heating, current cleanser..."></textarea>
+            </div>
+
+            <button class="consult-submit" type="submit">
+              <span>Request sample pairing</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 12h16"></path>
+                <path d="m14 6 6 6-6 6"></path>
+              </svg>
+            </button>
+          </form>
+
+          <div class="consult-confirm" id="consult-confirm" hidden aria-live="polite">
+            <svg class="confirm-star" viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+              <path d="M16 2c.7 7.6 6.4 13.3 14 14-7.6.7-13.3 6.4-14 14-.7-7.6-6.4-13.3-14-14 7.6-.7 13.3-6.4 14-14Z"></path>
+            </svg>
+            <p class="confirm-label">Reference recorded</p>
+            <p class="confirm-ref" id="confirm-ref">MR-2026-0000</p>
+            <p class="confirm-summary" id="confirm-summary"></p>
+            <p class="confirm-note">Local preview only. No email was transmitted outside this browser.</p>
+            <button class="consult-reset" type="button" id="consult-reset">Submit another profile</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-col">
+        <p class="footer-heading">Atelier</p>
+        <p class="footer-text">Botanical formulations made in small measured batches for morning and evening calm.</p>
+        <a class="footer-link" href="mailto:atelier@modernrituals.example">atelier@modernrituals.example</a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Navigate</p>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="#home">Home</a></li>
+          <li><a class="footer-link" href="#collection">Collection</a></li>
+          <li><a class="footer-link" href="#journal">Daily Ritual</a></li>
+          <li><a class="footer-link" href="#about">Atelier Sourcing</a></li>
+          <li><a class="footer-link" href="#consultation">Consultation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Studio Hours</p>
+        <p class="footer-text">Tuesday to Saturday<br />10:00 to 18:00</p>
+        <p class="footer-meta">Aoyama District, Refill Counter</p>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <p class="footer-wordmark">MODERN <em>RITUALS</em></p>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p class="footer-copy">Modern Rituals Botanical Atelier</p>
+      <p class="footer-copy">Static showcase concept with local storage state</p>
+    </div>
+  </footer>
+
+  <!-- BAG DRAWER -->
+  <div class="overlay" id="bag-overlay" hidden>
+    <div class="drawer drawer-right" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+      <div class="drawer-head">
+        <h2 class="drawer-title" id="bag-title">Ritual Bag</h2>
+        <button class="icon-btn drawer-close" type="button" data-close="bag" aria-label="Close ritual bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12"></path>
+            <path d="M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="bag-items">
+        <!-- Rendered by app.js -->
+      </div>
+
+      <div class="drawer-foot" id="bag-foot">
+        <div class="bag-subtotal-row">
+          <span>Subtotal</span>
+          <span class="bag-subtotal" id="bag-subtotal">$0</span>
+        </div>
+        <p class="bag-note">Local bag preview persisted in this browser.</p>
+        <div class="bag-actions">
+          <button class="bag-clear-btn" type="button" id="bag-clear-btn">Clear bag</button>
+          <a class="bag-checkout-btn" href="#consultation" id="bag-consult-link">Pair with consultation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH DIALOG -->
+  <div class="overlay overlay-top" id="search-overlay" hidden>
+    <div class="search-dialog" id="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-label">
+      <div class="search-bar">
+        <label class="sr-only" id="search-label" for="search-input">Search formulations and journal notes</label>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <path d="m20 20-3.8-3.8"></path>
+        </svg>
+        <input id="search-input" type="search" placeholder="Search neroli, rosehip, pH, oat, barrier..." autocomplete="off" />
+        <button class="icon-btn drawer-close" type="button" data-close="search" aria-label="Close search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12"></path>
+            <path d="M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="search-results" id="search-results" aria-live="polite">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION MENU DRAWER -->
+  <div class="overlay" id="menu-overlay" hidden>
+    <div class="drawer drawer-right drawer-menu" id="menu-drawer" role="dialog" aria-modal="true" aria-labelledby="menu-title">
+      <div class="drawer-head">
+        <h2 class="drawer-title" id="menu-title">Atelier Index</h2>
+        <button class="icon-btn drawer-close" type="button" data-close="menu" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12"></path>
+            <path d="M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="drawer-nav" aria-label="Drawer navigation">
+        <a class="drawer-link" href="#home" data-close-menu>
+          <span class="drawer-link-num">00</span>
+          <span class="drawer-link-text">Home</span>
+        </a>
+        <a class="drawer-link" href="#collection" data-close-menu>
+          <span class="drawer-link-num">01</span>
+          <span class="drawer-link-text">Botanical Formulations</span>
+        </a>
+        <a class="drawer-link" href="#journal" data-close-menu>
+          <span class="drawer-link-num">02</span>
+          <span class="drawer-link-text">Daily Ritual Builder</span>
+        </a>
+        <a class="drawer-link" href="#about" data-close-menu>
+          <span class="drawer-link-num">03</span>
+          <span class="drawer-link-text">Atelier Sourcing</span>
+        </a>
+        <a class="drawer-link" href="#consultation" data-close-menu>
+          <span class="drawer-link-num">04</span>
+          <span class="drawer-link-text">Consultation &amp; Samples</span>
+        </a>
+      </nav>
+
+      <div class="drawer-foot">
+        <p class="bag-note">Small-batch skincare compounded in amber glass.</p>
+        <a class="footer-link" href="mailto:atelier@modernrituals.example">atelier@modernrituals.example</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
