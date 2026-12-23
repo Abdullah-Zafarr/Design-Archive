@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fresh Brewed Moments — Specialty Coffee Cafe</title>
+  <meta name="description" content="Small-lot espresso, hand-poured filter coffee, and neighborhood rooms across Clerkenwell, Marylebone, and Shoreditch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Hidden SVG clipPath defining the sweeping organic burgundy curve -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="hero-curve-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 1 0 L 0.785 0 C 0.655 0.085, 0.568 0.255, 0.536 0.485 C 0.506 0.695, 0.422 0.815, 0.258 0.892 C 0.145 0.942, 0.055 0.956, 0 1 L 1 1 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="#top" aria-label="Fresh Brewed Moments home">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <circle cx="7" cy="7" r="4.2" fill="currentColor" />
+          <circle cx="19" cy="7" r="4.2" fill="currentColor" />
+          <circle cx="7" cy="19" r="4.2" fill="currentColor" />
+          <circle cx="19" cy="19" r="4.2" fill="currentColor" />
+        </svg>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#locations">Locations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-btn"
+          id="search-trigger"
+          type="button"
+          aria-label="Search bar menu"
+          aria-controls="menu-search"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn bag-btn"
+          id="tray-trigger"
+          type="button"
+          aria-label="Open order tray"
+          aria-expanded="false"
+          aria-controls="order-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="bag-count" id="bag-count" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: Pale Pine Green + sweeping Deep Burgundy curve + studio latte photo -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Clipped deep burgundy right/bottom stage (exact #600216 match to latte-cup.webp) -->
+      <div class="hero-burgundy-stage" aria-hidden="true">
+        <div class="hero-pedestal-arc"></div>
+        <div class="hero-latte-wrap">
+          <img
+            src="./assets/latte-cup.webp"
+            alt="Speckled oat-cream ceramic mug filled with rosetta latte art, rising steam, and roasted coffee beans on deep burgundy"
+            class="hero-latte-img"
+            width="1024"
+            height="1024"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </div>
+
+      <!-- Subtle decorative edge stroke along curve border on wide screens -->
+      <svg class="hero-curve-accent" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M 1130 0 C 943 76, 818 230, 772 436 C 729 626, 608 734, 372 803 C 209 848, 79 860, 0 900"
+          fill="none"
+          stroke="#4A0211"
+          stroke-width="2"
+          stroke-opacity="0.16"
+        />
+      </svg>
+
+      <!-- Glossy multi-layered inline SVG coffee-leaf botanical sprig -->
+      <svg
+        class="hero-sprig"
+        viewBox="0 0 420 260"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient id="leaf-main" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#68B83F" />
+            <stop offset="52%" stop-color="#3E9629" />
+            <stop offset="100%" stop-color="#24641B" />
+          </linearGradient>
+          <linearGradient id="leaf-light" x1="0%" y1="15%" x2="95%" y2="85%">
+            <stop offset="0%" stop-color="#8BD155" />
+            <stop offset="48%" stop-color="#4FA82E" />
+            <stop offset="100%" stop-color="#286B1E" />
+          </linearGradient>
+          <linearGradient id="leaf-deep" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4E9E30" />
+            <stop offset="100%" stop-color="#1E5217" />
+          </linearGradient>
+          <linearGradient id="leaf-gloss" x1="15%" y1="0%" x2="70%" y2="85%">
+            <stop offset="0%" stop-color="#E5F7CE" stop-opacity="0.58" />
+            <stop offset="45%" stop-color="#B9E68C" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#B9E68C" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="stem-grad" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#7B532C" />
+            <stop offset="60%" stop-color="#5B391C" />
+            <stop offset="100%" stop-color="#3E2510" />
+          </linearGradient>
+        </defs>
+
+        <!-- Woody branch stem -->
+        <path d="M 426 12 C 362 42, 314 68, 250 100 C 218 116, 182 128, 134 142" stroke="url(#stem-grad)" stroke-width="6.5" stroke-linecap="round" />
+        <path d="M 326 60 C 312 36, 294 22, 270 16" stroke="url(#stem-grad)" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M 278 86 C 272 108, 270 132, 276 154" stroke="url(#stem-grad)" stroke-width="3.4" stroke-linecap="round" />
+        <path d="M 358 46 C 364 70, 368 96, 362 118" stroke="url(#stem-grad)" stroke-width="3.2" stroke-linecap="round" />
+
+        <!-- Back deep leaf (lower right) -->
+        <g transform="translate(362 116) rotate(48)">
+          <path d="M 0 0 C 22 -30, 74 -34, 118 -2 C 74 30, 22 28, 0 0 Z" fill="url(#leaf-deep)" />
+          <path d="M 4 0 C 34 -4, 74 -4, 110 -2" stroke="#76BA52" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.7" />
+        </g>
+
+        <!-- Lower center pointed leaf -->
+        <g transform="translate(274 150) rotate(68)">
+          <path d="M 0 0 C 20 -26, 62 -30, 102 0 C 62 30, 20 26, 0 0 Z" fill="url(#leaf-main)" />
+          <path d="M 4 0 C 32 -12, 64 -14, 92 -2 C 62 -2, 32 4, 4 0 Z" fill="url(#leaf-gloss)" />
+          <path d="M 2 0 C 34 0, 68 0, 96 0" stroke="#A6D974" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.75" />
+          <path d="M 26 0 L 42 -11 M 48 0 L 66 -12 M 70 0 L 84 -8 M 28 0 L 44 10 M 52 0 L 68 10" stroke="#8CC45B" stroke-width="1" stroke-linecap="round" stroke-opacity="0.45" />
+        </g>
+
+        <!-- Upper center leaf arching back -->
+        <g transform="translate(270 16) rotate(-176)">
+          <path d="M 0 0 C 24 -32, 82 -34, 128 0 C 82 32, 24 30, 0 0 Z" fill="url(#leaf-light)" />
+          <path d="M 6 -2 C 36 -20, 76 -20, 114 -3 C 76 -5, 36 -4, 6 -2 Z" fill="url(#leaf-gloss)" />
+          <path d="M 2 0 C 40 -1, 78 -1, 120 0" stroke="#B7E585" stroke-width="1.7" stroke-linecap="round" stroke-opacity="0.82" />
+          <path d="M 28 -1 L 46 -13 M 52 -1 L 72 -14 M 78 -1 L 96 -10 M 32 0 L 50 12 M 58 0 L 78 12" stroke="#9CD369" stroke-width="1" stroke-linecap="round" stroke-opacity="0.48" />
+        </g>
+
+        <!-- Primary hero left-pointing coffee leaf above steam -->
+        <g transform="translate(138 140) rotate(164)">
+          <path d="M 0 0 C 24 -38, 86 -44, 146 0 C 86 42, 24 36, 0 0 Z" fill="url(#leaf-light)" />
+          <path d="M 6 -2 C 42 -26, 86 -26, 134 -3 C 88 -6, 42 -3, 6 -2 Z" fill="url(#leaf-gloss)" />
+          <path d="M 0 0 C 44 -2, 92 -2, 138 0" stroke="#C5EC95" stroke-width="2" stroke-linecap="round" stroke-opacity="0.9" />
+          <path d="M 26 -1 L 48 -17 M 54 -1 L 78 -19 M 82 -1 L 106 -16 M 108 -1 L 126 -10 M 30 0 L 52 15 M 58 0 L 84 16 M 88 0 L 112 12" stroke="#9CD369" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.52" />
+        </g>
+
+        <!-- High foreground leaf sweeping across right -->
+        <g transform="translate(274 88) rotate(-146)">
+          <path d="M 0 0 C 22 -30, 74 -34, 122 0 C 74 34, 22 30, 0 0 Z" fill="url(#leaf-main)" />
+          <path d="M 6 -2 C 36 -20, 76 -20, 110 -3 C 76 -5, 36 -4, 6 -2 Z" fill="url(#leaf-gloss)" />
+          <path d="M 2 0 C 38 -1, 76 -1, 116 0" stroke="#AEDF7B" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.82" />
+          <path d="M 28 -1 L 46 -13 M 54 -1 L 74 -13 M 80 -1 L 98 -9 M 34 0 L 52 12 M 62 0 L 82 11" stroke="#92CD5E" stroke-width="1" stroke-linecap="round" stroke-opacity="0.45" />
+        </g>
+
+        <!-- Small young tip bud -->
+        <g transform="translate(396 26) rotate(138)">
+          <path d="M 0 0 C 12 -14, 38 -16, 58 0 C 38 15, 12 14, 0 0 Z" fill="url(#leaf-light)" />
+          <path d="M 2 0 C 18 -1, 36 -1, 52 0" stroke="#C5EC95" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.8" />
+        </g>
+      </svg>
+
+      <div class="hero-content">
+        <div class="hero-copy reveal-lines is-visible">
+          <p class="hero-kicker">Specialty Coffee</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="title-roman">Fresh</span>
+            <span class="title-roman">Brewed</span>
+            <span class="title-italic">Moments</span>
+          </h1>
+          <p class="hero-lead">Artisan coffee, roasted for richer, smoother moments.</p>
+
+          <div class="hero-actions">
+            <a class="btn-primary btn-interactive" href="#menu">
+              <span>Explore Menu</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="2.5" y1="8" x2="13" y2="8" />
+                <polyline points="8.5 3.5 13 8 8.5 12.5" />
+              </svg>
+            </a>
+
+            <button
+              class="btn-story btn-interactive"
+              id="story-trigger"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="story-modal"
+            >
+              <span class="play-ring" aria-hidden="true">
+                <svg width="11" height="12" viewBox="0 0 11 12" fill="currentColor">
+                  <path d="M1.5 1.2L9.6 6L1.5 10.8V1.2Z" />
+                </svg>
+              </span>
+              <span class="story-label">Our Story</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 01: Deep Burgundy Bar Menu -->
+    <section class="chapter chapter-burgundy" id="menu" aria-labelledby="menu-heading">
+      <div class="rail">
+        <div class="chapter-head reveal">
+          <div class="chapter-meta">
+            <span class="chapter-num">01</span>
+            <h2 class="chapter-title" id="menu-heading">Seasonal bar menu</h2>
+          </div>
+          <p class="chapter-lead">Pulled on twin-boiler groups and weighed to the tenth of a gram. Select a drink to add it to your counter tray.</p>
+        </div>
+
+        <div class="menu-controls reveal delay-1">
+          <div class="filter-tabs" role="tablist" aria-label="Filter menu by category">
+            <button class="filter-tab is-active" role="tab" type="button" aria-selected="true" data-filter="All">All</button>
+            <button class="filter-tab" role="tab" type="button" aria-selected="false" data-filter="Espresso">Espresso</button>
+            <button class="filter-tab" role="tab" type="button" aria-selected="false" data-filter="Filter">Filter</button>
+            <button class="filter-tab" role="tab" type="button" aria-selected="false" data-filter="Cold Brew">Cold Brew</button>
+            <button class="filter-tab" role="tab" type="button" aria-selected="false" data-filter="Pastries">Pastries</button>
+          </div>
+
+          <label class="search-field" for="menu-search">
+            <span class="sr-only">Search drinks or origins</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="21" y2="21" />
+            </svg>
+            <input id="menu-search" type="search" placeholder="Search drinks or origins" autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <div class="menu-empty" id="menu-empty" hidden>
+          <p class="empty-index">00</p>
+          <p class="empty-copy">No menu items match this filter or search query.</p>
+          <button class="btn-outline-light btn-interactive" id="reset-menu" type="button">Reset menu filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Oat Cream Morning Pour Visualizer & Neighborhood Locations -->
+    <section class="chapter chapter-oat" id="about" aria-labelledby="pour-heading">
+      <div class="rail">
+        <div class="chapter-head reveal">
+          <div class="chapter-meta">
+            <span class="chapter-num">02</span>
+            <h2 class="chapter-title" id="pour-heading">Morning pour profile</h2>
+          </div>
+          <p class="chapter-lead">Each lot receives a calibrated pre-infusion curve so sweetness stays balanced before bitterness sets in.</p>
+        </div>
+
+        <div class="pour-split reveal delay-1">
+          <div class="pour-chart-panel">
+            <div class="pour-selector" role="tablist" aria-label="Select extraction recipe">
+              <button class="pour-btn" role="tab" type="button" aria-selected="false" data-recipe="ristretto">Ristretto 1:1.5</button>
+              <button class="pour-btn is-active" role="tab" type="button" aria-selected="true" data-recipe="espresso">Espresso 1:2</button>
+              <button class="pour-btn" role="tab" type="button" aria-selected="false" data-recipe="lungo">Lungo 1:2.6</button>
+            </div>
+
+            <div class="diagram-frame">
+              <svg
+                id="pressure-chart"
+                class="pressure-chart"
+                viewBox="0 0 600 260"
+                role="img"
+                aria-labelledby="chart-title chart-desc"
+              >
+                <title id="chart-title">Espresso extraction pressure profile</title>
+                <desc id="chart-desc">Bar pressure over extraction seconds for the selected shot recipe.</desc>
+                <g class="chart-grid" stroke="rgba(43, 2, 11, 0.12)" stroke-width="1">
+                  <line x1="56" y1="32" x2="572" y2="32" />
+                  <line x1="56" y1="84" x2="572" y2="84" />
+                  <line x1="56" y1="136" x2="572" y2="136" />
+                  <line x1="56" y1="188" x2="572" y2="188" />
+                </g>
+                <g class="chart-axis-labels" fill="rgba(43, 2, 11, 0.65)" font-family="JetBrains Mono, monospace" font-size="11">
+                  <text x="44" y="36" text-anchor="end">9 bar</text>
+                  <text x="44" y="88" text-anchor="end">6 bar</text>
+                  <text x="44" y="140" text-anchor="end">3 bar</text>
+                  <text x="44" y="192" text-anchor="end">0 bar</text>
+                  <text x="56" y="218">0s</text>
+                  <text x="228" y="218" text-anchor="middle">10s</text>
+                  <text x="400" y="218" text-anchor="middle">20s</text>
+                  <text x="572" y="218" text-anchor="end">30s</text>
+                </g>
+                <g id="pressure-bars"></g>
+                <path id="pressure-line" fill="none" stroke="#5F0416" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <dl class="recipe-specs" id="recipe-specs">
+              <div>
+                <dt>Dose</dt>
+                <dd id="spec-dose">19.0 g</dd>
+              </div>
+              <div>
+                <dt>Yield</dt>
+                <dd id="spec-yield" class="metric-pop">38.0 g</dd>
+              </div>
+              <div>
+                <dt>Water Temp</dt>
+                <dd id="spec-temp">93.2 C</dd>
+              </div>
+              <div>
+                <dt>Shot Time</dt>
+                <dd id="spec-time">28 s</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="bar-telemetry" aria-label="Roastery benchmarks">
+            <h3 class="telemetry-heading">Roastery benchmarks</h3>
+            <dl class="telemetry-list">
+              <div>
+                <dt>Roast Cadence</dt>
+                <dd>Mon &amp; Thu</dd>
+              </div>
+              <div>
+                <dt>Brew Water TDS</dt>
+                <dd>84 ppm</dd>
+              </div>
+              <div>
+                <dt>Milk Texture Temp</dt>
+                <dd>60.0 C</dd>
+              </div>
+              <div>
+                <dt>Extraction Yield</dt>
+                <dd class="metric-pop">20.4%</dd>
+              </div>
+              <div>
+                <dt>Rest Window</dt>
+                <dd>7–14 days</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="locations-block" id="locations">
+          <div class="subhead-row reveal">
+            <h3 class="subhead-title">Neighborhood rooms</h3>
+            <p class="subhead-note">Walk-ins welcome across all three bars.</p>
+          </div>
+
+          <div class="locations-grid reveal delay-1">
+            <article class="location-card">
+              <div class="location-top">
+                <span class="location-idx">01</span>
+                <span class="location-hours">07:00–17:30</span>
+              </div>
+              <h4 class="location-name">Clerkenwell Roastery</h4>
+              <p class="location-street">St John Street, Clerkenwell</p>
+              <dl class="location-specs">
+                <div>
+                  <dt>Seating</dt>
+                  <dd>28 seats</dd>
+                </div>
+                <div>
+                  <dt>Bar Gear</dt>
+                  <dd>Linea PB · Probat 12 kg</dd>
+                </div>
+                <div>
+                  <dt>Weekend</dt>
+                  <dd>08:00–17:00</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="location-card">
+              <div class="location-top">
+                <span class="location-idx">02</span>
+                <span class="location-hours">07:30–16:30</span>
+              </div>
+              <h4 class="location-name">Marylebone Window</h4>
+              <p class="location-street">Chiltern Street, Marylebone</p>
+              <dl class="location-specs">
+                <div>
+                  <dt>Seating</dt>
+                  <dd>14 seats</dd>
+                </div>
+                <div>
+                  <dt>Bar Gear</dt>
+                  <dd>Synesso Hydra · EK43S</dd>
+                </div>
+                <div>
+                  <dt>Weekend</dt>
+                  <dd>08:30–17:00</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="location-card">
+              <div class="location-top">
+                <span class="location-idx">03</span>
+                <span class="location-hours">08:00–18:00</span>
+              </div>
+              <h4 class="location-name">Shoreditch Courtyard</h4>
+              <p class="location-street">Redchurch Street, Shoreditch</p>
+              <dl class="location-specs">
+                <div>
+                  <dt>Seating</dt>
+                  <dd>36 seats</dd>
+                </div>
+                <div>
+                  <dt>Bar Gear</dt>
+                  <dd>Eagle One · Filter Bar</dd>
+                </div>
+                <div>
+                  <dt>Weekend</dt>
+                  <dd>08:30–18:00</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Pale Pine Green Table Hold & Tasting Flight Booking -->
+    <section class="chapter chapter-pine" id="contact" aria-labelledby="booking-heading">
+      <div class="rail">
+        <div class="booking-split">
+          <div class="booking-intro reveal">
+            <span class="chapter-num chapter-num-dark">03</span>
+            <h2 class="chapter-title chapter-title-dark" id="booking-heading">Reserve a tasting table</h2>
+            <p class="booking-lead">Book a quiet forty-five minute flight led by one of our baristas: one espresso, one washed filter, and one seasonal cold pour.</p>
+
+            <dl class="flight-facts">
+              <div>
+                <dt>Format</dt>
+                <dd>3 guided pours</dd>
+              </div>
+              <div>
+                <dt>Duration</dt>
+                <dd>45 min</dd>
+              </div>
+              <div>
+                <dt>Per Guest</dt>
+                <dd class="metric-pop">$18.00</dd>
+              </div>
+              <div>
+                <dt>Direct Email</dt>
+                <dd><a href="mailto:hello@freshbrewed.example">hello@freshbrewed.example</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="booking-card reveal delay-1">
+            <form id="booking-form" novalidate>
+              <div class="form-row">
+                <label for="guest-name">Name</label>
+                <input id="guest-name" name="name" type="text" placeholder="Maya Patel" autocomplete="name" required />
+                <span class="field-error" id="err-name" role="alert"></span>
+              </div>
+
+              <div class="form-row">
+                <label for="guest-email">Email</label>
+                <input id="guest-email" name="email" type="email" placeholder="maya@domain.example" autocomplete="email" required />
+                <span class="field-error" id="err-email" role="alert"></span>
+              </div>
+
+              <div class="form-grid-two">
+                <div class="form-row">
+                  <label for="cafe-location">Cafe Location</label>
+                  <select id="cafe-location" name="location" required>
+                    <option value="">Choose a room</option>
+                    <option value="Clerkenwell Roastery">Clerkenwell Roastery</option>
+                    <option value="Marylebone Window">Marylebone Window</option>
+                    <option value="Shoreditch Courtyard">Shoreditch Courtyard</option>
+                  </select>
+                  <span class="field-error" id="err-location" role="alert"></span>
+                </div>
+
+                <div class="form-row">
+                  <label for="tasting-slot">Tasting Slot</label>
+                  <select id="tasting-slot" name="slot" required>
+                    <option value="">Choose a time</option>
+                    <option value="Thu · 09:30">Thu · 09:30</option>
+                    <option value="Fri · 11:00">Fri · 11:00</option>
+                    <option value="Sat · 10:00">Sat · 10:00</option>
+                    <option value="Sun · 14:00">Sun · 14:00</option>
+                  </select>
+                  <span class="field-error" id="err-slot" role="alert"></span>
+                </div>
+              </div>
+
+              <button class="btn-primary btn-interactive btn-full" type="submit">
+                <span>Hold Table</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="2.5" y1="8" x2="13" y2="8" />
+                  <polyline points="8.5 3.5 13 8 8.5 12.5" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="booking-confirm" id="booking-confirm" hidden aria-live="polite">
+              <p class="confirm-ref" id="confirm-ref">REF FB-104</p>
+              <h3 class="confirm-heading">Table hold recorded</h3>
+              <p class="confirm-summary" id="confirm-summary"></p>
+              <button class="btn-outline-dark btn-interactive" id="booking-reset" type="button">Book another slot</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="rail">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg width="24" height="24" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.2" fill="#FBF5EE" />
+            <circle cx="19" cy="7" r="4.2" fill="#FBF5EE" />
+            <circle cx="7" cy="19" r="4.2" fill="#FBF5EE" />
+            <circle cx="19" cy="19" r="4.2" fill="#FBF5EE" />
+          </svg>
+          <p>Fresh Brewed Moments. Small-lot espresso and filter coffee roasted twice weekly.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#menu">Menu</a>
+          <a href="#about">Pour Profile</a>
+          <a href="#locations">Locations</a>
+          <a href="#contact">Booking</a>
+          <button class="footer-link-btn" id="footer-story-trigger" type="button">Bar Notes</button>
+        </nav>
+
+        <div class="footer-contact">
+          <p><a href="mailto:hello@freshbrewed.example">hello@freshbrewed.example</a></p>
+          <p class="footer-hours">Daily 07:00–18:00</p>
+        </div>
+      </div>
+
+      <p class="footer-wordmark" aria-hidden="true">FRESH BREWED</p>
+    </div>
+  </footer>
+
+  <!-- Slide-over Order Tray Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="order-drawer"
+    id="order-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    hidden
+  >
+    <div class="drawer-head">
+      <h2 id="drawer-title">Order tray</h2>
+      <button class="icon-btn-dark" id="drawer-close" type="button" aria-label="Close order tray">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19" />
+          <line x1="19" y1="5" x2="5" y2="19" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="drawer-body" aria-live="polite"></div>
+
+    <div class="drawer-foot" id="drawer-foot">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <span class="subtotal-val" id="tray-subtotal">$0.00</span>
+      </div>
+      <button class="btn-primary btn-interactive btn-full" id="place-order-btn" type="button">
+        <span>Place counter order</span>
+      </button>
+      <p class="order-note" id="order-confirmation" hidden></p>
+    </div>
+  </aside>
+
+  <!-- Our Story / Bar Notes Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+  <div
+    class="story-modal"
+    id="story-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="story-title"
+    hidden
+  >
+    <div class="modal-head">
+      <span class="modal-kicker">Bar Notes</span>
+      <button class="icon-btn-dark" id="story-close" type="button" aria-label="Close bar notes modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19" />
+          <line x1="19" y1="5" x2="5" y2="19" />
+        </svg>
+      </button>
+    </div>
+
+    <h2 class="modal-title" id="story-title">Roasted light for clear flavor.</h2>
+    <p class="modal-copy">We buy single-harvest lots at peak moisture, drop each roast right after first crack, and dial the espresso bar every morning before doors open at seven.</p>
+
+    <dl class="modal-specs">
+      <div>
+        <dt>01 Sourcing</dt>
+        <dd>Direct seasonal contracts with Huila, Guji, Tarrazu, and Nyeri producers.</dd>
+      </div>
+      <div>
+        <dt>02 Roasting</dt>
+        <dd>Small 12 kg batches on Monday and Thursday mornings in Clerkenwell.</dd>
+      </div>
+      <div>
+        <dt>03 Service</dt>
+        <dd>Filtered 84 ppm water, steamed oat and whole milk held at 60 C.</dd>
+      </div>
+    </dl>
+
+    <div class="modal-actions">
+      <a class="btn-primary btn-interactive" href="#menu" id="modal-menu-link">
+        <span>Browse bar menu</span>
+      </a>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
