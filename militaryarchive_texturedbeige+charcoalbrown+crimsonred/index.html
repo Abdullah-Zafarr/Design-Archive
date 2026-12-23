@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TANK — The Evolution of Tanks</title>
+  <meta name="description" content="Historical military engineering archive tracing tracked armored vehicles from 1916 trench tanks to composite main battle tanks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch" result="noise" />
+        <feColorMatrix type="matrix" values="0 0 0 0 0.16  0 0 0 0 0.14  0 0 0 0 0.11  0 0 0 0.085 0" in="noise" result="grain" />
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open archive navigation"
+        aria-expanded="false"
+        aria-controls="nav-drawer"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#history">HISTORY</a>
+        <a href="#design">DESIGN</a>
+        <a href="#technology">TECHNOLOGY</a>
+        <a href="#gallery">GALLERY</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Archive menu" aria-hidden="true">
+    <div class="drawer-top">
+      <span class="drawer-mark">TANK ARCHIVE</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close archive navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-links" aria-label="Section index">
+      <a href="#history" data-drawer-link><span class="drawer-idx">01</span><span>History Timeline</span></a>
+      <a href="#design" data-drawer-link><span class="drawer-idx">02</span><span>Hull &amp; Design</span></a>
+      <a href="#technology" data-drawer-link><span class="drawer-idx">03</span><span>Spec Comparator</span></a>
+      <a href="#gallery" data-drawer-link><span class="drawer-idx">04</span><span>Blueprint Gallery</span></a>
+    </nav>
+    <div class="drawer-meta">
+      <dl class="drawer-stats">
+        <div><dt>Records indexed</dt><dd>06</dd></div>
+        <div><dt>Span</dt><dd>1916 to 2001</dd></div>
+        <div><dt>Reference scale</dt><dd>Metric SI</dd></div>
+      </dl>
+      <p class="drawer-note">Historical engineering archive compiled for reference and study.</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="hero surface-paper" aria-label="Hero showcase">
+      <div class="paper-speckles" aria-hidden="true"></div>
+
+      <div class="hero-stage">
+        <div class="hero-poster" aria-hidden="true">
+          <svg
+            class="hero-poster-svg"
+            viewBox="0 46 880 714"
+            preserveAspectRatio="xMinYMax meet"
+            role="presentation"
+          >
+            <defs>
+              <clipPath id="ordnance-stripe-clip">
+                <polygon points="416,374 510,460 112,882 -44,740" />
+              </clipPath>
+              <filter id="tank-shadow" x="-15%" y="-15%" width="140%" height="140%">
+                <feDropShadow dx="-6" dy="12" stdDeviation="9" flood-color="#1C1A17" flood-opacity="0.28" />
+              </filter>
+            </defs>
+
+            <g class="poster-wordmark">
+              <text
+                x="-6"
+                y="760"
+                fill="#1C1A17"
+                font-family="'Anton', Impact, sans-serif"
+                font-size="478"
+                letter-spacing="-6"
+                transform="translate(0, 760) scale(1.04, 1.82) translate(0, -760)"
+              >TANK</text>
+            </g>
+
+            <g class="poster-stripe-group" clip-path="url(#ordnance-stripe-clip)">
+              <g fill="#B8181A" transform="translate(64, 0) skewX(-8)">
+                <rect x="-24" y="340" width="52" height="540" />
+                <rect x="52" y="340" width="52" height="540" />
+                <rect x="128" y="340" width="52" height="540" />
+                <rect x="204" y="340" width="52" height="540" />
+                <rect x="280" y="340" width="52" height="540" />
+                <rect x="356" y="340" width="52" height="540" />
+                <rect x="432" y="340" width="52" height="540" />
+                <rect x="508" y="340" width="52" height="540" />
+              </g>
+            </g>
+
+            <image
+              href="./assets/tank-overhead-cutout.png"
+              x="282"
+              y="84"
+              width="500"
+              height="500"
+              filter="url(#tank-shadow)"
+              class="poster-tank-img"
+            />
+          </svg>
+        </div>
+
+        <div class="hero-editorial">
+          <div class="hero-copy-block">
+            <span class="hero-rule" aria-hidden="true"></span>
+            <h1 class="hero-title">
+              <span class="hero-line">THE EVOLUTION</span>
+              <span class="hero-line">OF <span class="hero-accent">TANKS</span></span>
+            </h1>
+            <p class="hero-lead" id="hero-lead">
+              From early armor to modern engineering, explore how tracked vehicles shaped the twentieth century.
+            </p>
+            <div class="hero-actions">
+              <a href="#history" class="btn btn-primary btn-interactive">
+                <span>Browse archive</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#technology" class="btn btn-quiet">Compare specs</a>
+            </div>
+          </div>
+
+          <div class="hero-era-control" aria-label="Engineering era switcher">
+            <button
+              type="button"
+              class="era-step-btn"
+              id="era-cycle-btn"
+              aria-label="Advance to next engineering era"
+            >
+              <span class="era-counter" id="era-counter">01 / 03</span>
+              <span class="era-progress-track" aria-hidden="true">
+                <span class="era-progress-fill" id="era-progress-fill"></span>
+              </span>
+            </button>
+            <div class="era-caption-row">
+              <span class="era-name" id="era-name">1916 Mark I</span>
+              <div class="era-dots" role="tablist" aria-label="Select featured era">
+                <button type="button" class="era-tab" role="tab" aria-selected="true" data-era-index="0">01</button>
+                <button type="button" class="era-tab" role="tab" aria-selected="false" data-era-index="1">02</button>
+                <button type="button" class="era-tab" role="tab" aria-selected="false" data-era-index="2">03</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-charcoal" id="history" aria-labelledby="history-heading">
+      <div class="wrap">
+        <div class="chapter-head">
+          <div class="chapter-heading-group">
+            <span class="chapter-index">01 / Archive timeline</span>
+            <h2 class="chapter-title" id="history-heading">Chronological armor dossier</h2>
+          </div>
+          <p class="chapter-desc">
+            Six tracked platforms spanning riveted trench hull plates to modular composite wedge arrays.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter armored vehicles by era">
+          <button type="button" class="filter-tab" role="tab" aria-selected="true" data-era="All">All eras</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-era="WWI">WWI</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-era="WWII">WWII</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-era="Cold War">Cold War</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-era="Modern">Modern</button>
+        </div>
+
+        <div class="dossier-list" id="dossier-list" role="tabpanel" aria-live="polite"></div>
+
+        <div class="empty-state" id="dossier-empty" hidden>
+          <p class="empty-code">00</p>
+          <p class="empty-text">No vehicle records match the selected era filter.</p>
+          <button type="button" class="btn btn-light-outline" id="reset-filter-btn">Reset to all eras</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-paper" id="design" aria-labelledby="design-heading">
+      <div class="paper-speckles" aria-hidden="true"></div>
+      <div class="wrap chapter-inner">
+        <div class="chapter-head chapter-head-paper">
+          <div class="chapter-heading-group">
+            <span class="chapter-index chapter-index-crimson">02 / Engineering bench</span>
+            <h2 class="chapter-title" id="design-heading">Hull layout &amp; spec comparison</h2>
+          </div>
+          <p class="chapter-desc">
+            Three structural shifts define tracked armor design: rear-engine turrets, sloped steel glacis plates, and spaced composite laminates.
+          </p>
+        </div>
+
+        <div class="design-pillars">
+          <article class="pillar-item">
+            <span class="pillar-num">01</span>
+            <h3 class="pillar-title">Turret centralization</h3>
+            <p class="pillar-text">The 1917 Renault FT separated driver, rotating 360-degree gun housing, and rear powerplant into a standard layout still built today.</p>
+          </article>
+          <article class="pillar-item">
+            <span class="pillar-num">02</span>
+            <h3 class="pillar-title">Angled plate geometry</h3>
+            <p class="pillar-text">Sloping a 45 mm hull plate at 60 degrees increases effective horizontal thickness while shedding less mobile weight than flat steel.</p>
+          </article>
+          <article class="pillar-item">
+            <span class="pillar-num">03</span>
+            <h3 class="pillar-title">Composite arrays</h3>
+            <p class="pillar-text">Ceramic, steel, and elastomer layers inside modular turret wedges disrupt shaped-charge jets and long-rod penetrators.</p>
+          </article>
+        </div>
+
+        <div class="comparator" id="technology" aria-labelledby="comparator-heading">
+          <div class="comparator-top">
+            <div>
+              <h3 class="comparator-title" id="comparator-heading">Two-vehicle spec comparator</h3>
+              <p class="comparator-note">Select two indexed platforms to compare tonnage, frontal armor equivalent, power-to-weight ratio, and top road speed.</p>
+            </div>
+            <button type="button" class="btn btn-quiet-border" id="swap-vehicles-btn">Swap vehicles</button>
+          </div>
+
+          <div class="comparator-controls">
+            <div class="select-group">
+              <label for="vehicle-a-select">
+                <span class="swatch swatch-charcoal" aria-hidden="true"></span>
+                <span>Vehicle A</span>
+              </label>
+              <select id="vehicle-a-select" class="archive-select"></select>
+              <span class="select-meta" id="vehicle-a-meta"></span>
+            </div>
+
+            <div class="select-group">
+              <label for="vehicle-b-select">
+                <span class="swatch swatch-crimson" aria-hidden="true"></span>
+                <span>Vehicle B</span>
+              </label>
+              <select id="vehicle-b-select" class="archive-select"></select>
+              <span class="select-meta" id="vehicle-b-meta"></span>
+            </div>
+          </div>
+
+          <div class="comparison-metrics" id="comparison-metrics" aria-live="polite"></div>
+          <p class="comparator-footnote">
+            Composite frontal armor figures represent estimated rolled homogeneous armor equivalence (RHA eq.) against kinetic rounds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-crimson" id="gallery" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <div class="chapter-head chapter-head-crimson">
+          <div class="chapter-heading-group">
+            <span class="chapter-index chapter-index-white">03 / Reference desk</span>
+            <h2 class="chapter-title" id="gallery-heading">Blueprint index &amp; archive requests</h2>
+          </div>
+          <p class="chapter-desc">
+            Catalog notes for measured chassis drawings, suspension sections, and armor layout plates held in the reading index.
+          </p>
+        </div>
+
+        <div class="archive-grid">
+          <div class="blueprint-notes" aria-label="Blueprint catalog index">
+            <article class="blueprint-card">
+              <span class="bp-code">Folio A-1917</span>
+              <h3 class="bp-title">Hull cross-sections</h3>
+              <p class="bp-text">Orthographic side and plan elevations at 1:35 scale documenting track length, trench span, and internal bulkhead framing.</p>
+              <dl class="bp-meta">
+                <div><dt>Sheets</dt><dd>14 plates</dd></div>
+                <div><dt>Medium</dt><dd>Linen ink</dd></div>
+              </dl>
+            </article>
+
+            <article class="blueprint-card">
+              <span class="bp-code">Folio B-1944</span>
+              <h3 class="bp-title">Powertrain &amp; drive trains</h3>
+              <p class="bp-text">Schematic layouts of V12 diesel cooling ducts, planetary steering units, torsion-bar arms, and volute spring bogies.</p>
+              <dl class="bp-meta">
+                <div><dt>Sheets</dt><dd>22 plates</dd></div>
+                <div><dt>Medium</dt><dd>Diazo print</dd></div>
+              </dl>
+            </article>
+
+            <article class="blueprint-card">
+              <span class="bp-code">Folio C-2001</span>
+              <h3 class="bp-title">Armor plate schedules</h3>
+              <p class="bp-text">Thickness tables, obliquity angles, turret ring diameters, and weld seam drawings across four historical production eras.</p>
+              <dl class="bp-meta">
+                <div><dt>Sheets</dt><dd>18 plates</dd></div>
+                <div><dt>Medium</dt><dd>Vector CAD</dd></div>
+              </dl>
+            </article>
+          </div>
+
+          <div class="request-panel">
+            <h3 class="request-title">Request blueprint copy</h3>
+            <p class="request-note">Submit a reference query to generate a local archive docket number. This static preview stores no personal data on a server.</p>
+
+            <form class="request-form" id="request-form" novalidate>
+              <div class="form-row">
+                <label for="req-name">Full name</label>
+                <input id="req-name" name="name" type="text" autocomplete="name" required placeholder="H. Lindqvist" />
+                <span class="field-error" id="err-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-row">
+                <label for="req-email">Email address</label>
+                <input id="req-email" name="email" type="email" autocomplete="email" required placeholder="researcher@archive.example" />
+                <span class="field-error" id="err-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-row">
+                <label for="req-topic">Archive topic</label>
+                <select id="req-topic" name="topic" required>
+                  <option value="">Select a folio topic</option>
+                  <option value="Folio A-1917: Hull cross-sections">Folio A-1917: Hull cross-sections</option>
+                  <option value="Folio B-1944: Powertrain layouts">Folio B-1944: Powertrain layouts</option>
+                  <option value="Folio C-2001: Armor plate schedules">Folio C-2001: Armor plate schedules</option>
+                  <option value="Photographic contact prints">Photographic contact prints</option>
+                </select>
+                <span class="field-error" id="err-topic" aria-live="polite"></span>
+              </div>
+
+              <div class="form-row">
+                <label for="req-notes">Reference notes</label>
+                <textarea id="req-notes" name="notes" rows="3" placeholder="Specify vehicle designation, plate number, or scale requirement."></textarea>
+                <span class="field-error" id="err-notes" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-dark btn-interactive form-submit">
+                <span>Log request docket</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="request-confirm" id="request-confirm" hidden aria-live="polite">
+              <span class="confirm-tag">Docket logged (local preview)</span>
+              <p class="confirm-ref" id="confirm-ref">Ref ARC-0000</p>
+              <p class="confirm-summary" id="confirm-summary"></p>
+              <button type="button" class="btn btn-quiet-white" id="request-reset-btn">Submit another request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-heading">Archive index</p>
+          <a href="#history">History timeline</a>
+          <a href="#design">Hull &amp; design</a>
+          <a href="#technology">Spec comparator</a>
+          <a href="#gallery">Blueprint desk</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Reference desk</p>
+          <a href="mailto:desk@tankarchive.example">desk@tankarchive.example</a>
+          <span class="footer-text">Reading room open by docket</span>
+          <span class="footer-text">Metric units (t, mm, hp, km/h)</span>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Colophon</p>
+          <span class="footer-text">Neutral historical engineering reference</span>
+          <span class="footer-text">Static preview edition</span>
+          <span class="footer-text">All specifications approximate field manuals</span>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <span class="footer-wordmark">TANK</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="spec-modal" id="spec-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modal-kicker"></span>
+          <h2 class="modal-title" id="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close specification sheet">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-blueprint" id="modal-blueprint"></div>
+        <div class="modal-details">
+          <dl class="modal-specs" id="modal-specs"></dl>
+          <p class="modal-armament" id="modal-armament"></p>
+          <p class="modal-notes" id="modal-notes"></p>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary btn-interactive" id="modal-compare-btn">Load into comparator (A)</button>
+            <button type="button" class="btn btn-light-outline" id="modal-dismiss-btn">Close sheet</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
